@@ -10,9 +10,11 @@ document.querySelectorAll('.reveal').forEach(el=>pengamat.observe(el));
 /* ===== contoh undangan ===== */
 if($('cover')){
   const q=new URLSearchParams(location.search);
-  const tema=['jawa','botanical','blush'].includes(q.get('tema'))?q.get('tema'):'jawa';
-  document.body.dataset.tema=tema;
-  $('coverSimbol').textContent={jawa:'🛕',botanical:'🌿',blush:'🌸'}[tema];
+  if(!window.__temaCustom){ /* tema kode premium sudah diterapkan tema.js */
+    const tema=['jawa','botanical','blush','elegan','rustic','islami'].includes(q.get('tema'))?q.get('tema'):'jawa';
+    document.body.dataset.tema=tema;
+    $('coverSimbol').textContent={jawa:'🛕',botanical:'🌿',blush:'🌸',elegan:'✦',rustic:'🌾',islami:'☪'}[tema];
+  }
   const to=q.get('to');
   if(to){$('namaTamu').textContent=to;const u=$('uNama');if(u)u.value=to;}
   document.body.style.overflow='hidden';
