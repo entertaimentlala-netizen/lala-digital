@@ -35,12 +35,15 @@ if($('cover')){
     }else if(!on&&osilator){try{osilator.stop();}catch(e){}}
   }
   $('btnBuka').addEventListener('click',()=>{
+    const bukaIsi=()=>{
     $('cover').classList.add('buka');
     $('isi').hidden=false;$('btnMusik').hidden=false;
     document.body.style.overflow='';
     window.scrollTo(0,0);
     document.querySelectorAll('#isi .reveal').forEach(el=>pengamat.observe(el));
     musik(true);
+    };
+    if(window.__transisiJawa)window.__transisiJawa(bukaIsi);else bukaIsi();
   });
   $('btnMusik').addEventListener('click',()=>musik(!musikNyala));
   const target=new Date('2027-02-14T09:00:00+07:00').getTime();

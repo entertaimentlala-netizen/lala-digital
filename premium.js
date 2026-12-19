@@ -99,48 +99,109 @@ function terapkanPremium(t){
 }
 
 /* ===== Jawa Keraton premium: aset gambar + animasi lengkap ===== */
-function muatAsetJawa(cb){
-  if(window.ASET_JAWA){cb&&cb();return;}
-  const sc=document.createElement('script');sc.src='jawa-aset.js';
-  sc.onload=()=>cb&&cb();document.head.appendChild(sc);
+function muatAsetJawa(cb,semua){
+  if(window.ASET_JAWA&&(!semua||window.ASET_JAWA2)){cb&&cb();return;}
+  let sisa=0;const selesai=()=>{if(--sisa<=0)cb&&cb();};
+  [['jawa-aset.js','ASET_JAWA']].concat(semua?[['jawa-aset2.js','ASET_JAWA2']]:[]).forEach(([src,k])=>{
+    if(window[k])return;sisa++;const sc=document.createElement('script');sc.src=src;
+    sc.onload=selesai;sc.onerror=selesai;document.head.appendChild(sc);});
+  if(!sisa)cb&&cb();
 }
 function terapkanJawaPremium(){
   muatAsetJawa(()=>{
-    const A=window.ASET_JAWA;if(!A)return;
-    document.body.classList.add('jawa-premium');
-    const bingkai=document.querySelector('.cover .bingkai');
-    if(bingkai){
-      bingkai.style.backgroundImage=`linear-gradient(180deg,rgba(18,8,2,.28),rgba(18,8,2,.55)),url(${A.bingkai})`;
-      const simbol=document.getElementById('coverSimbol');
-      if(simbol) simbol.innerHTML=`<img class="gunungan-cover" src="${A.gunungan}" alt="Gunungan Jawa">`;
-      const kecil=bingkai.querySelector('.kecil2');
-      if(kecil&&!bingkai.querySelector('.foto-cover-wrap')){
-        const wrap=document.createElement('div');wrap.className='foto-cover-wrap';
-        wrap.innerHTML=`<img class="foto-cover" src="${A.foto}" alt="Foto contoh mempelai adat Jawa">`;
-        kecil.after(wrap);
-      }
-      if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-        for(let i=0;i<18;i++){const k=document.createElement('span');k.className='kelopak';
-          const uk=7+Math.random()*9;k.style.width=uk+'px';k.style.height=uk*1.35+'px';
-          k.style.left=(Math.random()*96)+'%';k.style.animationDuration=(9+Math.random()*8)+'s';
-          k.style.animationDelay=(-Math.random()*14)+'s';bingkai.appendChild(k);}
-      }
-    }
-    document.querySelectorAll('.ornamen-divider').forEach(el=>{
-      const img=document.createElement('img');img.className='gunungan-divider';img.src=A.gunungan;img.alt='';el.replaceWith(img);});
-    document.querySelectorAll('.mempelai .foto').forEach((f,i)=>{
-      f.innerHTML=`<img src="${A.foto}" alt="Foto contoh mempelai" style="object-position:${i===0?'28% 18%':'72% 18%'}">`;});
-    document.querySelectorAll('.hitung div,.acara,.amplop').forEach(el=>{
-      el.style.backgroundImage=`linear-gradient(180deg,rgba(18,8,2,.35),rgba(18,8,2,.55)),url(${A.bingkai})`;});
-    const gal=[A.foto,A.gunungan,A.bingkai,A.foto];
+    const A=window.ASET_JAWA,B=window.ASET_JAWA2;if(!A)return;if(!B){muatAsetJawa(()=>terapkanJawaPremium(),true);return;}
+    const body=document.body;body.classList.add('jawa-premium');
+    body.style.setProperty('--kawung',`url(${B.kawung})`);
+    body.style.setProperty('--bingkai-ukir',`url(${A.bingkai})`);
+    body.style.setProperty('--foto-jawa',`url(${A.foto})`);
+    const gerak=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+    /* preloader monogram */
+    const pre=document.createElement('div');pre.className='preloader-jawa';
+    pre.innerHTML='<div class="mono">R &amp; A</div><div class="cincin"></div><p>THE WEDDING OF</p>';
+    body.appendChild(pre);setTimeout(()=>{pre.classList.add('hilang');setTimeout(()=>pre.remove(),900);},1100);
+    /* panel kiri desktop */
+    const panel=document.createElement('aside');panel.className='panel-kiri';
+    panel.innerHTML=`<img class="panel-gunungan" src="${A.gunungan}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">SABTU · 14 FEBRUARI 2027</div><img class="panel-bunga" src="${B.bunga}" alt="">`;
+    body.appendChild(panel);
+    /* sampul foto full-bleed */
+    const cover=document.getElementById('cover'),bingkai=cover.querySelector('.bingkai');
+    bingkai.style.backgroundImage=`linear-gradient(180deg,rgba(18,8,2,.42) 0%,rgba(18,8,2,.08) 34%,rgba(18,8,2,.28) 58%,rgba(12,5,1,.88) 100%),url(${A.foto})`;
+    const simbol=document.getElementById('coverSimbol');
+    if(simbol)simbol.innerHTML=`<img class="gunungan-cover" src="${A.gunungan}" alt="Gunungan Jawa">`;
+    const btn=document.getElementById('btnBuka');if(btn)btn.innerHTML='✉&nbsp; Buka Undangan';
+    if(gerak)for(let i=0;i<16;i++){const k=document.createElement('span');k.className='kelopak';
+      const uk=7+Math.random()*9;k.style.width=uk+'px';k.style.height=uk*1.35+'px';
+      k.style.left=(Math.random()*96)+'%';k.style.animationDuration=(9+Math.random()*8)+'s';
+      k.style.animationDelay=(-Math.random()*14)+'s';bingkai.appendChild(k);}
+    /* ilustrasi pembuka joglo berlapis + parallax */
+    const isi=document.getElementById('isi');
+    const pembuka=document.createElement('section');pembuka.className='pembuka-joglo reveal';
+    pembuka.innerHTML=`<div class="joglo-lapis"><img class="joglo-img" src="${B.joglo}" alt="Ilustrasi joglo Jawa dengan janur, pohon ukiran, burung, dan kupu-kupu">
+      <img class="bunga-sudut kiri" src="${B.bunga}" alt=""><img class="bunga-sudut kanan" src="${B.bunga}" alt="">
+      <span class="kupu k1">🦋</span><span class="kupu k2">🦋</span><span class="burung b1">🕊️</span>
+      <div class="siluet-daun"></div></div>
+      <img class="gunungan-pembuka" src="${A.gunungan}" alt="">
+      <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT,<br>kami mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dan memberikan doa restu.</p>`;
+    isi.prepend(pembuka);
+    if(window.__pengamatReveal)window.__pengamatReveal.observe(pembuka);
+    if(gerak){let tick=false;addEventListener('scroll',()=>{if(tick)return;tick=true;
+      requestAnimationFrame(()=>{const r=pembuka.getBoundingClientRect();
+        const img=pembuka.querySelector('.joglo-img');
+        if(img&&r.bottom>0&&r.top<innerHeight)img.style.transform=`translateY(${(-r.top)*0.12}px) scale(1.12)`;
+        tick=false;});},{passive:true});}
+    /* gunungan motif berulang, ukuran beda antar bagian */
+    const ukuran=[64,110,80,128,72,96];
+    document.querySelectorAll('.ornamen-divider').forEach((el,i)=>{
+      const img=document.createElement('img');img.className='gunungan-divider';
+      img.style.width=ukuran[i%ukuran.length]+'px';img.src=A.gunungan;img.alt='';el.replaceWith(img);});
+    document.querySelectorAll('#isi .blok').forEach((blok,i)=>{
+      if(!blok.querySelector('.gunungan-divider')&&i>0){
+        const img=document.createElement('img');img.className='gunungan-divider';
+        img.style.width=ukuran[(i+2)%ukuran.length]+'px';img.src=A.gunungan;img.alt='';
+        blok.prepend(img);}});
+    /* profil arch + ornamen menyembul + bunga sudut + nama overlap */
+    document.querySelectorAll('.mempelai > div').forEach((d,i)=>{
+      const f=d.querySelector('.foto');if(!f)return;
+      f.innerHTML=`<img src="${A.foto}" alt="Foto contoh mempelai" style="object-position:${i===0?'28% 16%':'72% 16%'}">`;
+      const bungkus=document.createElement('div');bungkus.className='profil-bungkus';
+      f.before(bungkus);bungkus.appendChild(f);
+      bungkus.insertAdjacentHTML('afterbegin',`<img class="gunungan-profil" src="${A.gunungan}" alt="">`);
+      bungkus.insertAdjacentHTML('beforeend',`<img class="bunga-profil" src="${B.bunga}" alt="">`);
+      const nama=d.querySelector('.script');if(nama)nama.classList.add('nama-overlap');});
+    /* galeri foto asli */
+    const gal=[A.foto,B.joglo,A.gunungan,A.bingkai];
     document.querySelectorAll('#galeri button').forEach((btn,i)=>{
-      btn.style.backgroundImage=`url(${gal[i%gal.length]})`;btn.textContent='';
-      btn.dataset.ikon='';btn.style.backgroundPosition=i===3?'center 65%':'center 20%';});
-    const lb=document.getElementById('lbBesar');
-    if(lb){const obs=new MutationObserver(()=>{const btns=[...document.querySelectorAll('#galeri button')];
-      const aktif=btns.find(b=>document.getElementById('lbLabel').textContent.startsWith(b.dataset.label));
-      if(aktif){lb.style.backgroundImage=aktif.style.backgroundImage;lb.style.backgroundSize='cover';lb.style.backgroundPosition='center 20%';lb.textContent='';}});
-      obs.observe(document.getElementById('lbLabel'),{childList:true});}
+      btn.style.backgroundImage=`url(${gal[i%gal.length]})`;btn.textContent='';btn.dataset.ikon='';
+      btn.style.backgroundPosition=i===0?'center 18%':'center';});
+    const lb=document.getElementById('lbBesar'),lbLabel=document.getElementById('lbLabel');
+    if(lb&&lbLabel){new MutationObserver(()=>{
+      const btns=[...document.querySelectorAll('#galeri button')];
+      const aktif=btns.find(b=>lbLabel.textContent.startsWith(b.dataset.label));
+      if(aktif){lb.style.backgroundImage=aktif.style.backgroundImage;lb.style.backgroundSize='cover';
+        lb.style.backgroundPosition='center 20%';lb.textContent='';}}).observe(lbLabel,{childList:true});
+    }
+    /* transisi buka: gunungan membesar memenuhi layar lalu menetap + auto-scroll */
+    const trans=document.createElement('div');trans.className='transisi-gunungan';
+    trans.innerHTML=`<img src="${A.gunungan}" alt="">`;body.appendChild(trans);
+    const btnScroll=document.createElement('button');btnScroll.className='scroll-btn';btnScroll.hidden=true;
+    btnScroll.setAttribute('aria-label','Gulir otomatis');btnScroll.textContent='⏸';body.appendChild(btnScroll);
+    let gulir=false,raf=null;
+    const langkah=()=>{if(!gulir)return;scrollBy(0,0.45);
+      if(innerHeight+scrollY>=document.body.scrollHeight-4){gulir=false;btnScroll.textContent='▶';return;}
+      raf=requestAnimationFrame(langkah);};
+    const aturGulir=on=>{gulir=on&&gerak;btnScroll.textContent=gulir?'⏸':'▶';
+      cancelAnimationFrame(raf);if(gulir)raf=requestAnimationFrame(langkah);};
+    btnScroll.addEventListener('click',()=>aturGulir(!gulir));
+    ['wheel','touchstart'].forEach(ev=>addEventListener(ev,()=>{if(gulir)aturGulir(false);},{passive:true}));
+    window.__transisiJawa=bukaIsi=>{
+      if(!gerak){bukaIsi();btnScroll.hidden=false;return;}
+      trans.classList.add('jalan');
+      setTimeout(()=>{bukaIsi();},750);
+      setTimeout(()=>{trans.classList.add('menetap');
+        const gp=pembuka.querySelector('.gunungan-pembuka');
+        if(gp)gp.classList.add('denyut-sekali');},1250);
+      setTimeout(()=>{trans.remove();btnScroll.hidden=false;aturGulir(true);},2100);
+    };
   });
 }
 if(typeof document!=='undefined'){
