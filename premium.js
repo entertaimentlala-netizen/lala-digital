@@ -7,7 +7,7 @@
    ============================================================ */
 const TEMA_PREMIUM=[
 {slug:'jawa-keraton',nama:'Jawa Keraton',tag:'Adat Jawa',layout:'keraton',
- desc:'Sogan, emas bakar, dan gunungan geometris. Sakral, berwibawa, seperti prosesi di pendapa keraton.',
+ desc:'Foto mempelai besar berbingkai ukiran emas, gunungan detail, tekstur batik sogan, kelopak melati jatuh. Sakral dan mewah seperti prosesi di pendapa keraton.',
  bg:'#faf3e6',card:'#fffdf7',ink:'#2e1d10',muted:'#6f563d',utama:'#3d2412',aksen:'#a87c2a',lembut:'#ecd9ae',
  cover:['#5a3a1e','#1d0f05'],coverInk:'#f3d98b',script:"'Pinyon Script',cursive",judul:"'Cinzel',Georgia,serif",
  svg:'<path d="M60 6 104 96H16Z"/><path d="M60 26 90 96H30Z"/><path d="M60 48 76 96H44Z"/><circle cx="60" cy="70" r="7"/><path d="M8 96h104M20 106h80"/>'},
@@ -65,14 +65,15 @@ function pasangGaleriPremium(){
   if(!wadah) return;
   wadah.innerHTML=TEMA_PREMIUM.map(t=>`
   <div class="kartu tema reveal">
-    <div class="mini mini-premium layout-${t.layout}" style="background:linear-gradient(165deg,${t.cover[0]},${t.cover[1]});color:${t.coverInk};--font-script:${t.script}">
-      ${svgPremium(t)}<div class="kecil2">The Wedding Of</div>
+    <div class="mini mini-premium layout-${t.layout}${t.slug==='jawa-keraton'?' mini-jawa':''}" ${t.slug==='jawa-keraton'?'data-mini-jawa="1"':''} style="background:linear-gradient(165deg,${t.cover[0]},${t.cover[1]});color:${t.coverInk};--font-script:${t.script}">
+      ${t.slug==='jawa-keraton'?'<img class="gunungan-mini" data-aset-jawa="gunungan" alt="Gunungan Jawa">':svgPremium(t)}<div class="kecil2">The Wedding Of</div>
       <div class="script" style="color:${t.coverInk}">Rizki &amp; Ayu</div><div class="tgl">14 · 02 · 2027</div>
     </div>
     <div class="isi"><span class="tag">${escPremium(t.tag)}</span><h3>${escPremium(t.nama)}</h3>
     <p>${escPremium(t.desc)}</p>
     <a class="btn" href="contoh.html?tema=${t.slug}&amp;to=Bapak%2FIbu%20Tamu%20Undangan">Lihat Contoh Live</a></div>
   </div>`).join('');
+  muatAsetJawa(()=>{const m=wadah.querySelector('[data-mini-jawa]');if(m&&window.ASET_JAWA){m.style.backgroundImage=`url(${window.ASET_JAWA.thumb})`;m.querySelectorAll('[data-aset-jawa]').forEach(i=>i.src=window.ASET_JAWA[i.dataset.asetJawa]);}});
   if(window.__pengamatReveal) wadah.querySelectorAll('.reveal').forEach(el=>window.__pengamatReveal.observe(el));
   else wadah.querySelectorAll('.reveal').forEach(el=>el.classList.add('tampil'));
 }
@@ -96,10 +97,56 @@ function terapkanPremium(t){
   document.title=`Undangan Rizki & Ayu — Tema Premium ${t.nama} | LALA DIGITAL`;
   window.__temaPremium=t;
 }
+
+/* ===== Jawa Keraton premium: aset gambar + animasi lengkap ===== */
+function muatAsetJawa(cb){
+  if(window.ASET_JAWA){cb&&cb();return;}
+  const sc=document.createElement('script');sc.src='jawa-aset.js';
+  sc.onload=()=>cb&&cb();document.head.appendChild(sc);
+}
+function terapkanJawaPremium(){
+  muatAsetJawa(()=>{
+    const A=window.ASET_JAWA;if(!A)return;
+    document.body.classList.add('jawa-premium');
+    const bingkai=document.querySelector('.cover .bingkai');
+    if(bingkai){
+      bingkai.style.backgroundImage=`linear-gradient(180deg,rgba(18,8,2,.28),rgba(18,8,2,.55)),url(${A.bingkai})`;
+      const simbol=document.getElementById('coverSimbol');
+      if(simbol) simbol.innerHTML=`<img class="gunungan-cover" src="${A.gunungan}" alt="Gunungan Jawa">`;
+      const kecil=bingkai.querySelector('.kecil2');
+      if(kecil&&!bingkai.querySelector('.foto-cover-wrap')){
+        const wrap=document.createElement('div');wrap.className='foto-cover-wrap';
+        wrap.innerHTML=`<img class="foto-cover" src="${A.foto}" alt="Foto contoh mempelai adat Jawa">`;
+        kecil.after(wrap);
+      }
+      if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+        for(let i=0;i<18;i++){const k=document.createElement('span');k.className='kelopak';
+          const uk=7+Math.random()*9;k.style.width=uk+'px';k.style.height=uk*1.35+'px';
+          k.style.left=(Math.random()*96)+'%';k.style.animationDuration=(9+Math.random()*8)+'s';
+          k.style.animationDelay=(-Math.random()*14)+'s';bingkai.appendChild(k);}
+      }
+    }
+    document.querySelectorAll('.ornamen-divider').forEach(el=>{
+      const img=document.createElement('img');img.className='gunungan-divider';img.src=A.gunungan;img.alt='';el.replaceWith(img);});
+    document.querySelectorAll('.mempelai .foto').forEach((f,i)=>{
+      f.innerHTML=`<img src="${A.foto}" alt="Foto contoh mempelai" style="object-position:${i===0?'28% 18%':'72% 18%'}">`;});
+    document.querySelectorAll('.hitung div,.acara,.amplop').forEach(el=>{
+      el.style.backgroundImage=`linear-gradient(180deg,rgba(18,8,2,.35),rgba(18,8,2,.55)),url(${A.bingkai})`;});
+    const gal=[A.foto,A.gunungan,A.bingkai,A.foto];
+    document.querySelectorAll('#galeri button').forEach((btn,i)=>{
+      btn.style.backgroundImage=`url(${gal[i%gal.length]})`;btn.textContent='';
+      btn.dataset.ikon='';btn.style.backgroundPosition=i===3?'center 65%':'center 20%';});
+    const lb=document.getElementById('lbBesar');
+    if(lb){const obs=new MutationObserver(()=>{const btns=[...document.querySelectorAll('#galeri button')];
+      const aktif=btns.find(b=>document.getElementById('lbLabel').textContent.startsWith(b.dataset.label));
+      if(aktif){lb.style.backgroundImage=aktif.style.backgroundImage;lb.style.backgroundSize='cover';lb.style.backgroundPosition='center 20%';lb.textContent='';}});
+      obs.observe(document.getElementById('lbLabel'),{childList:true});}
+  });
+}
 if(typeof document!=='undefined'){
   pasangGaleriPremium();
   const slug=new URLSearchParams(location.search).get('tema');
   const t=TEMA_PREMIUM.find(x=>x.slug===slug);
-  if(t&&document.getElementById('cover')) terapkanPremium(t);
+  if(t&&document.getElementById('cover')){terapkanPremium(t);if(t.slug==='jawa-keraton')terapkanJawaPremium();}
 }
 if(typeof module!=='undefined'&&module.exports) module.exports={TEMA_PREMIUM};

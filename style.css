@@ -514,3 +514,60 @@ body.premium .galeri button{border:4px solid var(--u-card);outline:1.5px solid v
 body.premium .cover .bingkai{background:rgba(0,0,0,.22)}
 body.premium .ornamen-cover{width:132px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
 .mini-premium .ornamen-premium{width:118px}
+
+/* ===== JAWA KERATON PREMIUM (aset gambar + animasi lengkap) ===== */
+body.jawa-premium{background:#f7ecd7;background-image:radial-gradient(circle at 50% 0,rgba(201,162,75,.18),transparent 55%)}
+body.jawa-premium .cover{padding:0;background:#160b04;overflow:hidden}
+body.jawa-premium .cover .bingkai{position:relative;max-width:480px;width:100%;height:100dvh;max-height:100dvh;overflow-y:auto;border:0;border-radius:0;padding:34px 30px 30px;background-size:100% 100%;background-position:center;box-shadow:inset 0 0 90px rgba(0,0,0,.55);scrollbar-width:none}
+body.jawa-premium .cover .bingkai::-webkit-scrollbar{display:none}
+body.jawa-premium .cover .bingkai>*{position:relative;z-index:2;animation:masukNaik 1s cubic-bezier(.2,.8,.25,1) both}
+body.jawa-premium .cover .bingkai>*:nth-child(2){animation-delay:.15s}body.jawa-premium .cover .bingkai>*:nth-child(3){animation-delay:.3s}
+body.jawa-premium .cover .bingkai>*:nth-child(4){animation-delay:.5s}body.jawa-premium .cover .bingkai>*:nth-child(5){animation-delay:.65s}
+body.jawa-premium .cover .bingkai>*:nth-child(6){animation-delay:.8s}body.jawa-premium .cover .bingkai>*:nth-child(7){animation-delay:.95s}
+body.jawa-premium .cover .bingkai>*:nth-child(8){animation-delay:1.1s}body.jawa-premium .cover .bingkai>*:nth-child(9){animation-delay:1.25s}
+@keyframes masukNaik{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.gunungan-cover{width:104px;height:auto;margin:0 auto 4px;display:block;filter:drop-shadow(0 10px 22px rgba(0,0,0,.6));animation:melayang 5s ease-in-out infinite}
+@keyframes melayang{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.foto-cover-wrap{position:relative;width:min(272px,72vw);margin:12px auto 16px}
+.foto-cover-wrap::before{content:"";position:absolute;inset:-13px;border:1.5px solid rgba(243,217,139,.85);border-radius:150px 150px 22px 22px;animation:berputarCincin 26s linear infinite}
+.foto-cover-wrap::after{content:"✦ ✦ ✦";position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);color:#f3d98b;letter-spacing:8px;font-size:12px;text-shadow:0 2px 8px #000}
+@keyframes berputarCincin{to{transform:rotate(360deg)}}
+.foto-cover{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;display:block;border-radius:140px 140px 18px 18px;border:3px solid #d9b45f;box-shadow:0 26px 60px rgba(0,0,0,.65),inset 0 0 0 6px rgba(0,0,0,.25);animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.07)}}
+body.jawa-premium .cover .script{font-size:clamp(52px,13vw,72px);background:linear-gradient(100deg,#b98a2e,#fbe9b7 35%,#d9b45f 55%,#fff3cf 75%,#b98a2e);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:kilauEmas 5s linear infinite,masukNaik 1s .5s both;filter:drop-shadow(0 3px 10px rgba(0,0,0,.65))}
+@keyframes kilauEmas{to{background-position:220% center}}
+body.jawa-premium .cover .kecil2{color:#ecd9ae}
+body.jawa-premium .cover .tamu{color:#f3e2ba}
+body.jawa-premium .cover .nama-tamu{color:#fff3cf;text-shadow:0 2px 12px #000}
+body.jawa-premium #btnBuka{background:linear-gradient(135deg,#e8cf8f,#a87c2a);color:#2e1d10;border:1px solid #fbe9b7;animation:denyutEmas 2.2s infinite,masukNaik 1s 1.1s both}
+@keyframes denyutEmas{0%{box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 0 0 rgba(243,217,139,.55)}70%{box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 0 18px rgba(243,217,139,0)}100%{box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 0 0 rgba(243,217,139,0)}}
+body.jawa-premium .cover.buka{opacity:0;visibility:hidden;transform:scale(1.06);transition:opacity 1.1s ease,transform 1.1s ease,visibility 1.1s}
+.kelopak{position:absolute;top:-4%;z-index:1;pointer-events:none;border-radius:80% 0 80% 0;background:radial-gradient(circle at 35% 35%,#fffdf4,#f3d98b);opacity:0;animation:jatuh linear infinite}
+@keyframes jatuh{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}8%{opacity:.9}50%{transform:translate3d(26px,52vh,0) rotate(210deg)}92%{opacity:.85}100%{transform:translate3d(-14px,106vh,0) rotate(420deg);opacity:0}}
+/* isi undangan */
+body.jawa-premium .isi-undangan{max-width:720px}
+body.jawa-premium .blok,body.jawa-premium .penutup{position:relative;margin:26px 0;padding:58px 26px 44px;border:1.5px solid #d9b45f;border-radius:26px;background-color:#fffaf0;background-image:radial-gradient(circle at 50% -10%,rgba(201,162,75,.22),transparent 55%),radial-gradient(rgba(168,124,42,.13) 1.2px,transparent 1.3px);background-size:auto,22px 22px;box-shadow:0 24px 55px rgba(61,36,18,.16),inset 0 0 0 6px #fffaf0,inset 0 0 0 7.5px rgba(201,162,75,.55)}
+body.jawa-premium .blok::before,body.jawa-premium .blok::after,body.jawa-premium .penutup::before,body.jawa-premium .penutup::after{content:"❀";position:absolute;color:#b98a2e;font-size:22px;line-height:1}
+body.jawa-premium .blok::before,body.jawa-premium .penutup::before{top:12px;left:16px}
+body.jawa-premium .blok::after,body.jawa-premium .penutup::after{bottom:12px;right:16px;transform:rotate(180deg)}
+body.jawa-premium .gunungan-divider{width:86px;height:auto;display:block;margin:0 auto 16px;filter:drop-shadow(0 8px 16px rgba(61,36,18,.35));animation:melayang 6s ease-in-out infinite}
+body.jawa-premium .ayat{font-size:17px;line-height:1.85}
+body.jawa-premium .foto{width:190px;height:240px;border-radius:100px 100px 20px 20px;padding:0;overflow:hidden;border:3px solid #d9b45f;outline:1.5px solid rgba(168,124,42,.7);outline-offset:6px;box-shadow:0 24px 48px rgba(61,36,18,.3)}
+body.jawa-premium .foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+body.jawa-premium .foto:hover img{transform:scale(1.07)}
+body.jawa-premium .hitung div{background-size:cover;background-position:center;border:1.5px solid #d9b45f;color:#fbe9b7;box-shadow:0 16px 34px rgba(0,0,0,.35);min-width:80px}
+body.jawa-premium .acara{background-size:100% 100%;background-position:center;border:1.5px solid #d9b45f;color:#f7ecd7;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+body.jawa-premium .acara h3{color:#fbe9b7}body.jawa-premium .acara p{color:#ecd9ae}body.jawa-premium .acara .tanggal{color:#f3d98b}
+body.jawa-premium .galeri button{background-size:cover;background-position:center;border:3px solid #fffaf0;outline:1.5px solid #d9b45f;outline-offset:-10px;height:230px;color:transparent}
+body.jawa-premium .galeri button:hover{transform:scale(1.03) rotate(-.6deg)}
+body.jawa-premium form.rsvp{background:#fffdf7;border:1.5px solid #d9b45f;box-shadow:inset 0 0 0 6px #fffdf7,inset 0 0 0 7.5px rgba(201,162,75,.5),0 20px 44px rgba(61,36,18,.16)}
+body.jawa-premium .amplop{background-size:100% 100%;background-position:center;border:1.5px solid #d9b45f;box-shadow:0 24px 52px rgba(0,0,0,.4)}
+body.jawa-premium .penutup .script{background:linear-gradient(100deg,#a87c2a,#e8cf8f,#a87c2a);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:kilauEmas 6s linear infinite}
+body.jawa-premium .reveal{transform:translateY(44px) scale(.985);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.25,1)}
+body.jawa-premium .reveal.tampil{opacity:1;transform:none}
+.mini-jawa{height:360px!important;background-size:cover!important;background-position:center 18%!important;justify-content:flex-end!important;padding-bottom:34px!important}
+.mini-jawa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 34%,rgba(18,8,2,.82));z-index:0}
+.mini-jawa>*{position:relative;z-index:1}
+.mini-jawa .gunungan-mini{width:64px;height:auto;margin:0 auto 2px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.7));animation:melayang 5s ease-in-out infinite}
+.mini-jawa .script{text-shadow:0 3px 14px #000}
+@media(prefers-reduced-motion:reduce){body.jawa-premium *,body.jawa-premium *::before,body.jawa-premium *::after,.mini-jawa *{animation:none!important;transition:none!important}body.jawa-premium .cover .bingkai>*{opacity:1}.kelopak{display:none}}
