@@ -6,6 +6,7 @@ async function salin(teks,btn){try{await navigator.clipboard.writeText(teks);if(
 /* ===== animasi muncul saat scroll ===== */
 const pengamat=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('tampil');pengamat.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>pengamat.observe(el));
+window.__pengamatReveal=pengamat;
 
 /* ===== contoh undangan ===== */
 if($('cover')){

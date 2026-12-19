@@ -456,3 +456,61 @@ body.tema-custom[data-layout="4"] .bingkai{text-align:left}
   border:1.5px solid color-mix(in srgb,var(--cover-ink) 75%,transparent);border-radius:50%;font-size:40px}
 .pv[data-layout="4"] .pv-cover{justify-content:flex-start;text-align:left}
 .pv[data-layout="4"] .bingkai{text-align:left}
+
+/* ============================================================
+   Tema Premium Batch 1 — 10 tema dirancang satu-satu (premium.js)
+   ============================================================ */
+.mini-premium{height:330px;justify-content:center;gap:2px}
+.mini-premium .ornamen-premium{width:104px;height:auto;margin-bottom:10px;opacity:.95}
+.mini-premium .script{font-family:var(--font-script);font-size:47px}
+.mini-premium.layout-editorial{align-items:flex-start;text-align:left;padding-left:38px}
+.mini-premium.layout-editorial::after{border-radius:3px;border-left-width:5px}
+.mini-premium.layout-kubah::after,.mini-premium.layout-lengkung::after,.mini-premium.layout-boho::after{border-radius:110px 110px 14px 14px}
+.mini-premium.layout-oval::after{border-radius:50%/42%}
+.mini-premium.layout-deco::after{box-shadow:inset 0 0 0 5px transparent,inset 0 0 0 6px rgba(232,207,143,.5)}
+.mini-premium.layout-gonjong::after{clip-path:polygon(0 12%,50% 0,100% 12%,100% 100%,0 100%)}
+.mini-premium.layout-bawah{justify-content:flex-end;padding-bottom:40px}
+.mini-premium.layout-keraton::after{box-shadow:inset 0 0 0 6px transparent,inset 0 0 0 7px rgba(243,217,139,.55)}
+
+body.premium{background-color:var(--u-bg);color:var(--u-ink)}
+body.premium .script{font-family:var(--font-script)}
+body.premium h2,body.premium h3,body.premium .serif,body.premium .nama-tamu,
+body.premium .hitung b,body.premium .amplop .nomor{font-family:var(--font-judul)}
+body.premium .cover{color:var(--cover-ink)}
+body.premium .cover .script{color:var(--cover-ink)}
+body.premium .ornamen-cover{width:118px;height:auto;display:block;margin:0 auto 14px;color:var(--cover-ink)}
+body.premium .ornamen-divider{width:92px;height:auto}
+body.premium .ayat{color:var(--u-muted2)}
+body.premium .blok h2,body.premium .mempelai h3,body.premium .acara h3,
+body.premium form.rsvp label,body.premium .ucapan b,body.premium .kredit a{color:var(--u-utama)}
+body.premium .mempelai p,body.premium .acara p,body.premium .ucapan p,body.premium .kredit{color:var(--u-muted2)}
+body.premium .acara,body.premium form.rsvp,body.premium .ucapan{background:var(--u-card);border-color:var(--u-lembut);color:var(--u-ink)}
+body.premium form.rsvp input,body.premium form.rsvp select,body.premium form.rsvp textarea{background:var(--u-bg);color:var(--u-ink);border-color:var(--u-lembut)}
+body.premium .hitung div{background:var(--u-utama);color:var(--u-bg)}
+body.premium .amplop{background:linear-gradient(150deg,var(--u-utama),var(--cover-grad));color:var(--cover-ink)}
+body.premium .foto{border-color:var(--u-card)}
+body.premium .btn.emas{background:linear-gradient(135deg,var(--u-aksen),var(--u-utama));border-color:var(--u-utama)}
+/* layout sampul khas tiap tema */
+body.premium[data-layout-premium="keraton"] .bingkai{box-shadow:inset 0 0 0 7px transparent,inset 0 0 0 8px rgba(243,217,139,.55)}
+body.premium[data-layout-premium="lengkung"] .bingkai,body.premium[data-layout-premium="boho"] .bingkai{border-radius:150px 150px 26px 26px}
+body.premium[data-layout-premium="kubah"] .bingkai{border-radius:170px 170px 26px 26px;border-color:rgba(247,231,189,.85)}
+body.premium[data-layout-premium="oval"] .bingkai{border-radius:50%/40%;padding:64px 44px}
+body.premium[data-layout-premium="deco"] .bingkai{border-color:rgba(232,207,143,.8);box-shadow:inset 0 0 0 6px transparent,inset 0 0 0 7px rgba(201,162,75,.5),0 30px 70px rgba(0,0,0,.55)}
+body.premium[data-layout-premium="gonjong"] .bingkai{clip-path:polygon(0 9%,50% 0,100% 9%,100% 100%,0 100%);padding-top:76px}
+body.premium[data-layout-premium="bawah"] .cover{align-items:flex-end;padding-bottom:8vh}
+body.premium[data-layout-premium="bawah"] .bingkai{border:0;background:transparent;backdrop-filter:none}
+body.premium[data-layout-premium="editorial"] .cover{justify-content:flex-start;text-align:left}
+body.premium[data-layout-premium="editorial"] .bingkai{text-align:left;border-radius:3px;border-left-width:5px}
+body.premium[data-layout-premium="editorial"] .ornamen-cover{margin-left:0}
+body.premium[data-layout-premium="sudut-bunga"] .bingkai{border-radius:34px}
+/* detail premium: bingkai foto dekoratif + galeri berbingkai per tema */
+body.premium .foto{border:5px solid var(--u-card);outline:1.5px solid var(--u-aksen);outline-offset:5px}
+body.premium[data-layout-premium="kubah"] .foto,body.premium[data-layout-premium="lengkung"] .foto,
+body.premium[data-layout-premium="boho"] .foto{border-radius:90px 90px 24px 24px}
+body.premium[data-layout-premium="oval"] .foto{border-radius:50%/42%}
+body.premium[data-layout-premium="editorial"] .foto{border-radius:6px}
+body.premium[data-layout-premium="gonjong"] .foto{clip-path:polygon(0 10%,50% 0,100% 10%,100% 100%,0 100%);border-radius:0}
+body.premium .galeri button{border:4px solid var(--u-card);outline:1.5px solid var(--u-aksen);outline-offset:-9px}
+body.premium .cover .bingkai{background:rgba(0,0,0,.22)}
+body.premium .ornamen-cover{width:132px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.mini-premium .ornamen-premium{width:118px}
