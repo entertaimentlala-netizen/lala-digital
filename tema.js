@@ -152,9 +152,109 @@ function temaDariKode(kode){
 }
 const urlTema=t=>`contoh.html?tema=${t.kode}&to=Bapak%2FIbu%20Tamu%20Undangan`;
 
+/* ---------- Premium Bebas Desain ----------
+   Pembeli Premium bebas menggabungkan palet/font/ornamen/layout/
+   motif apa pun (tanpa aturan kategori), atau warna custom sendiri.
+   Kode desain: LDC-<palet>-<ornamen>-<font>-<layout>-<motif>
+   warna custom: LDC-X-<ornamen>-<font>-<layout>-<motif>-<24 hex:
+   latar+utama+aksen+sampul>. Kode bisa dibuka lagi persis sama di
+   contoh.html?desain=<kode>. */
+function _rgb(hex){
+  const c=String(hex).replace('#','');
+  return [0,2,4].map(i=>parseInt(c.substr(i,2),16));
+}
+function _hex(rgb){
+  return '#'+rgb.map(v=>Math.max(0,Math.min(255,Math.round(v)))
+    .toString(16).padStart(2,'0')).join('');
+}
+/* campur dua warna hex, t=0 hasil a, t=1 hasil b */
+function campur(a,b,t){
+  const x=_rgb(a),y=_rgb(b);
+  return _hex(x.map((v,i)=>v+(y[i]-v)*t));
+}
+/* turunkan palet lengkap yang terbaca dari 4 warna pilihan pembeli.
+   Teks utama/sekunder dan tinta sampul dipilih otomatis yang paling
+   kontras; warna judul/aksen yang terlalu dekat latar diperingatkan. */
+function paletDariWarna(w){
+  const bg=w.bg, utama=w.utama, aksen=w.aksen, sampul=w.sampul;
+  const gelap=_lum(bg)<0.18;
+  const ink=kontras('#211a12',bg)>=kontras('#f8f3e9',bg)?'#211a12':'#f8f3e9';
+  const card=gelap?campur(bg,'#ffffff',0.09):campur(bg,'#ffffff',0.65);
+  let muted=campur(ink,bg,0.38);
+  for(let i=0;i<12&&kontras(muted,bg)<4.5;i++) muted=campur(muted,ink,0.18);
+  const cover=[sampul,campur(sampul,'#000000',0.45)];
+  const tintaSampul=['#ffffff','#211a12']
+    .map(c=>[c,Math.min(kontras(c,cover[0]),kontras(c,cover[1]))])
+    .sort((a,b)=>b[1]-a[1])[0];
+  const peringatan=[];
+  if(kontras(ink,bg)<7)
+    peringatan.push('Warna latar terlalu di tengah (tidak cukup terang/gelap), teks jadi kurang tegas. Geser latar lebih terang atau lebih gelap.');
+  if(kontras(utama,bg)<3)
+    peringatan.push('Warna judul terlalu dekat dengan warna latar, judul sulit dibaca. Pilih warna judul yang lebih gelap/terang dari latar.');
+  if(kontras(aksen,bg)<3)
+    peringatan.push('Warna aksen terlalu dekat dengan warna latar, tombol dan hiasan jadi samar.');
+  if(tintaSampul[1]<4.5)
+    peringatan.push('Warna sampul terlalu di tengah, tulisan di sampul kurang tegas. Geser warna sampul lebih gelap atau lebih terang.');
+  return {
+    palet:{n:'Warna Custom',k:'custom',i:'🎨',bg,card,ink,muted,utama,aksen,
+      aksen2:campur(aksen,bg,0.75),cover,coverInk:tintaSampul[0],gelap:gelap?1:0},
+    peringatan
+  };
+}
+/* geser warna menjauhi latar sampai kontrasnya cukup (perbaiki otomatis) */
+function perbaikiKontras(warna,bg,target){
+  const ke=kontras('#000000',bg)>=kontras('#ffffff',bg)?'#000000':'#ffffff';
+  let hasil=warna;
+  for(let i=0;i<24&&kontras(hasil,bg)<target;i++) hasil=campur(hasil,ke,0.12);
+  return hasil;
+}
+function kodeDesain(s){
+  const ekor=`${pad2(s.ornamen)}-${pad2(s.font)}-${pad2(s.layout)}-${pad2(s.motif)}`;
+  if(s.warna){
+    const hex=[s.warna.bg,s.warna.utama,s.warna.aksen,s.warna.sampul]
+      .map(c=>c.replace('#','').toUpperCase()).join('');
+    return `LDC-X-${ekor}-${hex}`;
+  }
+  return `LDC-${pad2(s.palet)}-${ekor}`;
+}
+function desainDariKode(kode){
+  const teks=String(kode||'').trim().toUpperCase();
+  let m=/^LDC-(\d{2})-(\d{2})-(\d{2})-(\d{2})-(\d{2})$/.exec(teks);
+  if(m){
+    const [pi,oi,fi,li,mi]=m.slice(1).map(x=>parseInt(x,10)-1);
+    if(!PALET[pi]||!ORNAMEN[oi]||!FONT[fi]||!LAYOUT[li]||!MOTIF[mi]) return null;
+    return {kode:teks,paletObj:PALET[pi],palet:pi,warna:null,peringatan:[],
+      nama:`${PALET[pi].n} ${ORNAMEN[oi].ep} ${FONT[fi].ep}`,
+      ornamen:oi,font:fi,layout:li,motif:mi};
+  }
+  m=/^LDC-X-(\d{2})-(\d{2})-(\d{2})-(\d{2})-([0-9A-F]{24})$/.exec(teks);
+  if(m){
+    const [oi,fi,li,mi]=m.slice(1,5).map(x=>parseInt(x,10)-1);
+    if(!ORNAMEN[oi]||!FONT[fi]||!LAYOUT[li]||!MOTIF[mi]) return null;
+    const h=m[5];
+    const warna={bg:'#'+h.slice(0,6).toLowerCase(),utama:'#'+h.slice(6,12).toLowerCase(),
+      aksen:'#'+h.slice(12,18).toLowerCase(),sampul:'#'+h.slice(18,24).toLowerCase()};
+    const {palet,peringatan}=paletDariWarna(warna);
+    return {kode:teks,paletObj:palet,palet:null,warna,peringatan,
+      nama:`Desain Custom ${ORNAMEN[oi].ep} ${FONT[fi].ep}`,
+      ornamen:oi,font:fi,layout:li,motif:mi};
+  }
+  return null;
+}
+
 /* ---------- terapkan tema ke halaman contoh ---------- */
 function terapkanTema(t){
-  const p=PALET[t.palet], b=document.body;
+  terapkanPalet(PALET[t.palet],t,
+    `Tema <b>${t.nama}</b> · Kode <b>${t.kode}</b>`,
+    'Halo LALA DIGITAL, saya mau pesan undangan tema '+t.nama+' (kode '+t.kode+')');
+}
+function terapkanDesain(d){
+  terapkanPalet(d.paletObj,d,
+    `Desain Bebas Premium <b>${d.nama}</b> · Kode <b>${d.kode}</b>`,
+    'Halo LALA DIGITAL, saya mau pesan undangan Premium Bebas Desain kode '+d.kode);
+}
+function terapkanPalet(p,t,labelHtml,pesanWa){
+  const b=document.body;
   b.classList.add('tema-custom');
   b.dataset.tema='custom';
   b.dataset.ornamen=t.ornamen; b.dataset.layout=t.layout; b.dataset.motif=t.motif;
@@ -174,8 +274,8 @@ function terapkanTema(t){
   const label=document.getElementById('labelTema');
   if(label){
     label.hidden=false;
-    label.innerHTML=`Tema <b>${t.nama}</b> · Kode <b>${t.kode}</b> · `+
-      `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent('Halo LALA DIGITAL, saya mau pesan undangan tema '+t.nama+' (kode '+t.kode+')')}">Pesan tema ini</a>`;
+    label.innerHTML=`${labelHtml} · `+
+      `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent(pesanWa)}">Pesan desain ini</a>`;
   }
   document.title=`Undangan Rizki & Ayu — Tema ${t.nama} (${t.kode}) | LALA DIGITAL`;
   window.__temaCustom=t;
@@ -254,13 +354,16 @@ function pasangGaleri(){
 /* ---------- boot ---------- */
 if(typeof document!=='undefined'){
   const q=new URLSearchParams(location.search);
+  const d=desainDariKode(q.get('desain'));
   const t=temaDariKode(q.get('tema'));
-  if(t&&document.getElementById('cover')) terapkanTema(t);
+  if(d&&document.getElementById('cover')) terapkanDesain(d);
+  else if(t&&document.getElementById('cover')) terapkanTema(t);
   pasangGaleri();
   const totalEl=document.getElementById('totalTema');
   if(totalEl&&!document.getElementById('galeriTema'))
     totalEl.textContent=semuaTema().length.toLocaleString('id-ID');
 }
 if(typeof module!=='undefined'&&module.exports){
-  module.exports={PALET,ORNAMEN,FONT,LAYOUT,MOTIF,ATURAN,kontras,paletLolos,semuaTema,temaDariKode};
+  module.exports={PALET,ORNAMEN,FONT,LAYOUT,MOTIF,ATURAN,kontras,paletLolos,semuaTema,temaDariKode,
+    campur,paletDariWarna,perbaikiKontras,kodeDesain,desainDariKode};
 }

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Bebas Desain Premium | LALA DIGITAL</title>
+<meta name="description" content="Khusus paket Premium LALA DIGITAL: rancang undangan Anda sendiri. Pilih bebas palet warna atau warna custom, huruf, bingkai, layout sampul, dan motif, lihat pratinjaunya langsung, lalu pesan dengan kode desain Anda.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio Bebas Desain Premium — LALA DIGITAL">
+<meta property="og:description" content="Rancang undangan pernikahan Anda sendiri: warna, huruf, bingkai, layout, dan motif bebas dipilih, pratinjau langsung berubah.">
+<meta property="og:image" content="favicon.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Dancing+Script:wght@600;700&family=EB+Garamond:wght@600;700&family=Great+Vibes&family=Herr+Von+Muellerhoff&family=Jost:wght@500;600&family=Libre+Baskerville:wght@400;700&family=Marcellus&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Quicksand:wght@600;700&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="nav">
+<a class="logo" href="index.html"><img src="favicon.svg" alt="Logo LALA DIGITAL">LALA&nbsp;<span>DIGITAL</span></a>
+<nav class="menu"><a href="index.html#tema">Tema</a><a href="index.html#galeri">4.800 Tema</a><a href="studio.html">Studio Desain</a><a href="index.html#harga">Harga</a></nav>
+<a class="btn wa" href="index.html#harga">Paket Premium Rp49.000</a>
+</div></header>
+
+<div class="hero studio-hero"><div class="wrap">
+<span class="badge">🎨 Khusus Paket Premium · Bebas Desain</span>
+<h1>Studio Bebas Desain<span class="script">Rancang Sendiri</span></h1>
+<p class="lead">Tidak menemukan tema yang persis selera Anda dari 4.800 tema premium? Di sini Anda bebas menggabungkan semuanya: <b>palet warna atau warna custom Anda sendiri</b>, pasangan huruf, bingkai ornamen, layout sampul, dan motif latar. Pratinjau berubah seketika, dan hasil rancangan Anda menjadi <b>kode desain</b> yang tinggal disebutkan saat pesan.</p>
+</div></div>
+
+<section class="studio"><div class="wrap studio-grid">
+
+<div class="studio-kontrol">
+<div class="studio-langkah"><span>1</span><div><h2>Palet Warna Premium</h2><p>25 palet terkurasi, bebas dipadukan dengan apa pun.</p></div></div>
+<div class="pilihan pilihan-palet" id="pilihanPalet" role="group" aria-label="Pilih palet warna"></div>
+
+<div class="studio-langkah"><span>2</span><div><h2>Atau Warna Custom Sendiri</h2><p>Geser warnanya sesuka hati. Teks dan tinta sampul kami sesuaikan otomatis agar tetap terbaca, dan kami beri peringatan bila warna terlalu dekat.</p></div></div>
+<div class="warna-custom" id="warnaCustom">
+<label>Warna latar<input type="color" id="warnaBg" value="#faf5ec"><span id="hexBg">#faf5ec</span></label>
+<label>Warna judul<input type="color" id="warnaUtama" value="#3b2416"><span id="hexUtama">#3b2416</span></label>
+<label>Warna aksen<input type="color" id="warnaAksen" value="#a87f2e"><span id="hexAksen">#a87f2e</span></label>
+<label>Warna sampul<input type="color" id="warnaSampul" value="#6b4426"><span id="hexSampul">#6b4426</span></label>
+</div>
+<div class="peringatan" id="peringatan" hidden></div>
+<div class="studio-aksi-kecil">
+<button class="btn ghost" id="btnPerbaiki" type="button" hidden>✨ Perbaiki Kontras Otomatis</button>
+<button class="btn ghost" id="btnResetWarna" type="button" hidden>Kembali ke Palet Premium</button>
+</div>
+
+<div class="studio-langkah"><span>3</span><div><h2>Pasangan Huruf</h2><p>Huruf nama mempelai dan huruf judul.</p></div></div>
+<div class="pilihan pilihan-font" id="pilihanFont" role="group" aria-label="Pilih pasangan huruf"></div>
+
+<div class="studio-langkah"><span>4</span><div><h2>Bingkai Ornamen Sampul</h2></div></div>
+<div class="pilihan" id="pilihanOrnamen" role="group" aria-label="Pilih bingkai ornamen"></div>
+
+<div class="studio-langkah"><span>5</span><div><h2>Layout Sampul</h2><p>Letak isi sampul undangan.</p></div></div>
+<div class="pilihan" id="pilihanLayout" role="group" aria-label="Pilih layout sampul"></div>
+
+<div class="studio-langkah"><span>6</span><div><h2>Motif Latar</h2></div></div>
+<div class="pilihan" id="pilihanMotif" role="group" aria-label="Pilih motif latar"></div>
+
+<div class="studio-aksi-kecil">
+<button class="btn ghost" id="btnAcak" type="button">🎲 Acak Desain</button>
+<button class="btn ghost" id="btnReset" type="button">↺ Ulangi dari Awal</button>
+</div>
+</div>
+
+<aside class="studio-sisi">
+<div class="studio-pratinjau">
+<div class="pv-tab" role="group" aria-label="Pratinjau">
+<button class="chip aktif" id="tabSampul" type="button">Sampul</button>
+<button class="chip" id="tabIsi" type="button">Isi Undangan</button>
+</div>
+<div class="pv" id="pv" data-ornamen="0" data-layout="0" data-motif="6">
+  <div class="pv-cover" id="pvCover">
+    <div class="bingkai">
+      <div class="pv-simbol" id="pvSimbol">🛕</div>
+      <div class="kecil2">The Wedding Of</div>
+      <div class="script pv-nama">Rizki &amp; Ayu</div>
+      <p class="pv-tgl">SABTU · 14 FEBRUARI 2027</p>
+      <p class="pv-tamu">Kepada Yth.<br>Bapak/Ibu/Saudara/i</p>
+      <div class="pv-nama-tamu">Nama Tamu Anda</div>
+      <span class="pv-buka">💌 Buka Undangan</span>
+    </div>
+  </div>
+  <div class="pv-isi" id="pvIsi" hidden>
+    <div class="pv-blok">
+      <div class="script pv-script-kecil">Save The Date</div>
+      <div class="pv-hitung"><div><b>42</b><span>Hari</span></div><div><b>07</b><span>Jam</span></div><div><b>15</b><span>Menit</span></div><div><b>30</b><span>Detik</span></div></div>
+    </div>
+    <div class="pv-blok">
+      <h3 class="pv-judul">Rangkaian Acara</h3>
+      <div class="pv-kartu"><div class="pv-ikon">🕌</div><h4 class="pv-judul">Akad Nikah</h4>
+      <p class="pv-tanggal">Sabtu, 14 Februari 2027</p>
+      <p>Pukul 09.00 WIB – selesai<br><b>Gedung Serbaguna Contoh</b></p>
+      <span class="pv-btn">📍 Buka Google Maps</span></div>
+    </div>
+    <div class="pv-blok">
+      <div class="script pv-script-kecil">Amplop Digital</div>
+      <div class="pv-amplop"><div class="pv-ikon">💳</div><h4 class="pv-judul">Bank Contoh</h4>
+      <div class="pv-nomor">1234 5678 90</div><p>a.n. Rizki Pratama</p>
+      <span class="pv-btn pv-btn-aksen">Salin Rekening</span></div>
+    </div>
+    <p class="pv-kredit">Dibuat dengan 💌 oleh <b>LALA DIGITAL</b></p>
+  </div>
+</div>
+<p class="pv-catatan">Pratinjau memakai nama contoh. Undangan asli memakai nama, foto, dan data Anda.</p>
+</div>
+
+<div class="studio-hasil">
+<h2>Desain Anda</h2>
+<div class="kode-desain" id="kodeDesain">LDC-01-01-01-01-07</div>
+<ul class="rincian-desain" id="rincianDesain"></ul>
+<a class="btn wa btn-blok" id="btnPesanWa" href="#" target="_blank" rel="noopener">💬 Pesan Premium dengan Desain Ini</a>
+<div class="studio-aksi-kecil tengah-aksi">
+<button class="btn ghost" id="btnSalinKode" type="button">Salin Kode</button>
+<button class="btn ghost" id="btnSalinRincian" type="button">Salin Rincian</button>
+<a class="btn ghost" id="btnPratinjauPenuh" href="#" target="_blank" rel="noopener">Lihat Undangan Penuh ↗</a>
+</div>
+<p class="pv-catatan">Kode desain menyimpan seluruh pilihan Anda. Sebutkan kode ini saat chat, kami buatkan persis seperti pratinjau.</p>
+</div>
+</aside>
+
+</div></section>
+
+<footer><div class="wrap">
+<div class="kolom">
+<div><a class="logo" href="index.html" style="color:#fff"><img src="favicon.svg" alt="Logo LALA DIGITAL">LALA&nbsp;<span>DIGITAL</span></a>
+<p style="margin-top:16px">Undangan digital pernikahan elegan untuk pasangan Indonesia. Fitur lengkap, harga bersahabat, dibuatkan sampai jadi.</p></div>
+<div><h4>Menu</h4><a href="index.html#tema">Tema Unggulan</a><a href="index.html#galeri">4.800 Tema Premium</a><a href="studio.html">Studio Bebas Desain</a><a href="index.html#harga">Harga Paket</a><a href="link-tamu.html">Pembuat Link Tamu</a></div>
+<div><h4>Paket Premium</h4><a href="studio.html">Rancang desain sendiri</a><a href="index.html#harga">Lihat harga Rp49.000</a><a href="contoh.html?tema=elegan">Contoh Elegan Hitam Emas</a></div>
+</div>
+<div class="bawah">© 2026 LALA DIGITAL · Undangan Digital Pernikahan<br>Nomor WhatsApp di halaman ini masih contoh, diganti nomor asli sebelum jualan.</div>
+</div></footer>
+<script src="tema.js"></script>
+<script src="studio.js"></script>
+</body></html>
