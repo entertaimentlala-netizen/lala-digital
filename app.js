@@ -19,20 +19,44 @@ if($('cover')){
   const to=q.get('to');
   if(to){$('namaTamu').textContent=to;const u=$('uNama');if(u)u.value=to;}
   document.body.style.overflow='hidden';
-  let musikNyala=false,audioCtx=null,osilator=null;
+  /* Musik khas tiap tema premium: file musik-<slug>.js dimuat HANYA saat
+     undangan dibuka (lazy), lalu diputar loop. Nama lagu tidak ditampilkan
+     di undangan — katalognya internal (KATALOG-MUSIK-INTERNAL.md). */
+  const SLUG_MUSIK=['jawa-keraton','sunda-priangan','minang-gonjong','bali-pura','elegan-noir','floral-peony','islami-zamrud','rustic-bohemian','minimalis-editorial','romantis-blush','klasik-nala','betawi-ondel','bugis-makassar','dayak-enggang','papua-cenderawasih','tionghoa-peranakan','arab-melayu','korea-pastel','jepang-sakura','eropa-klasik','tropis-pantai'];
+  let musikNyala=false,audioEl=null,musikDimuat=false;
+  function ikonMusik(){
+    $('btnMusik').textContent=musikNyala?'🎵':'🔇';
+    $('btnMusik').classList.toggle('putar',musikNyala);
+    $('btnMusik').setAttribute('aria-label',musikNyala?'Matikan musik':'Nyalakan musik');
+  }
+  function muatMusik(cb){
+    if(musikDimuat){cb(audioEl);return;}
+    musikDimuat=true;
+    const slug=SLUG_MUSIK.includes(q.get('tema'))?q.get('tema'):'klasik-nala';
+    $('btnMusik').textContent='⏳';
+    const sc=document.createElement('script');sc.src='musik-'+slug+'.js';
+    sc.onload=()=>{
+      if(window.MUSIK_DATA&&window.MUSIK_DATA.src){
+        audioEl=new Audio(window.MUSIK_DATA.src);
+        audioEl.loop=true;audioEl.preload='auto';audioEl.volume=0;
+      }
+      cb(audioEl);
+    };
+    sc.onerror=()=>cb(null);
+    document.head.appendChild(sc);
+  }
   function musik(on){
-    musikNyala=on;
-    $('btnMusik').textContent=on?'🎵':'🔇';
-    $('btnMusik').classList.toggle('putar',on);
-    if(on&&!audioCtx){ /* placeholder nada lembut, ganti file musik saat pesanan asli */
-      audioCtx=new(window.AudioContext||window.webkitAudioContext)();
-      const gain=audioCtx.createGain();gain.gain.value=0.04;gain.connect(audioCtx.destination);
-      const nada=[523.25,587.33,659.25,783.99,659.25,587.33];let i=0;
-      const main=()=>{if(!musikNyala)return;osilator=audioCtx.createOscillator();osilator.type='sine';
-        osilator.frequency.value=nada[i++%nada.length];osilator.connect(gain);
-        osilator.start();osilator.stop(audioCtx.currentTime+0.9);setTimeout(main,950);};
-      main();
-    }else if(!on&&osilator){try{osilator.stop();}catch(e){}}
+    musikNyala=on;ikonMusik();
+    if(on){
+      muatMusik(a=>{
+        if(!a||!musikNyala){ikonMusik();return;}
+        a.play().then(()=>{
+          let v=a.volume;const naik=setInterval(()=>{v=Math.min(0.6,v+0.05);a.volume=v;
+            if(v>=0.6||!musikNyala)clearInterval(naik);},90);
+          ikonMusik();
+        }).catch(()=>{musikNyala=false;ikonMusik();});
+      });
+    }else if(audioEl){audioEl.pause();}
   }
   $('btnBuka').addEventListener('click',()=>{
     const bukaIsi=()=>{

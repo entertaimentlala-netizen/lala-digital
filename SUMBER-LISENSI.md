@@ -89,3 +89,16 @@ Foto hanya contoh demo; pesanan asli diganti foto pembeli.
 - Jepang Sakura: Nguyen Hung https://www.pexels.com/photo/japanese-woman-in-a-kimono-at-cherry-blossom-season-11746332/ + Elifinatlasi https://www.pexels.com/photo/women-in-kimonos-enjoying-spring-in-kyoto-32284047/
 - Eropa Klasik: Ulyana Tim https://www.pexels.com/photo/newly-couple-standing-on-the-building-2041101/ + https://www.pexels.com/photo/wedding-couple-walking-on-a-square-in-paris-18156061/
 - Tropis Pantai: Alexandr Molokov https://www.pexels.com/photo/romantic-beach-wedding-in-dominican-republic-36611061/ + Irina Mazur https://www.pexels.com/photo/wedding-altar-on-beach-in-tropical-resort-15679210/
+
+## Musik 21 tema (2026-12-20, orisinal)
+- Tiap tema premium punya musiknya sendiri satu-satu, khas karakternya
+  (gamelan Jawa/Bali, kecapi Sunda/Bugis, talempong Minang, piano jazz Noir,
+  nasyid instrumental Islami, keroncong Betawi, sape Dayak, tifa Papua,
+  guzheng/erhu Peranakan, gambus Arab Melayu, koto Jepang, waltz Eropa,
+  ukulele Tropis, dll).
+- Semua komposisi + sintesis ORISINAL dibuat sendiri untuk NALA DIGITAL,
+  bukan lagu berhak cipta dan bukan unduhan stok (Pixabay dkk), jadi bebas
+  hak cipta dan aman dipakai di template yang dijual tanpa royalti/atribusi.
+- Loop mulus 21-32 detik, MP3 80 kbps base64 di musik-<slug>.js
+  (273-418 KB), dimuat hanya saat undangan dibuka. Nama lagu tidak
+  ditampilkan di undangan; katalog judul internal di KATALOG-MUSIK-INTERNAL.md.
