@@ -160,17 +160,28 @@ function pasangGaleriPremium(){
   const wadah=document.getElementById('galeriPremium');
   if(!wadah) return;
   wadah.innerHTML=TEMA_PREMIUM.map(t=>`
-  <div class="kartu tema reveal">
+  <div class="kartu tema reveal" style="--tema-utama:${t.utama};--tema-aksen:${t.aksen}">
     <div class="mini mini-premium mini-foto layout-${t.layout}" data-mini-tema="${t.slug}" style="background:linear-gradient(165deg,${t.cover[0]},${t.cover[1]});color:${t.coverInk};--font-script:${t.script}">
+      <img class="foto-mini" data-foto-tema="${t.slug}" alt="Foto contoh tema ${escPremium(t.nama)}" loading="lazy" hidden>
+      <span class="tag-mini">${escPremium(t.tag)}</span><span class="harga-mini">mulai Rp15rb</span>
       <img class="ornamen-mini" data-ornamen-tema="${t.slug}" alt="Ornamen ${escPremium(t.nama)}" hidden>${svgPremium(t)}<div class="kecil2">The Wedding Of</div>
       <div class="script" style="color:${t.coverInk}">Rizki &amp; Ayu</div><div class="tgl">14 · 02 · 2027</div>
     </div>
     <div class="isi"><span class="tag">${escPremium(t.tag)}</span><h3>${escPremium(t.nama)}</h3>
     <p>${escPremium(t.desc)}</p>
-    <a class="btn" href="contoh.html?tema=${t.slug}&amp;to=Bapak%2FIbu%20Tamu%20Undangan">Lihat Contoh Live</a></div>
+    <div class="aksi-tema"><a class="btn tema-utama" href="contoh.html?tema=${t.slug}&amp;to=Bapak%2FIbu%20Tamu%20Undangan">Lihat Contoh Live →</a><a class="btn pesan-mini" target="_blank" rel="noopener" href="https://wa.me/6285136947971?text=${encodeURIComponent('Halo NALA DIGITAL, saya mau pesan undangan tema premium '+t.nama)}">💬 Pesan</a></div></div>
   </div>`).join('');
-  const muatGaleri=()=>muatThumbTema(()=>{const T=window.THUMB_TEMA||{};wadah.querySelectorAll('[data-mini-tema]').forEach(m=>{const a=T[m.dataset.miniTema];if(!a)return;m.style.backgroundImage=`url(${a.thumb})`;const img=m.querySelector('[data-ornamen-tema]');if(img&&a.ornamen){img.src=a.ornamen;img.hidden=false;const svg=m.querySelector('.ornamen-premium');if(svg)svg.remove();}});});
-  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();muatGaleri();}},{rootMargin:'700px'});io.observe(wadah);}else muatGaleri();
+  const muatGaleri=()=>muatThumbTema(()=>{const T=window.THUMB_TEMA||{};
+    /* foto asli di mockup HP hero toko */
+    const layar=document.querySelector('.phone .screen');
+    if(layar&&T['jawa-keraton']&&!layar.querySelector('.foto-hero')){
+      const fh=document.createElement('img');fh.className='foto-hero';fh.src=T['jawa-keraton'].thumb;fh.alt='Contoh undangan tema Jawa Keraton';
+      layar.prepend(fh);const g=layar.querySelector('.gunungan');if(g)g.remove();}
+    wadah.querySelectorAll('[data-mini-tema]').forEach(m=>{const a=T[m.dataset.miniTema];if(!a)return;
+      const foto=m.querySelector('[data-foto-tema]');
+      if(foto&&a.thumb){foto.src=a.thumb;foto.hidden=false;}else m.style.backgroundImage=`url(${a.thumb})`;
+      const img=m.querySelector('[data-ornamen-tema]');if(img&&a.ornamen){img.src=a.ornamen;img.hidden=false;const svg=m.querySelector('.ornamen-premium');if(svg)svg.remove();}});});
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();muatGaleri();}},{rootMargin:'700px'});io.observe(wadah);const heroEl=document.querySelector('.hero');if(heroEl)io.observe(heroEl);}else muatGaleri();
   if(window.__pengamatReveal) wadah.querySelectorAll('.reveal').forEach(el=>window.__pengamatReveal.observe(el));
   else wadah.querySelectorAll('.reveal').forEach(el=>el.classList.add('tampil'));
 }

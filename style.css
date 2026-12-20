@@ -1238,3 +1238,135 @@ body[data-gaya="kartu-klasik"] .transisi-ornamen{background:rgba(244,246,250,.94
   .partikel,.motif-pembuka,.percik,.kilau-sapu{display:none!important}
   .transisi-ornamen{display:none!important}
 }
+
+/* ============================================================
+   UPGRADE DAYA TARIK — toko + 11 tema (profesional, halus)
+   Menambah di atas gaya khas yang sudah beda-beda, tidak
+   menyamakan font/ornamen/animasi/bentuk antar tema.
+   ============================================================ */
+::selection{background:#c9a24b;color:#241407}
+:focus-visible{outline:3px solid rgba(201,162,75,.75);outline-offset:3px;border-radius:8px}
+h1,h2{text-wrap:balance}
+p{text-wrap:pretty}
+/* tombol: kilau sapu halus + tekan terasa */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.38) 50%,transparent 68%);transform:translateX(-130%);transition:transform .7s ease}
+.btn:hover::after{transform:translateX(130%)}
+.btn:active{transform:translateY(0) scale(.98)}
+/* header lebih premium */
+header{box-shadow:0 10px 34px rgba(59,36,22,.10)}
+.logo img{box-shadow:0 8px 20px rgba(59,36,22,.25)}
+nav.menu a{position:relative;padding:6px 0}
+nav.menu a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,var(--emas),var(--emas2));transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+nav.menu a:hover::after{transform:scaleX(1)}
+/* hero: kedalaman, cincin ornamen, chip melayang */
+.hero{position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border:1.5px solid rgba(201,162,75,.35);border-radius:50%;pointer-events:none}
+.hero::before{width:520px;height:520px;right:-190px;top:-260px;box-shadow:0 0 0 46px rgba(201,162,75,.06),0 0 0 110px rgba(201,162,75,.045)}
+.hero::after{width:340px;height:340px;left:-170px;bottom:-210px;box-shadow:0 0 0 38px rgba(201,162,75,.06)}
+.hero-grid{position:relative;z-index:1}
+.hero h1{letter-spacing:-.5px}
+.hero h1 .script{background:linear-gradient(100deg,#a87f2e,#e8cf8f 38%,#c9a24b 58%,#f3d98b 78%,#a87f2e);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:kilauEmas 6s linear infinite;padding-bottom:.08em}
+.badge{animation:napas 5s ease-in-out infinite}
+.phone-wrap{position:relative}
+.phone{box-shadow:0 50px 100px rgba(59,36,22,.42),0 0 0 1px rgba(232,207,143,.35)}
+.screen .foto-hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 16%;opacity:.92}
+.screen::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,8,2,.30),rgba(18,8,2,.06) 38%,rgba(14,6,1,.88) 96%)}
+.screen>*{position:relative;z-index:2}
+.screen .script{text-shadow:0 4px 22px rgba(0,0,0,.75)}
+.screen .buka{box-shadow:0 12px 28px rgba(0,0,0,.45),0 0 0 0 rgba(243,217,139,.5);animation:denyutEmas 2.4s infinite}
+.chip-hero{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;background:rgba(255,253,247,.94);backdrop-filter:blur(8px);border:1px solid rgba(201,162,75,.55);color:var(--coklat);font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px;box-shadow:0 18px 40px rgba(59,36,22,.24);animation:melayang 6s ease-in-out infinite;white-space:nowrap}
+.chip-hero small{display:block;font-weight:600;color:var(--muted);font-size:11px}
+.chip-hero.kiri{left:-8px;top:16%}
+.chip-hero.kanan{right:-8px;bottom:15%;animation-delay:-3s}
+@media(max-width:560px){.chip-hero.kiri{left:0}.chip-hero.kanan{right:0}.phone{width:262px;height:528px}}
+/* strip kepercayaan berjalan */
+.strip{overflow:hidden;background:linear-gradient(90deg,#241407,var(--coklat2),#241407);color:#f3d98b;padding:13px 0;border-block:1px solid rgba(232,207,143,.35)}
+.strip-track{display:flex;gap:0;width:max-content;animation:stripJalan 30s linear infinite}
+.strip:hover .strip-track{animation-play-state:paused}
+.strip-track span{padding:0 26px;font-weight:700;font-size:13.5px;letter-spacing:1.6px;text-transform:uppercase;white-space:nowrap}
+.strip-track i{color:var(--emas);font-style:normal}
+@keyframes stripJalan{to{transform:translateX(-50%)}}
+/* judul bagian berbingkai garis */
+.judul{position:relative}
+.ornamen{display:flex;align-items:center;justify-content:center;gap:16px}
+.ornamen::before,.ornamen::after{content:"";height:1px;width:min(110px,24vw);background:linear-gradient(90deg,transparent,var(--emas))}
+.ornamen::after{background:linear-gradient(90deg,var(--emas),transparent)}
+/* reveal berjenjang di grid */
+.grid>.reveal:nth-child(3n+2),.harga-grid>.reveal:nth-child(2),.langkah>.reveal:nth-child(2){transition-delay:.08s}
+.grid>.reveal:nth-child(3n),.harga-grid>.reveal:nth-child(3),.langkah>.reveal:nth-child(3){transition-delay:.16s}
+.langkah>.reveal:nth-child(4){transition-delay:.24s}
+/* kartu fitur & langkah & testimoni */
+.kartu,.step,.testi{position:relative;overflow:hidden}
+.kartu::before,.step::before,.testi::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--emas),var(--emas2),var(--emas));transform:scaleX(0);transform-origin:left;transition:transform .5s ease}
+.kartu:hover::before,.step:hover::before,.testi:hover::before{transform:scaleX(1)}
+.kartu .ikon{background:linear-gradient(145deg,#fff8e7,#ecd9ae);border:1px solid rgba(201,162,75,.45);box-shadow:inset 0 1px 0 #fff,0 12px 24px rgba(168,127,46,.22);transition:transform .35s ease}
+.kartu:hover .ikon{transform:translateY(-3px) rotate(-4deg) scale(1.06)}
+.step{transition:transform .3s ease,box-shadow .3s ease}
+.step:hover{transform:translateY(-5px);box-shadow:var(--bayang)}
+.testi{transition:transform .3s ease,box-shadow .3s ease}
+.testi:hover{transform:translateY(-5px);box-shadow:var(--bayang)}
+.testi .bintang{text-shadow:0 3px 10px rgba(201,162,75,.45)}
+/* kartu galeri tema: foto hidup, aksen warna tema sendiri */
+#galeriPremium .tema{border:1px solid color-mix(in srgb,var(--tema-aksen,#c9a24b) 42%,transparent);box-shadow:0 14px 36px rgba(59,36,22,.12);transition:transform .4s cubic-bezier(.2,.8,.25,1),box-shadow .4s ease}
+#galeriPremium .tema:hover{transform:translateY(-8px);box-shadow:0 34px 64px rgba(59,36,22,.26)}
+.mini-foto .foto-mini{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 16%;transition:transform 1.1s cubic-bezier(.2,.8,.25,1);z-index:0}
+#galeriPremium .tema:hover .foto-mini{transform:scale(1.09)}
+.mini-foto .harga-mini{position:absolute;top:16px;right:16px;z-index:3;background:rgba(20,12,6,.78);backdrop-filter:blur(6px);color:#fbe9b7;border:1px solid rgba(243,217,139,.65);font-weight:800;font-size:12px;letter-spacing:.4px;padding:7px 13px;border-radius:999px}
+.mini-foto .tag-mini{position:absolute;top:16px;left:16px;z-index:3;background:rgba(255,253,247,.92);color:var(--coklat);font-weight:800;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+#galeriPremium .tema .isi{position:relative;background:linear-gradient(180deg,#fff,#fffaf0)}
+#galeriPremium .tema .isi::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--tema-utama,#3b2416),var(--tema-aksen,#c9a24b))}
+#galeriPremium .tema h3{font-size:23px}
+.aksi-tema{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.aksi-tema .btn{margin-top:0!important;flex:1;justify-content:center;white-space:nowrap}
+.btn.tema-utama{background:linear-gradient(135deg,var(--tema-aksen,#c9a24b),var(--tema-utama,#3b2416));border-color:var(--tema-utama,#3b2416)}
+.btn.pesan-mini{flex:0 1 auto;background:#fff;color:#128c4a;border:1.5px solid rgba(37,211,102,.65);box-shadow:none}
+.btn.pesan-mini:hover{background:#eafff2}
+/* harga & CTA */
+.paket{transition:transform .35s ease,box-shadow .35s ease}
+.paket:hover{transform:translateY(-7px);box-shadow:0 30px 60px rgba(59,36,22,.22)}
+.paket.unggulan:hover{transform:scale(1.04) translateY(-7px)}
+@media(max-width:880px){.paket.unggulan:hover{transform:translateY(-7px)}}
+.paket .laris{animation:napas 4.5s ease-in-out infinite;box-shadow:0 12px 26px rgba(168,127,46,.45)}
+.paket .nominal{letter-spacing:-1px}
+.cta{position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.14) 50%,transparent 66%);transform:translateX(-120%);animation:sapuCta 6s ease-in-out infinite;pointer-events:none}
+@keyframes sapuCta{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.cta>*{position:relative;z-index:1}
+.tabel-wrap{border:1px solid rgba(201,162,75,.4)}
+tbody tr{transition:background .2s ease}
+tbody tr:hover{background:#fffaf0}
+details{transition:box-shadow .3s ease,border-color .3s ease}
+details[open]{border-color:var(--emas);box-shadow:0 16px 36px rgba(59,36,22,.12)}
+.wa-float{transition:transform .25s ease}
+.wa-float:hover{transform:translateY(-3px) scale(1.03)}
+/* ===== sampul undangan 11 tema: lebih memukau, tetap khas ===== */
+body.premium .cover .script{text-shadow:0 5px 26px rgba(0,0,0,.55)}
+body[data-gaya="split-lembar"] .cover .script,body[data-gaya="arch-krem"] .cover .script,
+body[data-gaya="kartu-klasik"] .cover .script{text-shadow:0 3px 16px rgba(59,36,22,.18)}
+body.premium .cover .nama-tamu{display:inline-block;padding:8px 22px;border-radius:999px;background:rgba(0,0,0,.26);border:1px solid color-mix(in srgb,var(--cover-ink) 55%,transparent);backdrop-filter:blur(6px);text-shadow:0 2px 12px rgba(0,0,0,.6)}
+body[data-gaya="split-lembar"] .cover .nama-tamu,body[data-gaya="arch-krem"] .cover .nama-tamu,
+body[data-gaya="kartu-klasik"] .cover .nama-tamu{background:rgba(255,255,255,.72);border-color:rgba(201,162,75,.6);text-shadow:none}
+body.premium #btnBuka{box-shadow:0 16px 36px rgba(0,0,0,.42),0 0 0 0 rgba(243,217,139,.45);animation:denyutEmas 2.6s infinite}
+body[data-gaya="editorial-kiri"] #btnBuka,body[data-gaya="kartu-klasik"] #btnBuka{animation:none}
+body.tema-aset .foto-sampul img{animation:kenburns 20s ease-in-out infinite alternate}
+body[data-gaya="split-lembar"] .foto-sampul img,body[data-gaya="arch-krem"] .foto-sampul img,
+body[data-gaya="gerbang-kubah"] .foto-sampul img,body[data-gaya="atap-gonjong"] .foto-sampul img{animation-duration:16s}
+body[data-gaya="medali-deco"] .foto-sampul img,body[data-gaya="kartu-bunga"] .foto-sampul img,
+body[data-gaya="oval-kartu"] .foto-sampul img,body[data-gaya="kartu-klasik"] .foto-sampul img{animation:kenburns 14s ease-in-out infinite alternate}
+body[data-gaya="editorial-kiri"] .foto-sampul img{animation:none}
+/* isi undangan: kedalaman halus tanpa menyamakan gaya */
+body.premium .acara,body.premium form.rsvp,body.premium .ucapan{box-shadow:0 22px 48px rgba(0,0,0,.13)}
+body.premium .galeri button{transition:transform .45s cubic-bezier(.2,.8,.25,1),filter .45s ease,box-shadow .45s ease}
+body.premium .galeri button:hover{filter:brightness(1.07) saturate(1.06);box-shadow:0 26px 50px rgba(0,0,0,.28)}
+body.premium .hitung div{box-shadow:0 18px 36px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.28)}
+body.premium .amplop{box-shadow:0 28px 56px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.25)}
+body.premium .label-tema{border:1px solid rgba(243,217,139,.45)}
+body.premium .label-tema a{text-decoration:none}
+body.premium .label-tema a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){
+  .hero h1 .script,.badge,.chip-hero,.screen .buka,.strip-track,.cta::after,
+  .paket .laris,body.premium #btnBuka,body.tema-aset .foto-sampul img{animation:none!important}
+  .btn::after{display:none}
+  #galeriPremium .tema:hover,.kartu:hover,.step:hover,.testi:hover,.paket:hover{transform:none}
+}
