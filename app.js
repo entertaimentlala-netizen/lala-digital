@@ -69,14 +69,29 @@ if($('cover')){
     if(e.key==='ArrowLeft')tampilFoto(idx-1);
     if(e.key==='ArrowRight')tampilFoto(idx+1);});
   /* ucapan demo */
-  const contoh=[{n:'Keluarga H. Slamet',h:'Hadir',p:'Barakallah, semoga lancar sampai hari H, sakinah mawaddah warahmah.'},
-                {n:'Teman Alumni',h:'Hadir',p:'Selamat Rizki & Ayu! Sampai jumpa di Bojonegoro.'}];
+  const contoh=[{n:'Keluarga H. Slamet',h:'Hadir',j:'2 orang',p:'Barakallah, semoga lancar sampai hari H, sakinah mawaddah warahmah.'},
+                {n:'Teman Alumni',h:'Hadir',j:'1 orang',p:'Selamat Rizki & Ayu! Sampai jumpa di Bojonegoro.'},
+                {n:'Sahabat Ayu',h:'Hadir',j:'2 orang',p:'Akhirnya! Semoga dilancarkan segala persiapannya, langgeng sampai kakek nenek.'},
+                {n:'Keluarga Tuban',h:'Masih Ragu',j:'1 orang',p:'Insya Allah diusahakan hadir. Doa terbaik untuk kedua mempelai.'}];
   const tampil=()=>{$('daftarUcapan').innerHTML=contoh.map(u=>
-    `<div class="ucapan"><b>${esc(u.n)}</b> <span class="status">· ${esc(u.h)}</span><p>${esc(u.p)}</p></div>`).join('');};
+    `<div class="ucapan"><b>${esc(u.n)}</b> <span class="status">· ${esc(u.h)}${u.j?' · '+esc(u.j):''}</span><p>${esc(u.p)}</p></div>`).join('');
+    const hadir=contoh.filter(u=>u.h==='Hadir').length;
+    const ringkas=$('ringkasUcapan');if(ringkas)ringkas.textContent=contoh.length+' ucapan masuk · '+hadir+' konfirmasi hadir (demo)';};
   tampil();
+  const pesanEl=$('uPesan'),counterEl=$('uCounter');
+  if(pesanEl&&counterEl)pesanEl.addEventListener('input',()=>counterEl.textContent=String(pesanEl.value.length));
+  const btnIcs=$('btnIcs');
+  if(btnIcs)btnIcs.addEventListener('click',()=>{
+    const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NALA DIGITAL//Undangan//ID','BEGIN:VEVENT',
+    'UID:rizki-ayu-20270214@nala-digital','DTSTAMP:20261220T000000Z','DTSTART:20270214T020000Z','DTEND:20270214T060000Z',
+    'SUMMARY:Pernikahan Rizki & Ayu','LOCATION:Gedung Serbaguna Contoh\, Jl. Merdeka No. 1\, Bojonegoro',
+    'DESCRIPTION:Akad nikah pukul 09.00 WIB\, resepsi 11.00-13.00 WIB. Contoh undangan NALA DIGITAL.',
+    'END:VEVENT','END:VCALENDAR'].join('\r\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+    a.download='pernikahan-rizki-ayu.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);});
   $('formUcapan').addEventListener('submit',e=>{e.preventDefault();
-    contoh.unshift({n:$('uNama').value.trim(),h:$('uHadir').value,p:$('uPesan').value.trim()});
-    tampil();$('uPesan').value='';});
+    contoh.unshift({n:$('uNama').value.trim(),h:$('uHadir').value,j:$('uJumlah')?$('uJumlah').value:'',p:$('uPesan').value.trim()});
+    tampil();$('uPesan').value='';const c=$('uCounter');if(c)c.textContent='0';});
 }
 
 /* ===== pembuat link tamu ===== */

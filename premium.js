@@ -78,17 +78,17 @@ const KARAKTER_TEMA={
 /* GAYA DESAIN tiap tema: beda beneran, bukan satu cetakan ganti kulit.
    gaya = tata letak sampul; urutan = ritme susunan bagian undangan. */
 const GAYA_TEMA={
- 'jawa-keraton':{gaya:'sinematik-keraton',urutan:['ayat','profil','hitung','acara','galeri','rsvp','amplop']},
- 'sunda-priangan':{gaya:'split-lembar',urutan:['profil','ayat','galeri','hitung','acara','amplop','rsvp']},
- 'minang-gonjong':{gaya:'atap-gonjong',urutan:['hitung','profil','acara','ayat','galeri','rsvp','amplop']},
- 'bali-pura':{gaya:'sinematik-kiri',urutan:['galeri','profil','ayat','acara','hitung','amplop','rsvp']},
- 'elegan-noir':{gaya:'medali-deco',urutan:['profil','hitung','galeri','acara','ayat','amplop','rsvp']},
- 'floral-peony':{gaya:'kartu-bunga',urutan:['ayat','galeri','profil','hitung','acara','rsvp','amplop']},
- 'islami-zamrud':{gaya:'gerbang-kubah',urutan:['ayat','profil','acara','hitung','galeri','amplop','rsvp']},
- 'rustic-bohemian':{gaya:'arch-krem',urutan:['galeri','ayat','profil','acara','hitung','rsvp','amplop']},
- 'minimalis-editorial':{gaya:'editorial-kiri',urutan:['profil','galeri','acara','hitung','ayat','amplop','rsvp']},
- 'romantis-blush':{gaya:'oval-kartu',urutan:['profil','ayat','galeri','hitung','acara','rsvp','amplop']},
- 'klasik-nala':{gaya:'kartu-klasik',urutan:['ayat','profil','acara','hitung','galeri','rsvp','amplop']}};
+ 'jawa-keraton':{gaya:'sinematik-keraton',urutan:['ayat','profil','cerita','hitung','acara','galeri','rsvp','amplop','protokol']},
+ 'sunda-priangan':{gaya:'split-lembar',urutan:['profil','ayat','galeri','cerita','hitung','acara','amplop','rsvp','protokol']},
+ 'minang-gonjong':{gaya:'atap-gonjong',urutan:['hitung','profil','acara','ayat','cerita','galeri','rsvp','amplop','protokol']},
+ 'bali-pura':{gaya:'sinematik-kiri',urutan:['galeri','profil','ayat','cerita','acara','hitung','amplop','rsvp','protokol']},
+ 'elegan-noir':{gaya:'medali-deco',urutan:['profil','hitung','galeri','acara','cerita','ayat','amplop','rsvp','protokol']},
+ 'floral-peony':{gaya:'kartu-bunga',urutan:['ayat','galeri','profil','cerita','hitung','acara','rsvp','amplop','protokol']},
+ 'islami-zamrud':{gaya:'gerbang-kubah',urutan:['ayat','profil','acara','hitung','cerita','galeri','amplop','rsvp','protokol']},
+ 'rustic-bohemian':{gaya:'arch-krem',urutan:['galeri','ayat','profil','cerita','acara','hitung','rsvp','amplop','protokol']},
+ 'minimalis-editorial':{gaya:'editorial-kiri',urutan:['profil','galeri','acara','hitung','cerita','ayat','amplop','rsvp','protokol']},
+ 'romantis-blush':{gaya:'oval-kartu',urutan:['profil','ayat','galeri','cerita','hitung','acara','rsvp','amplop','protokol']},
+ 'klasik-nala':{gaya:'kartu-klasik',urutan:['ayat','profil','acara','hitung','galeri','cerita','rsvp','amplop','protokol']}};
 
 /* ===== EFEK KHAS TIAP TEMA: partikel, motif melayang, sudut =====
    Tidak ada elemen generik berulang: kupu/burung emoji, ❀, percik,
@@ -202,9 +202,9 @@ function terapkanPremium(t){
   const gt=GAYA_TEMA[t.slug]||{}; b.dataset.gaya=gt.gaya||'';
   const isiEl=document.getElementById('isi');
   if(isiEl&&gt.urutan){
-    const namaBagian=['ayat','profil','hitung','acara','galeri','rsvp','amplop'];
+    const namaBagian=['ayat','profil','hitung','acara','galeri','cerita','rsvp','amplop','protokol'];
     const blok=[...isiEl.querySelectorAll(':scope > .blok')];
-    blok.forEach((el,i)=>{if(namaBagian[i])el.dataset.bagian=namaBagian[i];});
+    blok.forEach((el,i)=>{if(!el.dataset.bagian&&namaBagian[i])el.dataset.bagian=namaBagian[i];});
     const penutupEl=isiEl.querySelector(':scope > .penutup');
     gt.urutan.forEach(nama=>{const el=blok.find(x=>x.dataset.bagian===nama);if(el)isiEl.appendChild(el);});
     if(penutupEl)isiEl.appendChild(penutupEl);
