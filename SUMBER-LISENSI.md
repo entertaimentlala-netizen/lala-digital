@@ -36,3 +36,20 @@
   berawalan ND-/NDC- (kode lama LD-/LDC- tetap bisa dibuka).
 - Subdomain pilihan bos: **invitend.artadv.my.id** (invite + ND). Belum aktif:
   perlu catatan DNS dari bos di IDCloudHost; CNAME repo masih artadv.my.id.
+
+## Aset 10 tema premium lain (2026-12-20)
+- Kuota AI Canva akun bos habis 100% saat produksi (reset dilaporkan Canva
+  2027-01-01 07:00 WIB); 1 foto Sunda sempat berhasil via Canva
+  (https://www.canva.com/M/MAHeORfEeco) sebelum kuota habis.
+- Agar kualitas tidak menunggu, aset final 10 tema (Sunda, Minang, Bali,
+  Elegan Noir, Floral Peony, Islami Zamrud, Rustic Bohemian, Minimalis
+  Editorial, Romantis Blush, Klasik NALA) dibuat original dengan generator
+  gambar Muse (media.image_gen), prompt sendiri, tanpa teks/watermark,
+  bukan elemen stok. Per tema: foto mempelai fiktif, ornamen transparan,
+  ilustrasi pembuka, thumb — WebP base64 di tema-aset-<slug>.js (<1MB,
+  dimuat hanya tema itu), thumb galeri tema-thumb.js.
+- Identitas tiap tema dibedakan: foto/ornamen/ilustrasi sendiri, palet,
+  pasangan font, pola latar (kawung/daun teh/songket/kamboja/deco/peony/
+  geometris/anyaman/garis/mawar/klasik), partikel (melati/daun/emas/
+  kamboja/bintang/kelopak/pampas/garis/hati/mutiara), gerak ornamen
+  (melayang/ayun/denyut/kilau/geser), bentuk blok/foto/sampul.

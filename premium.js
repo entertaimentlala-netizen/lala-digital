@@ -24,22 +24,22 @@ const TEMA_PREMIUM=[
 {slug:'bali-pura',nama:'Bali Pura',tag:'Adat Bali',layout:'bawah',
  desc:'Bata terakota, pasir, dan hijau tropis dengan tingkatan pura abstrak. Hangat seperti senja di Bali.',
  bg:'#fbf3e8',card:'#ffffff',ink:'#38241a',muted:'#7d5c48',utama:'#7a3b22',aksen:'#c2693a',lembut:'#f2ddc4',
- cover:['#8a4a2a','#33190c'],coverInk:'#ffe9d2',script:"'Alex Brush',cursive",judul:"'Cormorant Garamond',Georgia,serif",
+ cover:['#8a4a2a','#33190c'],coverInk:'#ffe9d2',script:"'Alex Brush',cursive",judul:"'EB Garamond',Georgia,serif",
  svg:'<path d="M48 14h24M42 30h36M36 46h48M30 62h60M24 78h72M18 94h84"/><path d="M60 4v10"/><circle cx="60" cy="4" r="2.5"/><path d="M14 106h92"/>'},
 {slug:'elegan-noir',nama:'Elegan Noir Emas',tag:'Elegan Mewah',layout:'deco',
  desc:'Hitam pekat, emas champagne, garis art-deco. Glamor malam ballroom, versi paling mewah kami.',
  bg:'#100e0c',card:'#1c1813',ink:'#f0e7d3',muted:'#c9b995',utama:'#e8cf8f',aksen:'#c9a24b',lembut:'#33291a',
- cover:['#241c12','#070605'],coverInk:'#f3d98b',script:"'Pinyon Script',cursive",judul:"'Cinzel',Georgia,serif",gelap:1,
+ cover:['#241c12','#070605'],coverInk:'#f3d98b',script:"'Pinyon Script',cursive",judul:"'Playfair Display',Georgia,serif",gelap:1,
  svg:'<path d="M60 92V30M60 92 34 42M60 92l26-50M60 92 18 62M60 92l42-30"/><circle cx="60" cy="24" r="7"/><path d="M24 100h72M36 108h48"/>'},
 {slug:'floral-peony',nama:'Floral Peony',tag:'Floral',layout:'sudut-bunga',
  desc:'Peony merah muda, sage, dan ivory dengan kelopak berlapis. Romantis, segar, sangat feminin.',
  bg:'#fdf6f4',card:'#ffffff',ink:'#3d2129',muted:'#7d5260',utama:'#6e3542',aksen:'#c26d85',lembut:'#f6dbe0',
- cover:['#96536a','#3d1c28'],coverInk:'#ffe9ee',script:"'Parisienne',cursive",judul:"'Cormorant Garamond',Georgia,serif",
+ cover:['#96536a','#3d1c28'],coverInk:'#ffe9ee',script:"'Dancing Script',cursive",judul:"'EB Garamond',Georgia,serif",
  svg:'<circle cx="60" cy="56" r="13"/><path d="M60 30c10 8 10 18 0 26-10-8-10-18 0-26ZM60 82c-10-8-10-18 0-26 10 8 10 18 0 26ZM34 56c8-10 18-10 26 0-8 10-18 10-26 0ZM86 56c-8 10-18 10-26 0 8-10 18-10 26 0Z"/><path d="M38 96c14 8 30 8 44 0"/>'},
 {slug:'islami-zamrud',nama:'Islami Zamrud',tag:'Islami',layout:'kubah',
  desc:'Zamrud dalam dan emas lembut, bintang delapan dan lengkung kubah. Tenang, sakral, berkelas.',
  bg:'#f2f7f1',card:'#ffffff',ink:'#17301f',muted:'#4a6b52',utama:'#0f4a2c',aksen:'#b9975b',lembut:'#dcead9',
- cover:['#145c38','#072417'],coverInk:'#f7e7bd',script:"'Great Vibes',cursive",judul:"'Marcellus',Georgia,serif",
+ cover:['#145c38','#072417'],coverInk:'#f7e7bd',script:"'Great Vibes',cursive",judul:"'Cinzel',Georgia,serif",
  svg:'<path d="M60 14l11 24 26-8-15 22 15 22-26-8L60 90 49 66l-26 8 15-22-15-22 26 8Z"/><circle cx="60" cy="52" r="10"/><path d="M24 104h72"/>'},
 {slug:'rustic-bohemian',nama:'Rustic Bohemian',tag:'Rustic',layout:'boho',
  desc:'Terakota pudar, krem pasir, lengkung boho dan pampas. Bebas, hangat, untuk acara outdoor.',
@@ -54,13 +54,27 @@ const TEMA_PREMIUM=[
 {slug:'romantis-blush',nama:'Romantis Blush',tag:'Romantis',layout:'oval',
  desc:'Blush, rose gold, dan ivory dalam bingkai oval karangan daun. Manis dan anggun tanpa berlebihan.',
  bg:'#fdf5f6',card:'#ffffff',ink:'#3a222b',muted:'#7d5561',utama:'#70384a',aksen:'#c98a9b',lembut:'#f7dee4',
- cover:['#8a465e','#351a25'],coverInk:'#ffeaf0',script:"'Allura',cursive",judul:"'Cormorant Garamond',Georgia,serif",
+ cover:['#8a465e','#351a25'],coverInk:'#ffeaf0',script:"'Allura',cursive",judul:"'Playfair Display',Georgia,serif",
  svg:'<ellipse cx="60" cy="56" rx="34" ry="44"/><path d="M34 30c-8 4-12 12-11 20M86 30c8 4 12 12 11 20M34 84c8 7 18 10 26 10s18-3 26-10"/><circle cx="60" cy="56" r="4"/>'},
 {slug:'klasik-nala',nama:'Klasik NALA',tag:'Klasik Elegan',layout:'lengkung',
  desc:'Adaptasi fitur template undangan open-source berlisensi MIT (dewanakl/undangan) dengan desain dan branding NALA sendiri: sampul nama tamu, hitung mundur, galeri, RSVP, amplop, musik. Biru malam, perak, dan emas pucat.',
  bg:'#f4f6fa',card:'#ffffff',ink:'#1d2735',muted:'#5a6a7d',utama:'#22344d',aksen:'#b9975b',lembut:'#dfe7f2',
- cover:['#2c4465','#0d1626'],coverInk:'#f0e6cf',script:"'Great Vibes',cursive",judul:"'Marcellus',Georgia,serif",
+ cover:['#2c4465','#0d1626'],coverInk:'#f0e6cf',script:"'Parisienne',cursive",judul:"'Libre Baskerville',Georgia,serif",
  svg:'<path d="M28 104V56a32 32 0 0 1 64 0v48"/><path d="M40 104V60a20 20 0 0 1 40 0v44"/><circle cx="60" cy="34" r="5"/><path d="M18 104h84M60 12v10"/>'}];
+
+/* identitas visual khas tiap tema: pola latar, partikel, gerak, bentuk */
+const KARAKTER_TEMA={
+ 'jawa-keraton':{pola:'kawung',partikel:'melati',gerak:'melayang',bentuk:'lengkung'},
+ 'sunda-priangan':{pola:'daun-teh',partikel:'daun',gerak:'ayun',bentuk:'lengkung'},
+ 'minang-gonjong':{pola:'songket',partikel:'emas',gerak:'denyut',bentuk:'gonjong'},
+ 'bali-pura':{pola:'kamboja',partikel:'kamboja',gerak:'melayang',bentuk:'gerbang'},
+ 'elegan-noir':{pola:'deco',partikel:'bintang',gerak:'kilau',bentuk:'deco'},
+ 'floral-peony':{pola:'peony',partikel:'kelopak',gerak:'ayun',bentuk:'bulat'},
+ 'islami-zamrud':{pola:'geometris',partikel:'bintang',gerak:'denyut',bentuk:'kubah'},
+ 'rustic-bohemian':{pola:'anyaman',partikel:'pampas',gerak:'ayun',bentuk:'boho'},
+ 'minimalis-editorial':{pola:'garis',partikel:'garis',gerak:'geser',bentuk:'kotak'},
+ 'romantis-blush':{pola:'mawar',partikel:'hati',gerak:'melayang',bentuk:'oval'},
+ 'klasik-nala':{pola:'klasik',partikel:'mutiara',gerak:'kilau',bentuk:'lengkung'}};
 const svgPremium=(t,cls)=>`<svg class="${cls||'ornamen-premium'}" viewBox="0 0 120 116" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t.svg}</svg>`;
 const escPremium=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -70,15 +84,16 @@ function pasangGaleriPremium(){
   if(!wadah) return;
   wadah.innerHTML=TEMA_PREMIUM.map(t=>`
   <div class="kartu tema reveal">
-    <div class="mini mini-premium layout-${t.layout}${t.slug==='jawa-keraton'?' mini-jawa':''}" ${t.slug==='jawa-keraton'?'data-mini-jawa="1"':''} style="background:linear-gradient(165deg,${t.cover[0]},${t.cover[1]});color:${t.coverInk};--font-script:${t.script}">
-      ${t.slug==='jawa-keraton'?'<img class="gunungan-mini" data-aset-jawa="gunungan" alt="Gunungan Jawa">':svgPremium(t)}<div class="kecil2">The Wedding Of</div>
+    <div class="mini mini-premium mini-foto layout-${t.layout}" data-mini-tema="${t.slug}" style="background:linear-gradient(165deg,${t.cover[0]},${t.cover[1]});color:${t.coverInk};--font-script:${t.script}">
+      <img class="ornamen-mini" data-ornamen-tema="${t.slug}" alt="Ornamen ${escPremium(t.nama)}" hidden>${svgPremium(t)}<div class="kecil2">The Wedding Of</div>
       <div class="script" style="color:${t.coverInk}">Rizki &amp; Ayu</div><div class="tgl">14 · 02 · 2027</div>
     </div>
     <div class="isi"><span class="tag">${escPremium(t.tag)}</span><h3>${escPremium(t.nama)}</h3>
     <p>${escPremium(t.desc)}</p>
     <a class="btn" href="contoh.html?tema=${t.slug}&amp;to=Bapak%2FIbu%20Tamu%20Undangan">Lihat Contoh Live</a></div>
   </div>`).join('');
-  muatAsetJawa(()=>{const m=wadah.querySelector('[data-mini-jawa]');if(m&&window.ASET_JAWA){m.style.backgroundImage=`url(${window.ASET_JAWA.thumb})`;m.querySelectorAll('[data-aset-jawa]').forEach(i=>i.src=(window.ASET_CANVA&&window.ASET_CANVA[i.dataset.asetJawa])||window.ASET_JAWA[i.dataset.asetJawa]);}});
+  const muatGaleri=()=>muatThumbTema(()=>{const T=window.THUMB_TEMA||{};wadah.querySelectorAll('[data-mini-tema]').forEach(m=>{const a=T[m.dataset.miniTema];if(!a)return;m.style.backgroundImage=`url(${a.thumb})`;const img=m.querySelector('[data-ornamen-tema]');if(img&&a.ornamen){img.src=a.ornamen;img.hidden=false;const svg=m.querySelector('.ornamen-premium');if(svg)svg.remove();}});});
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();muatGaleri();}},{rootMargin:'700px'});io.observe(wadah);}else muatGaleri();
   if(window.__pengamatReveal) wadah.querySelectorAll('.reveal').forEach(el=>window.__pengamatReveal.observe(el));
   else wadah.querySelectorAll('.reveal').forEach(el=>el.classList.add('tampil'));
 }
@@ -86,7 +101,7 @@ function pasangGaleriPremium(){
 /* terapkan tema premium ke contoh undangan */
 function terapkanPremium(t){
   const b=document.body;
-  b.classList.add('premium'); b.dataset.tema='premium'; b.dataset.premium=t.slug; b.dataset.layoutPremium=t.layout;
+  b.classList.add('premium'); b.dataset.tema='premium'; b.dataset.premium=t.slug; b.dataset.layoutPremium=t.layout; const kr=KARAKTER_TEMA[t.slug]||{}; b.dataset.pola=kr.pola||''; b.dataset.partikel=kr.partikel||''; b.dataset.gerak=kr.gerak||''; b.dataset.bentuk=kr.bentuk||'';
   const s=b.style;
   s.setProperty('--u-bg',t.bg);s.setProperty('--u-card',t.card);s.setProperty('--u-ink',t.ink);
   s.setProperty('--u-muted2',t.muted);s.setProperty('--u-utama',t.utama);s.setProperty('--u-aksen',t.aksen);
@@ -224,10 +239,129 @@ function terapkanJawaPremium(){
     };
   });
 }
+
+/* ===== 10 tema lain: aset Canva original + animasi sekelas Jawa ===== */
+function muatThumbTema(cb){
+  if(window.THUMB_TEMA){cb&&cb();return;}
+  const sc=document.createElement('script');sc.src='tema-thumb.js';
+  sc.onload=()=>cb&&cb();sc.onerror=()=>cb&&cb();document.head.appendChild(sc);
+}
+function muatAsetTema(t,cb){
+  if(window.ASET_TEMA&&window.ASET_TEMA[t.slug]){cb(window.ASET_TEMA[t.slug]);return;}
+  const sc=document.createElement('script');sc.src='tema-aset-'+t.slug+'.js';
+  sc.onload=()=>cb(window.ASET_TEMA&&window.ASET_TEMA[t.slug]);
+  sc.onerror=()=>cb(null);document.head.appendChild(sc);
+}
+function terapkanTemaAset(t){
+  muatAsetTema(t,A=>{
+    if(!A)return;
+    const body=document.body;body.classList.add('tema-aset');
+    const st=body.style;
+    st.setProperty('--tp-foto',`url(${A.foto})`);
+    st.setProperty('--tp-ilustrasi',`url(${A.ilustrasi})`);
+    st.setProperty('--tp-gelap',t.cover[1]);st.setProperty('--tp-terang',t.cover[0]);
+    st.setProperty('--tp-ink-cover',t.coverInk);st.setProperty('--tp-aksen',t.aksen);
+    const gerak=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pre=document.createElement('div');pre.className='preloader-tema';
+    pre.innerHTML='<div class="mono">R &amp; A</div><div class="cincin"></div><p>THE WEDDING OF</p>';
+    body.appendChild(pre);setTimeout(()=>{pre.classList.add('hilang');setTimeout(()=>pre.remove(),900);},1000);
+    const panel=document.createElement('aside');panel.className='panel-kiri panel-tema';
+    panel.innerHTML=`<img class="panel-ornamen" src="${A.ornamen}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">SABTU · 14 FEBRUARI 2027</div><div class="panel-tema-nama">${escPremium(t.nama)}</div>`;
+    body.appendChild(panel);
+    const cover=document.getElementById('cover'),bingkai=cover.querySelector('.bingkai');
+    bingkai.style.backgroundImage=`linear-gradient(180deg,rgba(10,6,4,.40) 0%,rgba(10,6,4,.06) 34%,rgba(10,6,4,.26) 58%,rgba(8,4,2,.88) 100%),url(${A.foto})`;
+    const simbol=document.getElementById('coverSimbol');
+    if(simbol)simbol.innerHTML=`<img class="ornamen-cover-img" src="${A.ornamen}" alt="Ornamen ${escPremium(t.nama)}">`;
+    const btn=document.getElementById('btnBuka');if(btn)btn.innerHTML='✉&nbsp; Buka Undangan';
+    if(gerak){
+      for(let i=0;i<16;i++){const k=document.createElement('span');k.className='kelopak kelopak-tema partikel-'+(KARAKTER_TEMA[t.slug]||{}).partikel;
+        const uk=7+Math.random()*9;k.style.width=uk+'px';k.style.height=uk*1.35+'px';
+        k.style.left=(Math.random()*96)+'%';k.style.animationDuration=(9+Math.random()*8)+'s';
+        k.style.animationDelay=(-Math.random()*14)+'s';bingkai.appendChild(k);}
+      for(let i=0;i<20;i++){const px=document.createElement('span');px.className='percik percik-tema';
+        const uk=4+Math.random()*8;px.style.width=uk+'px';px.style.height=uk+'px';
+        px.style.left=(Math.random()*96)+'%';px.style.top=(8+Math.random()*80)+'%';
+        px.style.animationDelay=(-Math.random()*5)+'s';bingkai.appendChild(px);}
+    }
+    const isi=document.getElementById('isi');
+    const pembuka=document.createElement('section');pembuka.className='pembuka-tema reveal';
+    pembuka.innerHTML=`<div class="ilustrasi-lapis"><img class="ilustrasi-img" src="${A.ilustrasi}" alt="Ilustrasi pembuka tema ${escPremium(t.nama)}">
+      <img class="ornamen-sudut kiri" src="${A.ornamen}" alt=""><img class="ornamen-sudut kanan" src="${A.ornamen}" alt="">
+      <span class="kupu k1">🦋</span><span class="kupu k2">🦋</span><span class="burung b1">🕊️</span>
+      <div class="siluet-daun"></div></div>
+      <img class="ornamen-pembuka" src="${A.ornamen}" alt="">
+      <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT,<br>kami mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dan memberikan doa restu.</p>`;
+    isi.prepend(pembuka);
+    if(window.__pengamatReveal)window.__pengamatReveal.observe(pembuka);
+    if(gerak){let tick=false;addEventListener('scroll',()=>{if(tick)return;tick=true;
+      requestAnimationFrame(()=>{const r=pembuka.getBoundingClientRect();
+        const img=pembuka.querySelector('.ilustrasi-img');
+        if(img&&r.bottom>0&&r.top<innerHeight)img.style.transform=`translateY(${(-r.top)*0.10}px) scale(1.14)`;
+        document.querySelectorAll('.ornamen-divider-img').forEach(g=>{const gr=g.getBoundingClientRect();
+          if(gr.bottom>0&&gr.top<innerHeight)g.style.translate=`0 ${((innerHeight/2-gr.top)*0.04).toFixed(1)}px`;});
+        tick=false;});},{passive:true});}
+    const ukuran=[66,112,82,128,74,98];
+    document.querySelectorAll('.ornamen-divider').forEach((el,i)=>{
+      const img=document.createElement('img');img.className='ornamen-divider-img';
+      img.style.width=ukuran[i%ukuran.length]+'px';img.src=A.ornamen;img.alt='';el.replaceWith(img);});
+    document.querySelectorAll('#isi .blok').forEach((blok,i)=>{
+      if(!blok.querySelector('.ornamen-divider-img')&&i>0){
+        const img=document.createElement('img');img.className='ornamen-divider-img';
+        img.style.width=ukuran[(i+2)%ukuran.length]+'px';img.src=A.ornamen;img.alt='';
+        blok.prepend(img);}});
+    document.querySelectorAll('.mempelai > div').forEach((d,i)=>{
+      const f=d.querySelector('.foto');if(!f)return;
+      f.innerHTML=`<img src="${A.foto}" alt="Foto contoh mempelai" style="object-position:${i===0?'28% 16%':'72% 16%'}">`;
+      const bungkus=document.createElement('div');bungkus.className='profil-bungkus';
+      f.before(bungkus);bungkus.appendChild(f);
+      bungkus.insertAdjacentHTML('afterbegin',`<img class="ornamen-profil" src="${A.ornamen}" alt="">`);
+      bungkus.insertAdjacentHTML('beforeend',`<img class="ornamen-profil-bawah" src="${A.ornamen}" alt="">`);
+      const nama=d.querySelector('.script');if(nama)nama.classList.add('nama-overlap');});
+    const gal=[A.foto,A.ilustrasi,A.ornamen,A.thumb||A.foto];
+    document.querySelectorAll('#galeri button').forEach((btn,i)=>{
+      btn.style.backgroundImage=`url(${gal[i%gal.length]})`;btn.textContent='';btn.dataset.ikon='';
+      btn.style.backgroundPosition=i===0?'center 18%':'center';
+      if(i===2)btn.style.backgroundSize='contain';});
+    const lb=document.getElementById('lbBesar'),lbLabel=document.getElementById('lbLabel');
+    if(lb&&lbLabel){new MutationObserver(()=>{
+      const btns=[...document.querySelectorAll('#galeri button')];
+      const aktif=btns.find(b=>lbLabel.textContent.startsWith(b.dataset.label));
+      if(aktif){lb.style.backgroundImage=aktif.style.backgroundImage;
+        lb.style.backgroundSize=aktif.style.backgroundSize||'cover';
+        lb.style.backgroundPosition='center 20%';lb.textContent='';}}).observe(lbLabel,{childList:true});}
+    document.querySelectorAll('#isi .blok,#isi .penutup').forEach(blok=>{
+      blok.insertAdjacentHTML('beforeend','<span class="sudut-ornamen ka">❀</span><span class="sudut-ornamen kb">❀</span><span class="kilau-sapu"></span>');});
+    const segel='<div class="segel-nala" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="lingkarSegelTema" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="50" cy="50" r="29" fill="none" stroke="currentColor" stroke-width=".7"/><text font-size="8.2" letter-spacing="2.6" fill="currentColor"><textPath href="#lingkarSegelTema">NALA DIGITAL • UNDANGAN PREMIUM • </textPath></text></svg><div class="inti">ND</div></div>';
+    const penutup=document.querySelector('#isi .penutup');if(penutup)penutup.insertAdjacentHTML('beforeend',segel);
+    panel.insertAdjacentHTML('beforeend',segel.replaceAll('lingkarSegelTema','lingkarSegelTemaPanel'));
+    const trans=document.createElement('div');trans.className='transisi-ornamen';
+    trans.innerHTML=`<img src="${A.ornamen}" alt="">`;body.appendChild(trans);
+    const btnScroll=document.createElement('button');btnScroll.className='scroll-btn scroll-btn-tema';btnScroll.hidden=true;
+    btnScroll.setAttribute('aria-label','Gulir otomatis');btnScroll.textContent='⏸';body.appendChild(btnScroll);
+    let gulir=false,raf=null;
+    const langkah=()=>{if(!gulir)return;scrollBy(0,0.45);
+      if(innerHeight+scrollY>=document.body.scrollHeight-4){gulir=false;btnScroll.textContent='▶';return;}
+      raf=requestAnimationFrame(langkah);};
+    const aturGulir=on=>{gulir=on&&gerak;btnScroll.textContent=gulir?'⏸':'▶';
+      cancelAnimationFrame(raf);if(gulir)raf=requestAnimationFrame(langkah);};
+    btnScroll.addEventListener('click',()=>aturGulir(!gulir));
+    ['wheel','touchstart'].forEach(ev=>addEventListener(ev,()=>{if(gulir)aturGulir(false);},{passive:true}));
+    window.__transisiJawa=bukaIsi=>{
+      if(!gerak){bukaIsi();btnScroll.hidden=false;return;}
+      trans.classList.add('jalan');
+      setTimeout(()=>{bukaIsi();},750);
+      setTimeout(()=>{trans.classList.add('menetap');
+        const gp=pembuka.querySelector('.ornamen-pembuka');
+        if(gp)gp.classList.add('denyut-sekali');},1250);
+      setTimeout(()=>{trans.remove();btnScroll.hidden=false;aturGulir(true);},2100);
+    };
+  });
+}
+
 if(typeof document!=='undefined'){
   pasangGaleriPremium();
   const slug=new URLSearchParams(location.search).get('tema');
   const t=TEMA_PREMIUM.find(x=>x.slug===slug);
-  if(t&&document.getElementById('cover')){terapkanPremium(t);if(t.slug==='jawa-keraton')terapkanJawaPremium();}
+  if(t&&document.getElementById('cover')){terapkanPremium(t);if(t.slug==='jawa-keraton')terapkanJawaPremium();else terapkanTemaAset(t);}
 }
 if(typeof module!=='undefined'&&module.exports) module.exports={TEMA_PREMIUM};
