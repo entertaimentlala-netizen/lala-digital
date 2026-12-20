@@ -120,3 +120,25 @@ lisensi Creative Commons By Attribution 4.0
 di kredit penutup undangan; katalog lengkap internal di
 KATALOG-MUSIK-INTERNAL.md (tidak ikut dipush). Segmen 45 detik dipotong,
 dinormalisasi, fade in/out untuk loop undangan.
+
+## Batch 3: 10 tema premium baru, total 32 (2026-12-20)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(wayang, ulos zigzag, rencong, Rinjani, tongkonan, kerapan, songket,
+botanical sage, arch luxury, delphinium). Foto hanya contoh demo; pesanan
+asli diganti foto pembeli. Detail sumber: aset-src/batch3/SUMBER.md.
+- Wayang Kulit: afiful huda https://www.pexels.com/photo/traditional-javanese-wedding-ceremony-portrait-29194870/ + Andoll https://www.pexels.com/photo/traditional-wayang-kulit-puppet-in-jawa-barat-29160323/
+- Batak Ulos: Rafi Sariadi https://www.pexels.com/photo/traditional-indonesian-wedding-attire-and-decor-34250529/ + Amirul Hafis Badrulhisham https://www.pexels.com/photo/landscape-photography-of-body-of-water-near-mountains-1601513/
+- Aceh Rencong: IN STORY https://www.pexels.com/photo/a-couple-in-gold-traditional-clothes-9278310/ + Kai Merlyn https://www.pexels.com/photo/blue-roof-structure-under-blue-sky-6917638/
+- Sasak Lombok: Ricky S https://www.pexels.com/photo/traditional-indonesian-wedding-in-nusa-tenggara-34885366/ + ROMAN ODINTSOV https://www.pexels.com/photo/4552229/
+- Toraja Tongkonan: Rizki Koto https://www.pexels.com/photo/couple-in-brown-traditional-clothing-standing-beside-brown-and-white-sofa-13300389/ + kevin yung https://www.pexels.com/photo/37874292/
+- Madura Kerapan: ONEPROPHOTO https://www.pexels.com/photo/couple-in-traditional-javanese-wedding-clothes-16098078/ + Usman Hadi Wijaya https://www.pexels.com/photo/35397451/
+- Palembang Songket: iskandar zovanda https://www.pexels.com/photo/young-woman-wearing-a-traditional-wedding-outfit-16969073/ + Muhammad Adib https://www.pexels.com/photo/ampera-bridge-in-palembang-in-indonesia-14616555/
+- Vintage Sage: Studio Dreamview https://www.pexels.com/photo/charming-vintage-wedding-portrait-outdoors-34530261/ + Matheus Bertelli https://www.pexels.com/photo/wedding-decoration-on-a-table-17109153/
+- Minimalist Luxury: https://www.pexels.com/photo/876439/ + Lewis Ashton https://www.pexels.com/photo/elegant-wedding-venue-11564871/
+- Floral Navy: Batuhan Kocabaş https://www.pexels.com/photo/bride-in-a-navy-blue-wedding-dress-hugging-the-groom-15410228/ + Hanna Auramenka https://www.pexels.com/photo/young-woman-holding-a-bunch-of-blue-blooming-flowers-8746996/
+Musik 10 tema batch 3 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+yang sudah ada (Canon in D, Gymnopedie No 1, Wholesome, Sincerely,
+Eternal Hope, Heartwarming, Bathed in the Light), diatur bergilir per
+tema; atribusi tampil di kredit penutup undangan.

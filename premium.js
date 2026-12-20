@@ -1,6 +1,6 @@
 'use strict';
 /* ============================================================
-   NALA DIGITAL — Tema Premium Batch 1+2+3 (22 tema)
+   NALA DIGITAL — Tema Premium Batch 1+2+3+4 (32 tema)
    Setiap tema dirancang satu-satu sebagai desain utuh:
    palet + ornamen SVG original + tipografi + layout sampul khas.
    Bukan kombinasi otomatis. Demo: contoh.html?tema=<slug>
@@ -115,7 +115,57 @@ const TEMA_PREMIUM=[
  desc:'Cokelat tua, krem hangat, dan satu garis emas tipis. Palet sempit, ruang napas lega, ornamen menembus tepi panel — minimalis yang terasa mahal.',
  bg:'#f7f1e8',card:'#fffaf2',ink:'#2b1d12',muted:'#7a6350',utama:'#3a2617',aksen:'#a87c4f',lembut:'#e8dcc8',
  cover:['#5a3d26','#211307'],coverInk:'#f3e5cf',script:"'Mea Culpa',cursive",judul:"'Tenor Sans',sans-serif",
- svg:'<path d="M34 108V56a26 26 0 0 1 52 0v52"/><path d="M46 108V60a14 14 0 0 1 28 0v48"/><path d="M60 108V64"/><ellipse cx="60" cy="52" rx="7" ry="15"/><path d="M14 108h92"/>'}
+ svg:'<path d="M34 108V56a26 26 0 0 1 52 0v52"/><path d="M46 108V60a14 14 0 0 1 28 0v48"/><path d="M60 108V64"/><ellipse cx="60" cy="52" rx="7" ry="15"/><path d="M14 108h92"/>'},
+{slug:'wayang-kulit',nama:'Wayang Kulit',tag:'Adat Wayang',layout:'kelir',
+ desc:'Kelir hitam, emas ukiran, dan cokelat sogan dengan siluet wayang kulit. Sakral seperti bayangan di layar pertunjukan semalam suntuk.',
+ bg:'#f8f1e2',card:'#fffaf0',ink:'#2e1d10',muted:'#6f563d',utama:'#241505',aksen:'#b8862b',lembut:'#ecd9ae',
+ cover:['#3a2410','#0d0602'],coverInk:'#f3d98b',script:"'Great Vibes',cursive",judul:"'Spectral SC',Georgia,serif",gelap:1,
+ svg:'<path d="M60 8c20 18 28 40 26 66-1 16-10 28-26 34-16-6-25-18-26-34C32 48 40 26 60 8Z"/><path d="M60 30c11 12 16 26 15 42-1 10-6 18-15 22-9-4-14-12-15-22-1-16 4-30 15-42Z"/><circle cx="60" cy="62" r="8"/><path d="M18 112h84"/>'},
+{slug:'batak-ulos',nama:'Batak Ulos',tag:'Adat Batak',layout:'ulos',
+ desc:'Merah ulos, hitam gorga, dan emas tenun dengan garis zigzag khas Batak. Tegas, hangat, penuh berkat leluhur.',
+ bg:'#fdf4e9',card:'#fffdf6',ink:'#331510',muted:'#7a4a3a',utama:'#5c1408',aksen:'#a83226',lembut:'#f3d9ba',
+ cover:['#6d1a0c','#200604'],coverInk:'#ffe3b8',script:"'Kaushan Script',cursive",judul:"'Zilla Slab',Georgia,serif",
+ svg:'<path d="M14 34h92M14 52h92M14 70h92"/><path d="M28 34l14 18-14 18M56 34l14 18-14 18M84 34l14 18-14 18"/><path d="M60 6l12 20H48Z"/><path d="M24 92c24 12 48 12 72 0M24 108h72"/>'},
+{slug:'aceh-rencong',nama:'Aceh Rencong',tag:'Adat Aceh',layout:'rencong',
+ desc:'Hijau zamrud, emas, dan krem pasir dengan lengkung rencong dan kubah Baiturrahman. Anggun, islami, berwibawa.',
+ bg:'#f2f7f0',card:'#fffdf6',ink:'#17301f',muted:'#4a6b52',utama:'#0c4a34',aksen:'#b9975b',lembut:'#dcead9',
+ cover:['#115c40','#052417'],coverInk:'#f7e7bd',script:"'Arizonia',cursive",judul:"'El Messiri',Georgia,serif",
+ svg:'<path d="M34 104C40 66 58 32 96 10c-5 40-26 74-54 96Z"/><path d="M34 104l-9 13M44 92c18-26 34-50 44-74"/><path d="M16 66c14-5 26-4 36 2M14 86c15-6 28-4 40 3"/><circle cx="99" cy="12" r="4"/><path d="M18 114h84"/>'},
+{slug:'sasak-lombok',nama:'Sasak Lombok',tag:'Adat Sasak',layout:'rinjani',
+ desc:'Hijau Rinjani, biru danau Segara Anak, dan krem tenun Sasak. Segar seperti angin pegunungan Lombok.',
+ bg:'#f2f8f4',card:'#ffffff',ink:'#17302a',muted:'#4a6b62',utama:'#0f5a4a',aksen:'#2e9db8',lembut:'#d9ecec',
+ cover:['#14705c','#062a24'],coverInk:'#e6f7f0',script:"'Dancing Script',cursive",judul:"'Josefin Sans',sans-serif",
+ svg:'<path d="M60 12l42 60H18Z"/><path d="M60 36l24 36H36Z"/><path d="M12 90h96M12 104c16-9 32-9 48 0s32 9 48 0"/>'},
+{slug:'toraja-tongkonan',nama:'Toraja Tongkonan',tag:'Adat Toraja',layout:'tongkonan',
+ desc:'Cokelat tongkonan, merah ukiran, dan krem tanduk kerbau dengan atap melengkung khas Toraja. Megah dan sakral.',
+ bg:'#faf1e4',card:'#fffaf2',ink:'#38220f',muted:'#7d5a38',utama:'#4a2a12',aksen:'#a83226',lembut:'#f2ddc4',
+ cover:['#5c3418','#1d0e04'],coverInk:'#ffe9d2',script:"'Rochester',cursive",judul:"'Almendra Display',Georgia,serif",
+ svg:'<path d="M60 6c16 28 27 50 33 76H27c6-26 17-48 33-76Z"/><path d="M60 32c9 16 15 30 19 46H41c4-16 10-30 19-46Z"/><path d="M40 82v30M80 82v30M34 112h52"/><circle cx="60" cy="94" r="6"/>'},
+{slug:'madura-kerapan',nama:'Madura Kerapan',tag:'Adat Madura',layout:'kerapan',
+ desc:'Merah berani, hitam, dan emas dengan lengkung kecepatan kerapan sapi. Meriah, gagah, penuh semangat Madura.',
+ bg:'#fdf4e9',card:'#fffdf6',ink:'#331510',muted:'#7a4a3a',utama:'#6d1408',aksen:'#c23b2e',lembut:'#f3d9ba',
+ cover:['#7c1a0c','#240604'],coverInk:'#ffe3b8',script:"'Yellowtail',cursive",judul:"'Bebas Neue',sans-serif",
+ svg:'<path d="M12 84c20-22 42-32 66-32 14 0 26 5 34 15"/><path d="M20 102c17-17 36-24 56-24 12 0 22 4 29 11"/><circle cx="94" cy="44" r="11"/><path d="M94 33V16M84 38L70 27M104 38l14-11"/><path d="M16 114h88"/>'},
+{slug:'palembang-songket',nama:'Palembang Songket',tag:'Adat Palembang',layout:'songket',
+ desc:'Merah songket, emas benang, dan marun Sriwijaya dengan belah ketupat tenun Palembang. Mewah seperti busana Aesan Gede.',
+ bg:'#fdf6ec',card:'#fffdf6',ink:'#33190f',muted:'#7a5138',utama:'#5c1408',aksen:'#b8862b',lembut:'#f0d9ac',
+ cover:['#6d1a0c','#200604'],coverInk:'#fbe3b8',script:"'Corinthia',cursive",judul:"'Libre Caslon Display',Georgia,serif",
+ svg:'<path d="M60 8l26 32-26 32L34 40Z"/><path d="M60 26l12 14-12 14-12-14Z"/><path d="M16 88h88M16 102l15-11 15 11 15-11 15 11 15-11 15 11"/>'},
+{slug:'vintage-sage',nama:'Vintage Sage',tag:'Vintage',layout:'vintage',
+ desc:'Hijau sage, krem kertas tua, dan cokelat pudar dengan daun botanical vintage. Lembut, nostalgik, elegan.',
+ bg:'#f4f6ee',card:'#fffdf6',ink:'#2e3324',muted:'#667052',utama:'#4a5a3a',aksen:'#8a9a6b',lembut:'#e2e8d2',
+ cover:['#5c6e48','#1d2414'],coverInk:'#f2f5e6',script:"'Mrs Saint Delafield',cursive",judul:"'Old Standard TT',Georgia,serif",
+ svg:'<path d="M60 112V56"/><path d="M60 82C44 77 33 64 29 47c17 3 28 15 31 35ZM60 68c16-5 27-18 31-35-17 3-28 15-31 35Z"/><circle cx="60" cy="36" r="15"/><circle cx="60" cy="36" r="7"/><path d="M34 112h52"/>'},
+{slug:'minimalist-luxury',nama:'Minimalist Luxury',tag:'Minimalis Mewah',layout:'luxury',
+ desc:'Putih ivory, emas tipis, dan ruang napas lega. Minimalis yang terasa mahal, bersih tanpa hiasan berlebihan.',
+ bg:'#fbf9f4',card:'#ffffff',ink:'#2b2620',muted:'#7a7264',utama:'#3a332a',aksen:'#b9975b',lembut:'#ece4d2',
+ cover:['#4a4236','#171310'],coverInk:'#f7f1e2',script:"'Birthstone',cursive",judul:"'Jost',sans-serif",
+ svg:'<path d="M34 112V58a26 26 0 0 1 52 0v54"/><path d="M46 112V64a14 14 0 0 1 28 0v48"/><circle cx="60" cy="40" r="3.5"/><path d="M20 112h80"/>'},
+{slug:'floral-navy',nama:'Floral Navy',tag:'Floral Elegan',layout:'navy',
+ desc:'Navy pekat, blush, dan emas lembut dengan bunga delphinium biru. Romantis, tegas, dan sangat elegan.',
+ bg:'#f4f6fb',card:'#ffffff',ink:'#1d2735',muted:'#5a6a7d',utama:'#16283f',aksen:'#c98a9b',lembut:'#dfe7f2',
+ cover:['#1d3552','#081426'],coverInk:'#f7e8ee',script:"'Lavishly Yours',cursive",judul:"'Vidaloka',Georgia,serif",gelap:1,
+ svg:'<circle cx="60" cy="52" r="13"/><path d="M60 20c9 8 9 17 0 26-9-9-9-18 0-26ZM60 84c-9-8-9-17 0-26 9 9 9 18 0 26ZM28 52c8-9 17-9 26 0-9 9-18 9-26 0ZM92 52c-8 9-17 9-26 0 9-9 18-9 26 0Z"/><path d="M60 98v16M60 106c-12-1-20-8-24-19M60 110c12-1 20-8 24-19"/>'}
 ];
 
 /* identitas visual khas tiap tema: pola latar, partikel, gerak, bentuk */
@@ -141,7 +191,17 @@ const KARAKTER_TEMA={
  'jepang-sakura':{pola:'seigaiha',partikel:'sakura',gerak:'jatuh-putar',bentuk:'torii'},
  'eropa-klasik':{pola:'damask',partikel:'debu-emas',gerak:'kilau',bentuk:'kolom'},
  'tropis-pantai':{pola:'ombak',partikel:'gelembung',gerak:'naik',bentuk:'ombak'},
- 'minimalis-cokelat':{pola:'garis-cokelat',partikel:'debu-cokelat',gerak:'melayang',bentuk:'lengkung-lembut'}};
+ 'minimalis-cokelat':{pola:'garis-cokelat',partikel:'debu-cokelat',gerak:'melayang',bentuk:'lengkung-lembut'},
+ 'wayang-kulit':{pola:'kelir',partikel:'bayang-emas',gerak:'melayang',bentuk:'kelir'},
+ 'batak-ulos':{pola:'ulos-zigzag',partikel:'benang-ulos',gerak:'denyut',bentuk:'ulos'},
+ 'aceh-rencong':{pola:'pucuk-rebung',partikel:'bintang-aceh',gerak:'denyut',bentuk:'rencong'},
+ 'sasak-lombok':{pola:'tenun-sasak',partikel:'daun-rinjani',gerak:'ayun',bentuk:'rinjani'},
+ 'toraja-tongkonan':{pola:'ukiran-toraja',partikel:'debu-toraja',gerak:'melayang',bentuk:'tongkonan'},
+ 'madura-kerapan':{pola:'garis-kerapan',partikel:'debu-kerapan',gerak:'geser',bentuk:'kerapan'},
+ 'palembang-songket':{pola:'songket-palembang',partikel:'benang-emas',gerak:'kilau',bentuk:'songket'},
+ 'vintage-sage':{pola:'botanical-vintage',partikel:'daun-sage',gerak:'jatuh-putar',bentuk:'vintage'},
+ 'minimalist-luxury':{pola:'garis-luxury',partikel:'debu-luxury',gerak:'melayang',bentuk:'luxury'},
+ 'floral-navy':{pola:'delphinium',partikel:'kelopak-navy',gerak:'jatuh-putar',bentuk:'navy'}};
 /* GAYA DESAIN tiap tema: beda beneran, bukan satu cetakan ganti kulit.
    gaya = tata letak sampul; urutan = ritme susunan bagian undangan. */
 const GAYA_TEMA={
@@ -166,7 +226,17 @@ const GAYA_TEMA={
  'jepang-sakura':{gaya:'washi-sakura',urutan:['galeri','ayat','cerita','profil','hitung','acara','amplop','rsvp','protokol']},
  'eropa-klasik':{gaya:'istana-kolom',urutan:['profil','hitung','acara','galeri','ayat','cerita','rsvp','amplop','protokol']},
  'tropis-pantai':{gaya:'senja-pantai',urutan:['cerita','galeri','profil','ayat','acara','hitung','rsvp','amplop','protokol']},
- 'minimalis-cokelat':{gaya:'minimal-cokelat',urutan:['profil','hitung','ayat','acara','galeri','cerita','amplop','rsvp','protokol']}};
+ 'minimalis-cokelat':{gaya:'minimal-cokelat',urutan:['profil','hitung','ayat','acara','galeri','cerita','amplop','rsvp','protokol']},
+ 'wayang-kulit':{gaya:'kelir-wayang',urutan:['ayat','cerita','profil','hitung','acara','galeri','rsvp','amplop','protokol']},
+ 'batak-ulos':{gaya:'tenun-ulos',urutan:['profil','ayat','hitung','galeri','acara','cerita','amplop','rsvp','protokol']},
+ 'aceh-rencong':{gaya:'kubah-aceh',urutan:['ayat','profil','acara','galeri','hitung','cerita','rsvp','amplop','protokol']},
+ 'sasak-lombok':{gaya:'puncak-rinjani',urutan:['galeri','profil','cerita','ayat','hitung','acara','amplop','rsvp','protokol']},
+ 'toraja-tongkonan':{gaya:'atap-tongkonan',urutan:['cerita','ayat','profil','galeri','acara','hitung','rsvp','amplop','protokol']},
+ 'madura-kerapan':{gaya:'lintasan-kerapan',urutan:['hitung','profil','galeri','cerita','ayat','acara','rsvp','amplop','protokol']},
+ 'palembang-songket':{gaya:'songket-emas',urutan:['profil','hitung','ayat','acara','galeri','cerita','amplop','rsvp','protokol']},
+ 'vintage-sage':{gaya:'kertas-vintage',urutan:['galeri','cerita','profil','ayat','acara','hitung','rsvp','amplop','protokol']},
+ 'minimalist-luxury':{gaya:'luxury-putih',urutan:['profil','galeri','hitung','ayat','acara','cerita','amplop','rsvp','protokol']},
+ 'floral-navy':{gaya:'taman-navy',urutan:['ayat','galeri','cerita','profil','hitung','acara','rsvp','amplop','protokol']}};
 
 /* ===== EFEK KHAS TIAP TEMA: partikel, motif melayang, sudut =====
    Tidak ada elemen generik berulang: kupu/burung emoji, ❀, percik,
@@ -195,7 +265,17 @@ const EFEK_TEMA={
  'jepang-sakura':{partikel:'sakura',mode:'jatuh',jumlah:16,percik:0,sudut:'✿'},
  'eropa-klasik':{partikel:'debu-emas',mode:'tempat',jumlah:18,percik:0,sudut:'⚜'},
  'tropis-pantai':{partikel:'gelembung',mode:'naik',jumlah:14,percik:0,sudut:'≋'},
- 'minimalis-cokelat':{partikel:'debu-cokelat',mode:'tempat',jumlah:12,percik:6,sudut:'✧'}};
+ 'minimalis-cokelat':{partikel:'debu-cokelat',mode:'tempat',jumlah:12,percik:6,sudut:'✧'},
+ 'wayang-kulit':{partikel:'bayang-emas',mode:'tempat',jumlah:14,percik:8,sudut:'❋'},
+ 'batak-ulos':{partikel:'benang-ulos',mode:'jatuh',jumlah:14,percik:0,sudut:'▲'},
+ 'aceh-rencong':{partikel:'bintang-aceh',mode:'tempat',jumlah:13,percik:0,sudut:'✴'},
+ 'sasak-lombok':{partikel:'daun-rinjani',mode:'jatuh',jumlah:12,percik:0,sudut:'❧'},
+ 'toraja-tongkonan':{partikel:'debu-toraja',mode:'tempat',jumlah:15,percik:0,sudut:'◆'},
+ 'madura-kerapan':{partikel:'debu-kerapan',mode:'geser',jumlah:12,percik:0,sudut:'»'},
+ 'palembang-songket':{partikel:'benang-emas',mode:'tempat',jumlah:17,percik:6,sudut:'◆'},
+ 'vintage-sage':{partikel:'daun-sage',mode:'jatuh',jumlah:11,percik:0,sudut:'❦'},
+ 'minimalist-luxury':{partikel:'debu-luxury',mode:'tempat',jumlah:9,percik:4,sudut:'✧'},
+ 'floral-navy':{partikel:'kelopak-navy',mode:'jatuh',jumlah:14,percik:0,sudut:'✿'}};
 /* motif melayang pembuka: SVG original, beda tiap tema */
 const MOTIF_SVG={
  'jawa-keraton':'<circle cx="50" cy="26" r="15"/><circle cx="73" cy="43" r="15"/><circle cx="64" cy="70" r="15"/><circle cx="36" cy="70" r="15"/><circle cx="27" cy="43" r="15"/><circle cx="50" cy="50" r="8" fill="#d9b45f"/>',
@@ -219,6 +299,16 @@ const MOTIF_SVG={
  'jepang-sakura':'<path d="M6 26c30-8 58-8 88 0M20 42h60M30 26v68M70 26v68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/><g fill="#f2a9bc"><circle cx="24" cy="14" r="7"/><circle cx="80" cy="10" r="6"/><circle cx="50" cy="62" r="5"/></g>',
  'eropa-klasik':'<path d="M50 6c8 12 8 26 0 38-8-12-8-26 0-38Z"/><path d="M50 44c-14-3-24-13-27-27 13 1 23 10 27 23M50 44c14-3 24-13 27-27-13 1-23 10-27 23"/><rect x="32" y="50" width="36" height="8" rx="3"/><path d="M28 70h44M36 70v24M64 70v24M22 94h56" stroke="currentColor" stroke-width="4" fill="none"/>',
  'minimalis-cokelat':'<path d="M26 96V52a24 24 0 0 1 48 0v44" fill="none" stroke="currentColor" stroke-width="3"/><path d="M50 96V58" stroke="currentColor" stroke-width="3"/><ellipse cx="50" cy="44" rx="8" ry="18" fill="#d9c39a"/><circle cx="50" cy="16" r="4"/>',
+ 'wayang-kulit':'<path d="M50 4c17 15 24 34 22 56-1 14-8 24-22 29-14-5-21-15-22-29C26 38 33 19 50 4Z"/><circle cx="50" cy="48" r="9" fill="#f3d98b"/><path d="M18 96h64" stroke="currentColor" stroke-width="4"/>',
+ 'batak-ulos':'<path d="M10 28h80M10 46h80M10 64h80" stroke="currentColor" stroke-width="5"/><path d="M24 28l13 18-13 18M50 28l13 18-13 18M76 28l13 18-13 18" stroke="#e8b64c" stroke-width="4" fill="none"/><path d="M50 4l10 16H40Z"/><path d="M20 84c20 10 40 10 60 0" stroke="currentColor" stroke-width="4" fill="none"/>',
+ 'aceh-rencong':'<path d="M26 88C32 56 48 28 82 8c-4 36-23 66-48 86Z"/><path d="M26 88l-8 11" stroke="currentColor" stroke-width="5"/><path d="M12 56c12-4 22-3 31 2M10 74c13-5 24-4 34 2" stroke="#e8cf8f" stroke-width="4" fill="none"/>',
+ 'sasak-lombok':'<path d="M50 10l36 52H14Z"/><path d="M50 32l20 30H30Z" fill="#bfe6ee"/><path d="M8 78h84M8 92c14-8 28-8 42 0s28 8 42 0" stroke="currentColor" stroke-width="4" fill="none"/>',
+ 'toraja-tongkonan':'<path d="M50 4c14 24 23 43 28 66H22c5-23 14-42 28-66Z"/><path d="M50 28c8 14 13 26 16 40H34c3-14 8-26 16-40Z" fill="#f3e2c2"/><path d="M34 70v24M66 70v24M28 94h44" stroke="currentColor" stroke-width="4"/>',
+ 'madura-kerapan':'<path d="M8 70c17-19 36-27 56-27 12 0 22 4 29 13" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M14 88c15-15 31-21 48-21 10 0 19 3 25 10" stroke="#e8b64c" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="80" cy="34" r="10"/><path d="M80 24V8M71 29L59 19M89 29l12-10" stroke="currentColor" stroke-width="4"/>',
+ 'palembang-songket':'<path d="M50 6l23 28-23 28L27 34Z"/><path d="M50 22l10 12-10 12-10-12Z" fill="#f3d98b"/><path d="M12 76h76M12 90l13-10 13 10 13-10 13 10 13-10 13 10" stroke="currentColor" stroke-width="4" fill="none"/>',
+ 'vintage-sage':'<path d="M50 96V48" stroke="currentColor" stroke-width="4"/><path d="M50 70C36 66 27 55 23 40c15 3 24 13 27 30ZM50 58c14-4 23-15 27-30-15 3-24 13-27 30Z"/><circle cx="50" cy="30" r="13"/><circle cx="50" cy="30" r="6" fill="#fffdf6"/>',
+ 'minimalist-luxury':'<path d="M28 96V50a22 22 0 0 1 44 0v46" fill="none" stroke="currentColor" stroke-width="3"/><path d="M39 96V56a11 11 0 0 1 22 0v40" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="34" r="3"/><path d="M16 96h68" stroke="currentColor" stroke-width="3"/>',
+ 'floral-navy':'<circle cx="50" cy="44" r="11"/><path d="M50 16c8 7 8 15 0 23-8-8-8-16 0-23ZM50 72c-8-7-8-15 0-23 8 8 8 16 0 23ZM22 44c7-8 15-8 23 0-8 8-16 8-23 0ZM78 44c-7 8-15 8-23 0 8-8 16-8 23 0Z"/><path d="M50 84v14M50 90c-10-1-17-7-20-16M50 94c10-1 17-7 20-16" stroke="currentColor" stroke-width="4" fill="none"/>',
  'tropis-pantai':'<path d="M52 92c-2-28 1-50 11-69" stroke="#8a5a2b" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M63 23C47 7 27 2 8 7M63 23c-4-21-18-33-35-38M63 23c11-17 28-25 45-24M63 23c17-9 33-9 46-2" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M6 94c12-8 24-8 36 0s24 8 36 0" stroke="#2e9db8" stroke-width="6" fill="none" stroke-linecap="round"/>'};
 function motifPembuka(slug){
   const isi=MOTIF_SVG[slug];if(!isi)return '';
@@ -282,6 +372,16 @@ const ISI_TEMA={
 'eropa-klasik':{buka:'Selamat datang di istana kami. Dengan segala hormat, kami mengundang Anda merayakan pernikahan kami yang megah.',ayat:'Ayat Suci',profil:'Dengan Segala Hormat',hitung:'Menuju Pesta Istana',acara:'Rangkaian Acara',rsvp:'Konfirmasi & Ucapan',protokol:'Etiket Tamu',ceritaJ:'Kisah di Kastel Eropa',galeriJ:'Galeri Istana',galeriK:'Potret megah seperti lukisan di dinding kastel Eropa.',dress:'Dresscode tamu: formal navy, emas antik & ivory',amplop:'Kehadiran Anda adalah kehormatan. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih telah menghadiri pesta istana kami.',cerita:[['Pertemuan Pertama','Bertemu dalam acara resmi, percakapan yang elegan dan berkesan.'],['Semakin Dekat','Dari kekaguman menjadi keyakinan untuk melangkah bersama.'],['Lamaran','Sebuah cincin dan pertanyaan yang dijawab dengan air mata bahagia.'],['Menuju Pelaminan','Kini kami siap melangkah. Mohon doa restu Anda.']]},
 'tropis-pantai':{buka:'Aloha, selamat datang! Rayakan cinta kami di tepi laut, dengan angin sepoi dan senja yang hangat.',ayat:'Ayat Suci',profil:'Aloha, Keluarga & Sahabat',hitung:'Menanti Senja di Pantai',acara:'Rangkaian Acara',rsvp:'Kabar & Ucapan',protokol:'Info Buat Tamu',ceritaJ:'Kisah di Tepi Laut',galeriJ:'Galeri Senja Pantai',galeriK:'Foto-foto segar kami dengan latar laut dan langit senja.',dress:'Dresscode tamu: biru laut, pasir & hijau kelapa',amplop:'Kehadiranmu sudah lebih dari cukup. Kalau mau memberi tanda kasih:',tutup:'Makasih sudah datang! Sampai jumpa di tepi laut pada hari H.',cerita:[['Bertemu di Pantai','Kenalan saat acara komunitas, langsung nyambung soal laut dan senja.'],['Berlayar Berdua','Saling mendukung, saling menjaga, seperti ombak yang setia ke pantai.'],['Lamaran','Dilamar dengan sederhana namun penuh makna di depan keluarga.'],['Berlabuh Bersama','Sekarang kami berlabuh selamanya. Mohon doanya!']]},
 'minimalis-cokelat':{buka:'Selamat datang. Dalam kehangatan cokelat dan krem, kami mengundang Bapak/Ibu menyaksikan janji sederhana kami yang paling berarti.',ayat:'Ayat Suci',profil:'Dengan Penuh Syukur',hitung:'Menuju Hari Kami',acara:'Waktu & Tempat',rsvp:'Konfirmasi Kehadiran',protokol:'Catatan untuk Tamu',ceritaJ:'Cerita Kami',galeriJ:'Galeri Kami',galeriK:'Bingkai-bingkai hangat perjalanan kami, tanpa banyak hiasan.',dress:'Dresscode tamu: cokelat, krem, beige & putih hangat',amplop:'Kehadiran dan doa Bapak/Ibu adalah hadiah terindah. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih sudah meluangkan waktu untuk kami. Sampai bertemu di hari bahagia.',cerita:[['Bertemu','Pertemuan sederhana yang terasa hangat sejak awal.'],['Semakin Dekat','Saling mengenal, saling menjaga, dengan restu keluarga.'],['Lamaran','Niat baik disampaikan dengan tenang dan diterima dengan haru.'],['Menikah','Kini kami melangkah bersama. Mohon doa restu Bapak/Ibu.']]},
+'wayang-kulit':{buka:'Sugeng rawuh. Seperti bayangan wayang di kelir, kisah kami akhirnya sampai pada babak paling suci.',ayat:'Pituduh Suci',profil:'Sugeng Rawuh',hitung:'Ngetang Dinten',acara:'Tata Cara Adicara',rsvp:'Atur Pambagya',protokol:'Tata Krama Tamu',ceritaJ:'Lakon Katresnan',galeriJ:'Bayangan ing Kelir',galeriK:'Kenangan yang menari seperti bayangan wayang di layar kelir.',dress:'Dresscode tamu: batik / kebaya & beskap nuansa sogan-emas',amplop:'Rawuh lan donga Panjenengan ingkang utami. Menawi kersa paring tanda katresnan:',tutup:'Matur nuwun sanget. Mugi lakon urip kita tansah pinaringan berkah.',cerita:[['Lakon Dimulai','Bertemu pertama kali, tutur katanya halus seperti dalang membuka cerita.'],['Babak Kedua','Saling menjaga rasa dengan sabar, dikenalkan pada keluarga.'],['Nglamar','Niat baik disampaikan dengan tata krama, diterima penuh haru.'],['Babak Palakrama','Kini lakon kami sampai di pelaminan. Nyuwun pangestu.']]},
+'batak-ulos':{buka:'Horas! Dengan berkat ulos dan restu keluarga besar, kami mengundang Bapak/Ibu merayakan hari bahagia kami.',ayat:'Ayat Suci',profil:'Horas, Selamat Datang',hitung:'Menanti Hari Berkat',acara:'Rangkaian Adat & Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Sehelai Ulos',galeriJ:'Galeri Ulos Emas',galeriK:'Kenangan sehangat ulos yang menyelimuti dua hati jadi satu.',dress:'Dresscode tamu: busana sopan nuansa merah ulos, hitam & emas',amplop:'Doa restu Bapak/Ibu adalah berkat terbesar. Bila berkenan memberi tanda kasih:',tutup:'Mauliate godang atas kehadiran dan doanya. Horas!',cerita:[['Pertemuan Pertama','Bertemu dalam acara keluarga, ketegasannya membuat hati yakin.'],['Semakin Dekat','Saling mengenal adat dan keluarga besar masing-masing.'],['Melamar','Pinangan disampaikan dengan hormat menurut adat, diterima sukacita.'],['Diselimuti Ulos','Kini kami disatukan dalam berkat. Mohon doa restu.']]},
+'aceh-rencong':{buka:'Assalamu’alaikum warahmatullahi wabarakatuh. Dari tanah Serambi Mekkah, kami mengundang Bapak/Ibu menghadiri pernikahan kami.',ayat:'Ayat Suci Al-Qur’an',profil:'Assalamu’alaikum Wr. Wb.',hitung:'Menuju Hari Akad',acara:'Rangkaian Acara',rsvp:'Ucapan & Doa',protokol:'Adab Tamu',ceritaJ:'Kisah di Serambi Mekkah',galeriJ:'Galeri Baiturrahman',galeriK:'Kenangan seanggun kubah Baiturrahman di pagi hari.',dress:'Dresscode tamu: busana muslim sopan nuansa hijau zamrud & emas',amplop:'Jazakumullah khairan atas doanya. Bila berkenan memberi tanda kasih:',tutup:'Semoga Allah memberkahi kehadiran Bapak/Ibu. Wassalamu’alaikum Wr. Wb.',cerita:[['Ta’aruf','Diperkenalkan melalui keluarga dengan cara yang baik dan terjaga.'],['Khitbah','Setelah istikharah, niat baik diterima dengan penuh syukur.'],['Persiapan','Menyiapkan akad sambil memohon kemudahan dari Allah SWT.'],['Menuju Akad','Kini kami melangkah ke gerbang halal. Mohon doa restu.']]},
+'sasak-lombok':{buka:'Selamat datang. Sejuknya Rinjani dan tenangnya Segara Anak mengiringi undangan kami untuk Bapak/Ibu tercinta.',ayat:'Ayat Suci',profil:'Selamat Datang di Lombok',hitung:'Menanti Hari Bahagia',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah di Kaki Rinjani',galeriJ:'Galeri Segara Anak',galeriK:'Momen segar seperti pagi di danau Segara Anak.',dress:'Dresscode tamu: busana sopan nuansa hijau Rinjani & biru danau',amplop:'Kehadiran dan doa Bapak/Ibu sangat berarti. Bila berkenan:',tutup:'Terima kasih banyak atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu tanpa sengaja, senyumnya secerah pagi di Lombok.'],['Semakin Dekat','Saling mengenal keluarga dan menjaga rasa dengan hormat.'],['Lamaran','Niat baik diterima keluarga dengan haru dan doa.'],['Menuju Halal','Kini kami melangkah bersama. Mohon doa restu.']]},
+'toraja-tongkonan':{buka:'Selamat datang. Di bawah atap tongkonan yang menjulang, kami mengundang Bapak/Ibu menyaksikan janji suci kami.',ayat:'Ayat Suci',profil:'Salam dari Tana Toraja',hitung:'Menanti Hari Sakral',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah di Bawah Tongkonan',galeriJ:'Galeri Tongkonan',galeriK:'Kenangan semegah tongkonan yang berdiri kokoh lintas generasi.',dress:'Dresscode tamu: busana sopan nuansa cokelat, merah ukiran & krem',amplop:'Doa Bapak/Ibu adalah kekuatan bagi kami. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu dalam kegiatan sosial, ketenangannya berkesan.'],['Saling Menjaga','Saling mengenal keluarga besar dan adat masing-masing.'],['Lamaran','Niat baik disampaikan di hadapan keluarga dengan penuh hormat.'],['Janji Sakral','Kini kami mengikat janji seumur hidup. Mohon doa restu.']]},
+'madura-kerapan':{buka:'Selamat datang, tretan! Semeriah kerapan sapi, kami mengundang Bapak/Ibu merayakan hari bahagia kami.',ayat:'Ayat Suci',profil:'Salam Madura',hitung:'Nunggu Hari Hajat',acara:'Rangkaian Hajat',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Secepat Kerapan',galeriJ:'Galeri Kerapan',galeriK:'Potret semeriah arena kerapan di hari pesta.',dress:'Dresscode tamu: busana sopan nuansa merah, hitam & emas',amplop:'Doa tretan semua sudah cukup. Kalau mau memberi tanda kasih:',tutup:'Mator sakalangkong atas kehadiran dan doanya!',cerita:[['Ketemu Pertama','Kenalan di acara kampung, obrolannya hangat dan seru.'],['Makin Akrab','Sering bertemu keluarga, makin yakin satu sama lain.'],['Ngelamar','Datang membawa niat baik, diterima keluarga dengan gembira.'],['Hari Hajat','Akhirnya hari yang ditunggu tiba. Mohon doa restu!']]},
+'palembang-songket':{buka:'Selamat datang di Bumi Sriwijaya. Semewah songket emas, kami mengundang Bapak/Ibu merayakan hari istimewa kami.',ayat:'Ayat Suci',profil:'Salam dari Palembang',hitung:'Menanti Hari Istimewa',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Benang Emas',galeriJ:'Galeri Songket Emas',galeriK:'Kenangan seindah benang emas yang ditenun jadi songket.',dress:'Dresscode tamu: busana sopan nuansa merah songket & emas',amplop:'Doa restu Bapak/Ibu adalah pusaka terindah. Bila berkenan:',tutup:'Terima kasih banyak atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu pertama kali, keanggunannya seperti songket emas.'],['Semakin Dekat','Saling mengenal keluarga dan menjaga rasa dengan hormat.'],['Melamar','Pinangan disampaikan menurut adat, diterima penuh sukacita.'],['Hari Istimewa','Kini kami melangkah ke pelaminan. Mohon doa restu.']]},
+'vintage-sage':{buka:'Selamat datang. Dalam nuansa sage dan kertas tua, kami mengundang Bapak/Ibu merayakan cinta yang tumbuh perlahan.',ayat:'Ayat Suci',profil:'Dengan Penuh Syukur',hitung:'Menanti Hari Kami',acara:'Waktu & Tempat',rsvp:'Konfirmasi Kehadiran',protokol:'Catatan untuk Tamu',ceritaJ:'Cerita Lama yang Baru',galeriJ:'Galeri Sage',galeriK:'Bingkai-bingkai lembut seperti foto lama yang disimpan rapi.',dress:'Dresscode tamu: sage, krem & cokelat pudar',amplop:'Kehadiran dan doa Bapak/Ibu adalah hadiah terindah. Bila berkenan:',tutup:'Terima kasih sudah meluangkan waktu untuk kami.',cerita:[['Bertemu','Pertemuan sederhana yang terasa hangat sejak awal.'],['Tumbuh Perlahan','Saling mengenal, saling menjaga, dengan restu keluarga.'],['Lamaran','Niat baik disampaikan dengan tenang, diterima dengan haru.'],['Menikah','Kini kami melangkah bersama. Mohon doa restu.']]},
+'minimalist-luxury':{buka:'Selamat datang. Sebuah perayaan tenang dan mewah, untuk orang-orang terdekat kami.',ayat:'Ayat Suci',profil:'Mempelai',hitung:'Save The Date',acara:'Waktu & Tempat',rsvp:'Konfirmasi Kehadiran',protokol:'Catatan untuk Tamu',ceritaJ:'Cerita Kami',galeriJ:'Galeri Kami',galeriK:'Bingkai-bingkai bersih perjalanan kami, tanpa banyak hiasan.',dress:'Dresscode tamu: putih ivory, emas & netral',amplop:'Tanpa mengurangi rasa hormat, tanda kasih dapat disampaikan melalui:',tutup:'Terima kasih atas kehadiran dan doa restunya.',cerita:[['Bertemu','Satu pertemuan. Satu percakapan. Berlanjut.'],['Semakin Dekat','Saling mengenal. Keluarga ikut mendoakan.'],['Lamaran','Niat baik disampaikan. Diterima dengan haru.'],['Menikah','Kami melangkah bersama. Mohon doa restu.']]},
+'floral-navy':{buka:'Selamat datang. Di taman navy dan blush, kami mengundang Bapak/Ibu merayakan hari paling romantis kami.',ayat:'Ayat Suci',profil:'Dengan Sepenuh Hati',hitung:'Menanti Hari Impian',acara:'Rangkaian Acara',rsvp:'Tulis Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Delphinium Biru',galeriJ:'Galeri Navy Blush',galeriK:'Potret romantis dalam navy pekat dan blush lembut.',dress:'Dresscode tamu: navy, blush & emas lembut',amplop:'Doa Anda adalah hadiah terindah. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih sudah menjadi bagian dari hari impian kami.',cerita:[['Awal Kisah','Bertemu tanpa diduga, seperti bunga yang mekar tepat waktu.'],['Semakin Dekat','Saling mengenal, saling jatuh cinta, saling menjaga.'],['Lamaran','Sebuah pertanyaan sederhana dengan jawaban seumur hidup: iya.'],['Selamanya','Kini kisah kami memasuki bab selamanya. Mohon doa restu.']]}
 };
 function terapkanIsiTema(t){
   const isi=ISI_TEMA[t.slug];if(!isi)return;
@@ -479,7 +579,7 @@ function terapkanJawaPremium(){
     body.appendChild(pre);setTimeout(()=>{pre.classList.add('hilang');setTimeout(()=>pre.remove(),900);},1100);
     /* panel kiri desktop */
     const panel=document.createElement('aside');panel.className='panel-kiri';
-    panel.innerHTML=`<img class="panel-gunungan" src="${A.gunungan}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">SABTU · 14 FEBRUARI 2027</div><img class="panel-bunga" src="${B.bunga}" alt="">`;
+    panel.innerHTML=`<img class="panel-gunungan" src="${A.gunungan}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">MINGGU · 14 FEBRUARI 2027</div><img class="panel-bunga" src="${B.bunga}" alt="">`;
     body.appendChild(panel);
     /* sampul foto full-bleed */
     const cover=document.getElementById('cover'),bingkai=cover.querySelector('.bingkai');
@@ -491,7 +591,7 @@ function terapkanJawaPremium(){
     /* ilustrasi pembuka joglo berlapis + parallax */
     const isi=document.getElementById('isi');
     const pembuka=document.createElement('section');pembuka.className='pembuka-joglo reveal';
-    pembuka.innerHTML=`<div class="joglo-lapis"><img class="joglo-img" src="${B.joglo}" alt="Ilustrasi joglo Jawa dengan janur dan pohon ukiran"><div class="pembuka-overlay"><span class="pembuka-tag">Jawa Keraton</span><div class="pembuka-nama">Rizki &amp; Ayu</div><p class="pembuka-teks">${(ISI_TEMA['jawa-keraton']||{}).buka||''}</p><span class="pembuka-tanggal">Sabtu · 14 Februari 2027</span></div></div>`;
+    pembuka.innerHTML=`<div class="joglo-lapis"><img class="joglo-img" src="${B.joglo}" alt="Ilustrasi joglo Jawa dengan janur dan pohon ukiran"><div class="pembuka-overlay"><span class="pembuka-tag">Jawa Keraton</span><div class="pembuka-nama">Rizki &amp; Ayu</div><p class="pembuka-teks">${(ISI_TEMA['jawa-keraton']||{}).buka||''}</p><span class="pembuka-tanggal">Minggu · 14 Februari 2027</span></div></div>`;
     isi.prepend(pembuka);pembuka.classList.add('tampil');
     const imgPembuka=pembuka.querySelector('.joglo-img,.ilustrasi-img');
     const aturRasio=()=>{if(imgPembuka&&imgPembuka.naturalWidth){const lapis=imgPembuka.parentElement;const rasio=Math.max(.8,Math.min(1.55,imgPembuka.naturalWidth/imgPembuka.naturalHeight));lapis.style.aspectRatio=String(rasio);}};
@@ -594,7 +694,7 @@ function terapkanTemaAset(t){
     pre.innerHTML='<div class="mono">R &amp; A</div><div class="cincin"></div><p>THE WEDDING OF</p>';
     body.appendChild(pre);setTimeout(()=>{pre.classList.add('hilang');setTimeout(()=>pre.remove(),900);},1000);
     const panel=document.createElement('aside');panel.className='panel-kiri panel-tema';
-    panel.innerHTML=`<img class="panel-ornamen" src="${A.ornamen}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">SABTU · 14 FEBRUARI 2027</div><div class="panel-tema-nama">${escPremium(t.nama)}</div>`;
+    panel.innerHTML=`<img class="panel-ornamen" src="${A.ornamen}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">MINGGU · 14 FEBRUARI 2027</div><div class="panel-tema-nama">${escPremium(t.nama)}</div>`;
     body.appendChild(panel);
     const cover=document.getElementById('cover'),bingkai=cover.querySelector('.bingkai');
     /* latar sampul = ilustrasi tema; foto jadi elemen sendiri agar bentuknya
@@ -609,7 +709,7 @@ function terapkanTemaAset(t){
     if(gerak)buatPartikel(bingkai,t.slug);
     const isi=document.getElementById('isi');
     const pembuka=document.createElement('section');pembuka.className='pembuka-tema reveal';
-    pembuka.innerHTML=`<div class="ilustrasi-lapis"><img class="ilustrasi-img" src="${A.ilustrasi}" alt="Ilustrasi pembuka tema ${escPremium(t.nama)}"><div class="pembuka-overlay"><span class="pembuka-tag">${escPremium(t.nama)}</span><div class="pembuka-nama">Rizki &amp; Ayu</div><p class="pembuka-teks">${escPremium((ISI_TEMA[t.slug]||{}).buka||'')}</p><span class="pembuka-tanggal">Sabtu · 14 Februari 2027</span></div></div>`;
+    pembuka.innerHTML=`<div class="ilustrasi-lapis"><img class="ilustrasi-img" src="${A.ilustrasi}" alt="Ilustrasi pembuka tema ${escPremium(t.nama)}"><div class="pembuka-overlay"><span class="pembuka-tag">${escPremium(t.nama)}</span><div class="pembuka-nama">Rizki &amp; Ayu</div><p class="pembuka-teks">${escPremium((ISI_TEMA[t.slug]||{}).buka||'')}</p><span class="pembuka-tanggal">Minggu · 14 Februari 2027</span></div></div>`;
     isi.prepend(pembuka);pembuka.classList.add('tampil');
     const imgPembuka=pembuka.querySelector('.joglo-img,.ilustrasi-img');
     const aturRasio=()=>{if(imgPembuka&&imgPembuka.naturalWidth){const lapis=imgPembuka.parentElement;const rasio=Math.max(.8,Math.min(1.55,imgPembuka.naturalWidth/imgPembuka.naturalHeight));lapis.style.aspectRatio=String(rasio);}};
