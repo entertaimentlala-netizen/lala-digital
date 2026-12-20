@@ -200,7 +200,7 @@ body[data-tema="blush"] .amplop{background:linear-gradient(150deg,#6e3542,#33141
 .hasil-link span{flex:1}
 .hasil-link button{background:var(--coklat);color:#fff;border:0;border-radius:999px;padding:8px 17px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit}
 
-/* ===== tema baru original LALA DIGITAL: Elegan Hitam Emas, Rustic, Islami Hijau ===== */
+/* ===== tema baru original NALA DIGITAL: Elegan Hitam Emas, Rustic, Islami Hijau ===== */
 body.undangan[data-tema="elegan"]{--u-bg:#12100e;--u-utama:#e8cf8f;--u-aksen:#c9a24b;--u-lembut:#2a241c;color:#efe6d4;background:radial-gradient(800px 420px at 50% -8%,rgba(201,162,75,.22),transparent 65%),#12100e}
 body.undangan[data-tema="rustic"]{--u-bg:#f6efe3;--u-utama:#5b4232;--u-aksen:#a9744f;--u-lembut:#ead9c2;background:repeating-linear-gradient(0deg,rgba(169,116,79,.045) 0 2px,transparent 2px 26px),#f6efe3}
 body.undangan[data-tema="islami"]{--u-bg:#f2f7f2;--u-utama:#14532d;--u-aksen:#b9975b;--u-lembut:#dcead9;background:radial-gradient(circle at 1px 1px,rgba(20,83,45,.10) 1px,transparent 0) 0 0/26px 26px,#f2f7f2}
@@ -684,9 +684,9 @@ body.jawa-premium #btnBuka{position:relative;overflow:hidden}
 body.jawa-premium #btnBuka::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,243,207,.45) 50%,transparent 70%);transform:translateX(-130%);animation:sapuKilau 3.2s ease-in-out infinite}
 .kupu{animation:terbang 8s ease-in-out infinite,kepak .55s ease-in-out infinite alternate}
 @keyframes kepak{from{scale:1 1}to{scale:.82 1.08}}
-.segel-lala{width:104px;height:104px;margin:22px auto 6px;position:relative;opacity:.92}
-.segel-lala svg{width:100%;height:100%;animation:putarLambat 34s linear infinite}
-.segel-lala .inti{position:absolute;inset:0;display:grid;place-items:center;font-family:'Pinyon Script',cursive;font-size:34px;color:var(--emas-terang);text-shadow:0 2px 10px rgba(0,0,0,.6)}
-.panel-kiri .segel-lala{width:88px;height:88px}
+.segel-nala{width:104px;height:104px;margin:22px auto 6px;position:relative;opacity:.92}
+.segel-nala svg{width:100%;height:100%;animation:putarLambat 34s linear infinite}
+.segel-nala .inti{position:absolute;inset:0;display:grid;place-items:center;font-family:'Pinyon Script',cursive;font-size:27px;letter-spacing:1px;color:var(--emas-terang);text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.panel-kiri .segel-nala{width:88px;height:88px}
 body.jawa-premium .penutup .script{filter:drop-shadow(0 4px 14px rgba(0,0,0,.65))}
 @media(prefers-reduced-motion:reduce){.percik,.kilau-sapu{display:none}body.jawa-premium .reveal:not(.tampil)>*{opacity:1;transform:none}}

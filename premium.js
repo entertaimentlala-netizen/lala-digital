@@ -1,6 +1,6 @@
 'use strict';
 /* ============================================================
-   LALA DIGITAL — Tema Premium Batch 1 (10 tema)
+   NALA DIGITAL — Tema Premium Batch 1 (10 tema)
    Setiap tema dirancang satu-satu sebagai desain utuh:
    palet + ornamen SVG original + tipografi + layout sampul khas.
    Bukan kombinasi otomatis. Demo: contoh.html?tema=<slug>
@@ -56,8 +56,8 @@ const TEMA_PREMIUM=[
  bg:'#fdf5f6',card:'#ffffff',ink:'#3a222b',muted:'#7d5561',utama:'#70384a',aksen:'#c98a9b',lembut:'#f7dee4',
  cover:['#8a465e','#351a25'],coverInk:'#ffeaf0',script:"'Allura',cursive",judul:"'Cormorant Garamond',Georgia,serif",
  svg:'<ellipse cx="60" cy="56" rx="34" ry="44"/><path d="M34 30c-8 4-12 12-11 20M86 30c8 4 12 12 11 20M34 84c8 7 18 10 26 10s18-3 26-10"/><circle cx="60" cy="56" r="4"/>'},
-{slug:'klasik-lala',nama:'Klasik LALA',tag:'Klasik Elegan',layout:'lengkung',
- desc:'Adaptasi fitur template undangan open-source berlisensi MIT (dewanakl/undangan) dengan desain dan branding LALA sendiri: sampul nama tamu, hitung mundur, galeri, RSVP, amplop, musik. Biru malam, perak, dan emas pucat.',
+{slug:'klasik-nala',nama:'Klasik NALA',tag:'Klasik Elegan',layout:'lengkung',
+ desc:'Adaptasi fitur template undangan open-source berlisensi MIT (dewanakl/undangan) dengan desain dan branding NALA sendiri: sampul nama tamu, hitung mundur, galeri, RSVP, amplop, musik. Biru malam, perak, dan emas pucat.',
  bg:'#f4f6fa',card:'#ffffff',ink:'#1d2735',muted:'#5a6a7d',utama:'#22344d',aksen:'#b9975b',lembut:'#dfe7f2',
  cover:['#2c4465','#0d1626'],coverInk:'#f0e6cf',script:"'Great Vibes',cursive",judul:"'Marcellus',Georgia,serif",
  svg:'<path d="M28 104V56a32 32 0 0 1 64 0v48"/><path d="M40 104V60a20 20 0 0 1 40 0v44"/><circle cx="60" cy="34" r="5"/><path d="M18 104h84M60 12v10"/>'}];
@@ -98,8 +98,8 @@ function terapkanPremium(t){
   const label=document.getElementById('labelTema');
   if(label){label.hidden=false;
     label.innerHTML=`Tema Premium <b>${escPremium(t.nama)}</b> · `+
-    `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent('Halo LALA DIGITAL, saya mau pesan undangan tema premium '+t.nama)}">Pesan tema ini</a>`;}
-  document.title=`Undangan Rizki & Ayu — Tema Premium ${t.nama} | LALA DIGITAL`;
+    `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent('Halo NALA DIGITAL, saya mau pesan undangan tema premium '+t.nama)}">Pesan tema ini</a>`;}
+  document.title=`Undangan Rizki & Ayu — Tema Premium ${t.nama} | NALA DIGITAL`;
   window.__temaPremium=t;
 }
 
@@ -185,14 +185,14 @@ function terapkanJawaPremium(){
       if(aktif){lb.style.backgroundImage=aktif.style.backgroundImage;lb.style.backgroundSize='cover';
         lb.style.backgroundPosition='center 20%';lb.textContent='';}}).observe(lbLabel,{childList:true});
     }
-    /* ornamen & animasi tambahan: percik emas, sudut, kilau, segel LALA */
+    /* ornamen & animasi tambahan: percik emas, sudut, kilau, segel ND */
     if(gerak)for(let i=0;i<22;i++){const p=document.createElement('span');p.className='percik';
       const uk=4+Math.random()*8;p.style.width=uk+'px';p.style.height=uk+'px';
       p.style.left=(Math.random()*96)+'%';p.style.top=(8+Math.random()*80)+'%';
       p.style.animationDelay=(-Math.random()*5)+'s';bingkai.appendChild(p);}
     document.querySelectorAll('#isi .blok,#isi .penutup').forEach(blok=>{
       blok.insertAdjacentHTML('beforeend','<span class="sudut-ornamen ka">❀</span><span class="sudut-ornamen kb">❀</span><span class="kilau-sapu"></span>');});
-    const segel='<div class="segel-lala" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="lingkarSegel" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="#d9b45f" stroke-width="1"/><circle cx="50" cy="50" r="29" fill="none" stroke="#d9b45f" stroke-width=".7"/><text font-size="8.2" letter-spacing="2.6" fill="#f3d98b"><textPath href="#lingkarSegel">LALA DIGITAL • UNDANGAN PREMIUM • </textPath></text></svg><div class="inti">L</div></div>';
+    const segel='<div class="segel-nala" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="lingkarSegel" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="#d9b45f" stroke-width="1"/><circle cx="50" cy="50" r="29" fill="none" stroke="#d9b45f" stroke-width=".7"/><text font-size="8.2" letter-spacing="2.6" fill="#f3d98b"><textPath href="#lingkarSegel">NALA DIGITAL • UNDANGAN PREMIUM • </textPath></text></svg><div class="inti">ND</div></div>';
     const penutup=document.querySelector('#isi .penutup');if(penutup)penutup.insertAdjacentHTML('beforeend',segel);
     panel.insertAdjacentHTML('beforeend',segel.replaceAll('lingkarSegel','lingkarSegelPanel'));
     if(gerak){let tick2=false;addEventListener('scroll',()=>{if(tick2)return;tick2=true;

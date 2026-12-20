@@ -1,4 +1,4 @@
-# Sumber & Lisensi Bahan LALA DIGITAL
+# Sumber & Lisensi Bahan NALA DIGITAL
 
 ## Aset Canva (original, generate di akun Canva bos)
 - Gunungan ukiran emas, ilustrasi joglo berlapis, bunga sudut, bingkai ukiran:
@@ -13,7 +13,7 @@
 - dewanakl/undangan — MIT License (831 bintang saat dicek 2026-12-20).
   https://github.com/dewanakl/undangan
   Dipakai sebagai acuan fondasi fitur undangan (cover nama tamu ?to=, countdown,
-  galeri, RSVP, amplop, musik). Kode/desain LALA ditulis sendiri; bila ada potongan
+  galeri, RSVP, amplop, musik). Kode/desain NALA ditulis sendiri; bila ada potongan
   kode MIT yang dipakai, pemberitahuan lisensi MIT wajib disertakan.
 - Repo undangan lain tanpa lisensi jelas TIDAK dipakai untuk aset/kode jualan.
 
@@ -21,11 +21,18 @@
 - Foto mempelai fiktif, gunungan/batik/bunga versi awal (jawa-aset.js, jawa-aset2.js):
   generate original, digantikan sebagian oleh aset Canva di atas.
 
-## Tema Klasik LALA (adaptasi fitur MIT, kode sendiri)
-- Tema `klasik-lala` di premium.js mengadaptasi set fitur dewanakl/undangan
+## Tema Klasik NALA (adaptasi fitur MIT, kode sendiri)
+- Tema `klasik-nala` di premium.js mengadaptasi set fitur dewanakl/undangan
   (MIT License, Copyright (c) 2023 dewana_kl, https://github.com/dewanakl/undangan)
-  dengan kode, desain, palet, dan branding LALA DIGITAL yang ditulis sendiri.
-  Tidak ada kode/aset repo tersebut yang disalin ke repo LALA. Atribusi ini
+  dengan kode, desain, palet, dan branding NALA DIGITAL yang ditulis sendiri.
+  Tidak ada kode/aset repo tersebut yang disalin ke repo NALA. Atribusi ini
   dicatat sebagai penghargaan dan kepatuhan lisensi MIT.
 - Foto mempelai hires tema Jawa: Canva generate-image akun bos,
   https://www.canva.com/M/MAHeOF5tOgo (1664x2496), versi web 1080x1620.
+
+## Nama & subdomain
+- Nama toko diganti dari LALA DIGITAL menjadi **NALA DIGITAL** (keputusan bos,
+  2026-12-20); segel/logo memakai singkatan **ND**, kode tema/desain kini
+  berawalan ND-/NDC- (kode lama LD-/LDC- tetap bisa dibuka).
+- Subdomain pilihan bos: **invitend.artadv.my.id** (invite + ND). Belum aktif:
+  perlu catatan DNS dari bos di IDCloudHost; CNAME repo masih artadv.my.id.

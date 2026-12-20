@@ -1,11 +1,11 @@
 'use strict';
 /* ============================================================
-   LALA DIGITAL — Mesin Tema Premium
+   NALA DIGITAL — Mesin Tema Premium
    Bukan tema ngasal: setiap tema adalah kombinasi terkurasi dari
    25 palet premium x ornamen x tipografi x layout cover x motif,
    disaring aturan kompatibilitas per kategori + aturan kontras.
-   Kode tema: LD-<palet>-<ornamen>-<font>-<layout>-<motif>
-   Contoh: contoh.html?tema=LD-07-02-01-03-05
+   Kode tema: ND-<palet>-<ornamen>-<font>-<layout>-<motif>
+   Contoh: contoh.html?tema=ND-07-02-01-03-05
    ============================================================ */
 
 /* ---------- 25 palet premium terkurasi ---------- */
@@ -124,7 +124,7 @@ const pad2=n=>String(n+1).padStart(2,'0');
 function buatTema(pi,oi,fi,li,mi){
   const p=PALET[pi];
   return {
-    kode:`LD-${pad2(pi)}-${pad2(oi)}-${pad2(fi)}-${pad2(li)}-${pad2(mi)}`,
+    kode:`ND-${pad2(pi)}-${pad2(oi)}-${pad2(fi)}-${pad2(li)}-${pad2(mi)}`,
     nama:`${p.n} ${ORNAMEN[oi].ep} ${FONT[fi].ep}`,
     kategori:p.k, palet:pi, ornamen:oi, font:fi, layout:li, motif:mi
   };
@@ -141,7 +141,7 @@ function semuaTema(){
   return hasil;
 }
 function temaDariKode(kode){
-  const m=/^LD-(\d{2})-(\d{2})-(\d{2})-(\d{2})-(\d{2})$/i.exec(String(kode||'').trim());
+  const m=/^[LN]D-(\d{2})-(\d{2})-(\d{2})-(\d{2})-(\d{2})$/i.exec(String(kode||'').trim());
   if(!m) return null;
   const [pi,oi,fi,li,mi]=m.slice(1).map(x=>parseInt(x,10)-1);
   if(!PALET[pi]||!ORNAMEN[oi]||!FONT[fi]||!LAYOUT[li]||!MOTIF[mi]) return null;
@@ -155,8 +155,8 @@ const urlTema=t=>`contoh.html?tema=${t.kode}&to=Bapak%2FIbu%20Tamu%20Undangan`;
 /* ---------- Premium Bebas Desain ----------
    Pembeli Premium bebas menggabungkan palet/font/ornamen/layout/
    motif apa pun (tanpa aturan kategori), atau warna custom sendiri.
-   Kode desain: LDC-<palet>-<ornamen>-<font>-<layout>-<motif>
-   warna custom: LDC-X-<ornamen>-<font>-<layout>-<motif>-<24 hex:
+   Kode desain: NDC-<palet>-<ornamen>-<font>-<layout>-<motif>
+   warna custom: NDC-X-<ornamen>-<font>-<layout>-<motif>-<24 hex:
    latar+utama+aksen+sampul>. Kode bisa dibuka lagi persis sama di
    contoh.html?desain=<kode>. */
 function _rgb(hex){
@@ -213,13 +213,13 @@ function kodeDesain(s){
   if(s.warna){
     const hex=[s.warna.bg,s.warna.utama,s.warna.aksen,s.warna.sampul]
       .map(c=>c.replace('#','').toUpperCase()).join('');
-    return `LDC-X-${ekor}-${hex}`;
+    return `NDC-X-${ekor}-${hex}`;
   }
-  return `LDC-${pad2(s.palet)}-${ekor}`;
+  return `NDC-${pad2(s.palet)}-${ekor}`;
 }
 function desainDariKode(kode){
   const teks=String(kode||'').trim().toUpperCase();
-  let m=/^LDC-(\d{2})-(\d{2})-(\d{2})-(\d{2})-(\d{2})$/.exec(teks);
+  let m=/^[LN]DC-(\d{2})-(\d{2})-(\d{2})-(\d{2})-(\d{2})$/.exec(teks);
   if(m){
     const [pi,oi,fi,li,mi]=m.slice(1).map(x=>parseInt(x,10)-1);
     if(!PALET[pi]||!ORNAMEN[oi]||!FONT[fi]||!LAYOUT[li]||!MOTIF[mi]) return null;
@@ -227,7 +227,7 @@ function desainDariKode(kode){
       nama:`${PALET[pi].n} ${ORNAMEN[oi].ep} ${FONT[fi].ep}`,
       ornamen:oi,font:fi,layout:li,motif:mi};
   }
-  m=/^LDC-X-(\d{2})-(\d{2})-(\d{2})-(\d{2})-([0-9A-F]{24})$/.exec(teks);
+  m=/^[LN]DC-X-(\d{2})-(\d{2})-(\d{2})-(\d{2})-([0-9A-F]{24})$/.exec(teks);
   if(m){
     const [oi,fi,li,mi]=m.slice(1,5).map(x=>parseInt(x,10)-1);
     if(!ORNAMEN[oi]||!FONT[fi]||!LAYOUT[li]||!MOTIF[mi]) return null;
@@ -246,12 +246,12 @@ function desainDariKode(kode){
 function terapkanTema(t){
   terapkanPalet(PALET[t.palet],t,
     `Tema <b>${t.nama}</b> · Kode <b>${t.kode}</b>`,
-    'Halo LALA DIGITAL, saya mau pesan undangan tema '+t.nama+' (kode '+t.kode+')');
+    'Halo NALA DIGITAL, saya mau pesan undangan tema '+t.nama+' (kode '+t.kode+')');
 }
 function terapkanDesain(d){
   terapkanPalet(d.paletObj,d,
     `Desain Bebas Premium <b>${d.nama}</b> · Kode <b>${d.kode}</b>`,
-    'Halo LALA DIGITAL, saya mau pesan undangan Premium Bebas Desain kode '+d.kode);
+    'Halo NALA DIGITAL, saya mau pesan undangan Premium Bebas Desain kode '+d.kode);
 }
 function terapkanPalet(p,t,labelHtml,pesanWa){
   const b=document.body;
@@ -277,7 +277,7 @@ function terapkanPalet(p,t,labelHtml,pesanWa){
     label.innerHTML=`${labelHtml} · `+
       `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent(pesanWa)}">Pesan desain ini</a>`;
   }
-  document.title=`Undangan Rizki & Ayu — Tema ${t.nama} (${t.kode}) | LALA DIGITAL`;
+  document.title=`Undangan Rizki & Ayu — Tema ${t.nama} (${t.kode}) | NALA DIGITAL`;
   window.__temaCustom=t;
 }
 

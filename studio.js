@@ -1,5 +1,5 @@
 'use strict';
-/* LALA DIGITAL — Studio Bebas Desain Premium.
+/* NALA DIGITAL — Studio Bebas Desain Premium.
    Memakai mesin tema tema.js (PALET/ORNAMEN/FONT/LAYOUT/MOTIF,
    paletDariWarna, kodeDesain) tanpa aturan kategori: semua bebas. */
 const $=id=>document.getElementById(id);
@@ -166,7 +166,7 @@ function gambar(){
   const tautanPratinjau=new URL(`contoh.html?desain=${kode}&to=Bapak%2FIbu%20Tamu%20Undangan`,location.href).href;
   $('btnPratinjauPenuh').href=tautanPratinjau;
   const pesan=[
-    'Halo LALA DIGITAL, saya mau pesan undangan paket Premium (Rp49.000) dengan desain rancangan saya sendiri di Studio Bebas Desain.',
+    'Halo NALA DIGITAL, saya mau pesan undangan paket Premium (Rp49.000) dengan desain rancangan saya sendiri di Studio Bebas Desain.',
     '',
     `Kode desain: ${kode}`,
     `Nama desain: ${nama}`,
