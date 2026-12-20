@@ -174,7 +174,7 @@ function gambar(){
     '',
     `Pratinjau desain saya: ${tautanPratinjau}`
   ].join('\n');
-  $('btnPesanWa').href=`https://wa.me/6280000000000?text=${encodeURIComponent(pesan)}`;
+  $('btnPesanWa').href=`https://wa.me/6285136947971?text=${encodeURIComponent(pesan)}`;
   $('btnSalinKode').onclick=e=>salin(kode,e.currentTarget);
   $('btnSalinRincian').onclick=e=>salin(pesan,e.currentTarget);
 }

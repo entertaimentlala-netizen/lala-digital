@@ -275,7 +275,7 @@ function terapkanPalet(p,t,labelHtml,pesanWa){
   if(label){
     label.hidden=false;
     label.innerHTML=`${labelHtml} · `+
-      `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent(pesanWa)}">Pesan desain ini</a>`;
+      `<a target="_blank" rel="noopener" href="https://wa.me/6285136947971?text=${encodeURIComponent(pesanWa)}">Pesan desain ini</a>`;
   }
   document.title=`Undangan Rizki & Ayu — Tema ${t.nama} (${t.kode}) | NALA DIGITAL`;
   window.__temaCustom=t;

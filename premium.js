@@ -201,7 +201,7 @@ function terapkanPremium(t){
   const label=document.getElementById('labelTema');
   if(label){label.hidden=false;
     label.innerHTML=`Tema Premium <b>${escPremium(t.nama)}</b> · `+
-    `<a target="_blank" rel="noopener" href="https://wa.me/6280000000000?text=${encodeURIComponent('Halo NALA DIGITAL, saya mau pesan undangan tema premium '+t.nama)}">Pesan tema ini</a>`;}
+    `<a target="_blank" rel="noopener" href="https://wa.me/6285136947971?text=${encodeURIComponent('Halo NALA DIGITAL, saya mau pesan undangan tema premium '+t.nama)}">Pesan tema ini</a>`;}
   document.title=`Undangan Rizki & Ayu — Tema Premium ${t.nama} | NALA DIGITAL`;
   window.__temaPremium=t;
 }
