@@ -304,6 +304,9 @@ function terapkanPremium(t){
   if(label){label.hidden=false;
     label.innerHTML=`Tema Premium <b>${escPremium(t.nama)}</b> · `+
     `<a target="_blank" rel="noopener" href="https://wa.me/6285136947971?text=${encodeURIComponent('Halo NALA DIGITAL, saya mau pesan undangan tema premium '+t.nama)}">Pesan tema ini</a>`;}
+  const dc=document.querySelector('.dresscode');
+  if(dc&&!dc.querySelector('.palet-dresscode')){const pal=document.createElement('span');pal.className='palet-dresscode';pal.setAttribute('aria-label','Palet warna dresscode');
+    pal.innerHTML=[t.utama,t.aksen,t.lembut,t.bg].map(c=>`<span style="background:${c}"></span>`).join('');dc.appendChild(pal);}
   document.title=`Undangan Rizki & Ayu — Tema Premium ${t.nama} | NALA DIGITAL`;
   window.__temaPremium=t;
 }
@@ -343,21 +346,20 @@ function terapkanJawaPremium(){
     /* ilustrasi pembuka joglo berlapis + parallax */
     const isi=document.getElementById('isi');
     const pembuka=document.createElement('section');pembuka.className='pembuka-joglo reveal';
-    pembuka.innerHTML=`<div class="joglo-lapis"><img class="joglo-img" src="${B.joglo}" alt="Ilustrasi joglo Jawa dengan janur, pohon ukiran, burung, dan kupu-kupu">
-      <img class="bunga-sudut kiri" src="${B.bunga}" alt=""><img class="bunga-sudut kanan" src="${B.bunga}" alt="">
-      ${motifPembuka('jawa-keraton')}
-      <div class="siluet-daun"></div></div>
-      <img class="gunungan-pembuka" src="${A.gunungan}" alt="">
-      <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT,<br>kami mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dan memberikan doa restu.</p>`;
-    isi.prepend(pembuka);
-    if(window.__pengamatReveal)window.__pengamatReveal.observe(pembuka);
+    pembuka.innerHTML=`<div class="joglo-lapis"><img class="joglo-img" src="${B.joglo}" alt="Ilustrasi joglo Jawa dengan janur dan pohon ukiran"><div class="pembuka-gradasi"></div></div>
+      <div class="pembuka-isi"><span class="pembuka-medali"><img class="gunungan-pembuka" src="${A.gunungan}" alt=""></span>
+      <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.</p></div>`;
+    isi.prepend(pembuka);pembuka.classList.add('tampil');
+    const imgPembuka=pembuka.querySelector('.joglo-img,.ilustrasi-img');
+    const aturRasio=()=>{if(imgPembuka&&imgPembuka.naturalWidth){const lapis=imgPembuka.parentElement;const rasio=Math.max(.8,Math.min(1.55,imgPembuka.naturalWidth/imgPembuka.naturalHeight));lapis.style.aspectRatio=String(rasio);}};
+    if(imgPembuka){if(imgPembuka.complete)aturRasio();else imgPembuka.addEventListener('load',aturRasio);}
     if(gerak){let tick=false;addEventListener('scroll',()=>{if(tick)return;tick=true;
       requestAnimationFrame(()=>{const r=pembuka.getBoundingClientRect();
         const img=pembuka.querySelector('.joglo-img');
-        if(img&&r.bottom>0&&r.top<innerHeight)img.style.transform=`translateY(${(-r.top)*0.12}px) scale(1.12)`;
+        if(img&&r.bottom>0&&r.top<innerHeight)img.style.transform=`translateY(${Math.max(-14,Math.min(14,(-r.top)*0.05))}px) scale(1.1)`;
         tick=false;});},{passive:true});}
     /* gunungan motif berulang, ukuran beda antar bagian */
-    const ukuran=[64,110,80,128,72,96];
+    const ukuran=[46,58,50,64,48,56];
     document.querySelectorAll('.ornamen-divider').forEach((el,i)=>{
       const img=document.createElement('img');img.className='gunungan-divider';
       img.style.width=ukuran[i%ukuran.length]+'px';img.src=A.gunungan;img.alt='';el.replaceWith(img);});
@@ -464,22 +466,21 @@ function terapkanTemaAset(t){
     if(gerak)buatPartikel(bingkai,t.slug);
     const isi=document.getElementById('isi');
     const pembuka=document.createElement('section');pembuka.className='pembuka-tema reveal';
-    pembuka.innerHTML=`<div class="ilustrasi-lapis"><img class="ilustrasi-img" src="${A.ilustrasi}" alt="Ilustrasi pembuka tema ${escPremium(t.nama)}">
-      <img class="ornamen-sudut kiri" src="${A.ornamen}" alt=""><img class="ornamen-sudut kanan" src="${A.ornamen}" alt="">
-      ${motifPembuka(t.slug)}
-      <div class="siluet-daun"></div></div>
-      <img class="ornamen-pembuka" src="${A.ornamen}" alt="">
-      <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT,<br>kami mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dan memberikan doa restu.</p>`;
-    isi.prepend(pembuka);
-    if(window.__pengamatReveal)window.__pengamatReveal.observe(pembuka);
+    pembuka.innerHTML=`<div class="ilustrasi-lapis"><img class="ilustrasi-img" src="${A.ilustrasi}" alt="Ilustrasi pembuka tema ${escPremium(t.nama)}"><div class="pembuka-gradasi"></div></div>
+      <div class="pembuka-isi"><span class="pembuka-medali"><img class="ornamen-pembuka" src="${A.ornamen}" alt=""></span>
+      <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.</p></div>`;
+    isi.prepend(pembuka);pembuka.classList.add('tampil');
+    const imgPembuka=pembuka.querySelector('.joglo-img,.ilustrasi-img');
+    const aturRasio=()=>{if(imgPembuka&&imgPembuka.naturalWidth){const lapis=imgPembuka.parentElement;const rasio=Math.max(.8,Math.min(1.55,imgPembuka.naturalWidth/imgPembuka.naturalHeight));lapis.style.aspectRatio=String(rasio);}};
+    if(imgPembuka){if(imgPembuka.complete)aturRasio();else imgPembuka.addEventListener('load',aturRasio);}
     if(gerak){let tick=false;addEventListener('scroll',()=>{if(tick)return;tick=true;
       requestAnimationFrame(()=>{const r=pembuka.getBoundingClientRect();
         const img=pembuka.querySelector('.ilustrasi-img');
-        if(img&&r.bottom>0&&r.top<innerHeight)img.style.transform=`translateY(${(-r.top)*0.10}px) scale(1.14)`;
+        if(img&&r.bottom>0&&r.top<innerHeight)img.style.transform=`translateY(${Math.max(-14,Math.min(14,(-r.top)*0.05))}px) scale(1.1)`;
         document.querySelectorAll('.ornamen-divider-img').forEach(g=>{const gr=g.getBoundingClientRect();
           if(gr.bottom>0&&gr.top<innerHeight)g.style.translate=`0 ${((innerHeight/2-gr.top)*0.04).toFixed(1)}px`;});
         tick=false;});},{passive:true});}
-    const ukuran=[66,112,82,128,74,98];
+    const ukuran=[46,58,50,64,48,56];
     document.querySelectorAll('.ornamen-divider').forEach((el,i)=>{
       const img=document.createElement('img');img.className='ornamen-divider-img';
       img.style.width=ukuran[i%ukuran.length]+'px';img.src=A.ornamen;img.alt='';el.replaceWith(img);});
@@ -494,7 +495,6 @@ function terapkanTemaAset(t){
       const bungkus=document.createElement('div');bungkus.className='profil-bungkus';
       f.before(bungkus);bungkus.appendChild(f);
       bungkus.insertAdjacentHTML('afterbegin',`<img class="ornamen-profil" src="${A.ornamen}" alt="">`);
-      bungkus.insertAdjacentHTML('beforeend',`<img class="ornamen-profil-bawah" src="${A.ornamen}" alt="">`);
       const nama=d.querySelector('.script');if(nama)nama.classList.add('nama-overlap');});
     const gal=[A.foto,A.ilustrasi,A.ornamen,A.thumb||A.foto];
     document.querySelectorAll('#galeri button').forEach((btn,i)=>{
