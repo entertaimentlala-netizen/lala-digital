@@ -1,6 +1,6 @@
 'use strict';
 /* ============================================================
-   NALA DIGITAL — Tema Premium Batch 1 (10 tema)
+   NALA DIGITAL — Tema Premium Batch 1+2 (21 tema)
    Setiap tema dirancang satu-satu sebagai desain utuh:
    palet + ornamen SVG original + tipografi + layout sampul khas.
    Bukan kombinasi otomatis. Demo: contoh.html?tema=<slug>
@@ -60,7 +60,58 @@ const TEMA_PREMIUM=[
  desc:'Adaptasi fitur template undangan open-source berlisensi MIT (dewanakl/undangan) dengan desain dan branding NALA sendiri: sampul nama tamu, hitung mundur, galeri, RSVP, amplop, musik. Biru malam, perak, dan emas pucat.',
  bg:'#f4f6fa',card:'#ffffff',ink:'#1d2735',muted:'#5a6a7d',utama:'#22344d',aksen:'#b9975b',lembut:'#dfe7f2',
  cover:['#2c4465','#0d1626'],coverInk:'#f0e6cf',script:"'Italianno',cursive",judul:"'Libre Baskerville',Georgia,serif",
- svg:'<path d="M28 104V56a32 32 0 0 1 64 0v48"/><path d="M40 104V60a20 20 0 0 1 40 0v44"/><circle cx="60" cy="34" r="5"/><path d="M18 104h84M60 12v10"/>'}];
+ svg:'<path d="M28 104V56a32 32 0 0 1 64 0v48"/><path d="M40 104V60a20 20 0 0 1 40 0v44"/><circle cx="60" cy="34" r="5"/><path d="M18 104h84M60 12v10"/>'},
+{slug:'betawi-ondel',nama:'Betawi Ondel-Ondel',tag:'Adat Betawi',layout:'gigi-balang',
+ desc:'Merah, hijau, dan emas khas Betawi dengan ondel-ondel dan gigi balang. Meriah, hangat, penuh warna Jakarta lama.',
+ bg:'#fdf4e7',card:'#fffdf6',ink:'#33200f',muted:'#7a5c3d',utama:'#7a1f1f',aksen:'#1e6b4f',lembut:'#f3dfba',
+ cover:['#8a2a22','#2a0d08'],coverInk:'#ffe9c4',script:"'Tangerine',cursive",judul:"'Vollkorn',Georgia,serif",
+ svg:'<circle cx="60" cy="42" r="24"/><path d="M36 42c6-16 14-24 24-24s18 8 24 24"/><path d="M34 104V76c0-12 10-18 26-18s26 6 26 18v28"/><path d="M14 112l12-10 12 10 12-10 12 10 12-10 12 10 12-10 12 10"/>'},
+{slug:'bugis-makassar',nama:'Bugis Makassar',tag:'Adat Bugis',layout:'pinisi',
+ desc:'Marun, emas, dan biru laut dengan perahu pinisi dan songket Sulawesi Selatan. Gagah, anggun, berjiwa pelaut.',
+ bg:'#fbf3e8',card:'#ffffff',ink:'#33161d',muted:'#7a4a52',utama:'#4a1420',aksen:'#b8862b',lembut:'#f0d9ac',
+ cover:['#5c1a28','#1d0810'],coverInk:'#fbe3b8',script:"'Bilbo Swash Caps',cursive",judul:"'Cormorant SC',Georgia,serif",
+ svg:'<path d="M14 88c24 14 68 14 92 0l-10 16H24Z"/><path d="M60 88V18"/><path d="M60 22c20 5 34 20 39 42-15-4-28-12-39-24Z"/><path d="M60 34c-15 6-26 18-29 34 11-4 21-11 29-20Z"/><path d="M10 112c14-8 28-8 42 0s28 8 42 0"/>'},
+{slug:'dayak-enggang',nama:'Dayak Enggang',tag:'Adat Dayak',layout:'perisai',
+ desc:'Hitam, merah, dan emas rimba Kalimantan dengan perisai dan bulu enggang. Sakral, berani, penuh ukiran leluhur.',
+ bg:'#f7efe2',card:'#fffaf0',ink:'#2b1a10',muted:'#71543a',utama:'#20140d',aksen:'#a83226',lembut:'#ecd9ae',
+ cover:['#3a2415','#120a05'],coverInk:'#f3d98b',script:"'Meddon',cursive",judul:"'IM Fell English SC',Georgia,serif",
+ svg:'<path d="M60 8c22 20 31 44 28 74-2 14-12 24-28 26-16-2-26-12-28-26C29 52 38 28 60 8Z"/><circle cx="60" cy="58" r="15"/><path d="M60 43c6 9 6 21 0 30-6-9-6-21 0-30Z"/><path d="M38 92c14 8 30 8 44 0"/>'},
+{slug:'papua-cenderawasih',nama:'Papua Cenderawasih',tag:'Adat Papua',layout:'tifa',
+ desc:'Cokelat tanah, oranye senja, dan hijau hutan dengan cenderawasih dan tifa. Eksotis, hangat, membumi.',
+ bg:'#faf1e4',card:'#fffaf2',ink:'#38220f',muted:'#7d5a38',utama:'#6b3a1e',aksen:'#c2693a',lembut:'#f2ddc4',
+ cover:['#7d4a22','#2a1608'],coverInk:'#ffe9d2',script:"'Bilbo',cursive",judul:"'Alegreya SC',Georgia,serif",
+ svg:'<path d="M60 104V56"/><ellipse cx="60" cy="44" rx="19" ry="24"/><path d="M44 36C30 20 16 13 8 14c5 13 17 24 32 30M76 36c14-16 28-23 36-22-5 13-17 24-32 30"/><path d="M48 66c-8 18-19 31-32 40M60 68v40M72 66c8 18 19 31 32 40"/>'},
+{slug:'tionghoa-peranakan',nama:'Tionghoa Peranakan',tag:'Peranakan',layout:'lampion',
+ desc:'Merah lampion, emas, dan krem porselen dengan simbol kebahagiaan ganda. Meriah, beruntung, elegan warisan Peranakan.',
+ bg:'#fdf3e9',card:'#fffdf8',ink:'#3a1712',muted:'#7d4a3d',utama:'#8a1f1f',aksen:'#c9973f',lembut:'#f6ddba',
+ cover:['#9c2a20','#380d08'],coverInk:'#ffe3ae',script:"'Zhi Mang Xing',cursive",judul:"'Ma Shan Zheng',Georgia,serif",
+ svg:'<ellipse cx="60" cy="52" rx="38" ry="40"/><path d="M60 12v80M34 24c9 18 9 38 0 56M86 24c-9 18-9 38 0 56M26 38h68M26 66h68"/><path d="M42 92h36M48 92v18M60 92v22M72 92v18"/>'},
+{slug:'arab-melayu',nama:'Arab Melayu',tag:'Arab Melayu',layout:'menara',
+ desc:'Zamrud, emas, dan krem pasir dengan kubah, bulan sabit, dan songket Melayu. Anggun, sakral, beraroma rempah.',
+ bg:'#f4f6ee',card:'#fffdf6',ink:'#17301f',muted:'#4a6b52',utama:'#0f4a3a',aksen:'#b9975b',lembut:'#dcead9',
+ cover:['#145c48','#06231a'],coverInk:'#f7e7bd',script:"'Aref Ruqaa',serif",judul:"'Cormorant Garamond',Georgia,serif",
+ svg:'<path d="M60 14c5 16 27 22 27 48v20H33V62c0-26 22-32 27-48Z"/><path d="M60 4a9 9 0 1 0 6 15A11 11 0 1 1 60 4Z"/><path d="M22 82h76M30 82v26M90 82v26M22 108h76"/><path d="M46 108V86a14 14 0 0 1 28 0v22"/>'},
+{slug:'korea-pastel',nama:'Korea Pastel',tag:'Korea',layout:'pastel',
+ desc:'Pink pastel, biru lembut, dan putih salju dengan hanbok dan norigae. Manis seperti drama Korea, bersih dan romantis.',
+ bg:'#fdf5f7',card:'#ffffff',ink:'#3a2a33',muted:'#7d6470',utama:'#8a4a62',aksen:'#d96a7e',lembut:'#f6dbe4',
+ cover:['#c98aa6','#4a2a3a'],coverInk:'#fff0f4',script:"'Nanum Brush Script',cursive",judul:"'Gowun Dodum',sans-serif",
+ svg:'<circle cx="60" cy="44" r="30"/><path d="M30 44a30 30 0 0 1 60 0 15 15 0 0 1-30 0 15 15 0 0 0-30 0Z"/><circle cx="45" cy="44" r="6"/><circle cx="75" cy="44" r="6"/><path d="M60 74v10M48 84h24M42 96v14M54 96v18M66 96v18M78 96v14"/>'},
+{slug:'jepang-sakura',nama:'Jepang Sakura',tag:'Jepang',layout:'torii',
+ desc:'Pink sakura, putih washi, dan merah torii. Tenang, puitis, seperti musim semi di Kyoto.',
+ bg:'#fdf6f4',card:'#fffdfa',ink:'#38252b',muted:'#7d5c64',utama:'#7a3542',aksen:'#d97e96',lembut:'#f6dbe0',
+ cover:['#96536a','#33161f'],coverInk:'#ffe9ee',script:"'Yuji Syuku',serif",judul:"'Shippori Mincho',Georgia,serif",
+ svg:'<path d="M8 30c34-9 70-9 104 0M24 48h72M36 30v78M84 30v78"/><path d="M24 108h72"/><circle cx="28" cy="18" r="6"/><circle cx="96" cy="14" r="5"/><circle cx="60" cy="70" r="4"/>'},
+{slug:'eropa-klasik',nama:'Eropa Klasik',tag:'Eropa',layout:'kolom',
+ desc:'Navy, emas antik, dan ivory dengan fleur-de-lis dan kolom istana. Megah seperti pernikahan di kastel Eropa.',
+ bg:'#f5f3ec',card:'#ffffff',ink:'#232a3a',muted:'#5a6478',utama:'#2e3a52',aksen:'#b9975b',lembut:'#e3ddc8',
+ cover:['#3a4a6b','#101725'],coverInk:'#f0e6cf',script:"'Petit Formal Script',cursive",judul:"'EB Garamond',Georgia,serif",
+ svg:'<path d="M60 8c9 14 9 29 0 43-9-14-9-29 0-43Z"/><path d="M60 51c-16-4-27-15-30-30 15 1 26 11 30 26M60 51c16-4 27-15 30-30-15 1-26 11-30 26"/><path d="M38 60h44M60 66v18M34 92h52M42 92v16M78 92v16M28 108h64"/>'},
+{slug:'tropis-pantai',nama:'Tropis Pantai',tag:'Tropis',layout:'ombak',
+ desc:'Biru laut, pasir, dan hijau kelapa dengan ombak dan senja pantai. Segar, santai, untuk pernikahan tepi laut.',
+ bg:'#f2f8f6',card:'#ffffff',ink:'#17303a',muted:'#4a6b74',utama:'#0f5a6b',aksen:'#e08a3c',lembut:'#d9ecec',
+ cover:['#1a7d8c','#07303a'],coverInk:'#e6f7f2',script:"'Style Script',cursive",judul:"'Quicksand',sans-serif",
+ svg:'<path d="M62 108c-2-32 1-58 13-80"/><path d="M75 28C57 10 35 4 14 10M75 28c-5-24-20-38-40-43M75 28c13-20 32-29 52-28M75 28c20-11 39-11 54-2"/><path d="M8 112c13-9 26-9 39 0s26 9 39 0 26-9 39 0"/>'}
+];
 
 /* identitas visual khas tiap tema: pola latar, partikel, gerak, bentuk */
 const KARAKTER_TEMA={
@@ -74,7 +125,17 @@ const KARAKTER_TEMA={
  'rustic-bohemian':{pola:'anyaman',partikel:'pampas',gerak:'ayun',bentuk:'boho'},
  'minimalis-editorial':{pola:'garis',partikel:'garis',gerak:'geser',bentuk:'kotak'},
  'romantis-blush':{pola:'mawar',partikel:'mawar',gerak:'melayang',bentuk:'oval'},
- 'klasik-nala':{pola:'klasik',partikel:'tanpa',gerak:'diam',bentuk:'lengkung'}};
+ 'klasik-nala':{pola:'klasik',partikel:'tanpa',gerak:'diam',bentuk:'lengkung'},
+ 'betawi-ondel':{pola:'gigi-balang',partikel:'konfeti',gerak:'lompat',bentuk:'gigi'},
+ 'bugis-makassar':{pola:'songket-laut',partikel:'ombak-kecil',gerak:'ayun-laut',bentuk:'pinisi'},
+ 'dayak-enggang':{pola:'ukiran-dayak',partikel:'bulu',gerak:'melayang',bentuk:'perisai'},
+ 'papua-cenderawasih':{pola:'anyaman-noken',partikel:'biji',gerak:'denyut',bentuk:'tifa'},
+ 'tionghoa-peranakan':{pola:'porselen',partikel:'lampion-kecil',gerak:'ayun',bentuk:'lampion'},
+ 'arab-melayu':{pola:'songket-melayu',partikel:'bintang-kecil',gerak:'denyut',bentuk:'menara'},
+ 'korea-pastel':{pola:'pastel-titik',partikel:'hati-pastel',gerak:'melayang',bentuk:'pastel'},
+ 'jepang-sakura':{pola:'seigaiha',partikel:'sakura',gerak:'jatuh-putar',bentuk:'torii'},
+ 'eropa-klasik':{pola:'damask',partikel:'debu-emas',gerak:'kilau',bentuk:'kolom'},
+ 'tropis-pantai':{pola:'ombak',partikel:'gelembung',gerak:'naik',bentuk:'ombak'}};
 /* GAYA DESAIN tiap tema: beda beneran, bukan satu cetakan ganti kulit.
    gaya = tata letak sampul; urutan = ritme susunan bagian undangan. */
 const GAYA_TEMA={
@@ -88,7 +149,17 @@ const GAYA_TEMA={
  'rustic-bohemian':{gaya:'arch-krem',urutan:['galeri','ayat','profil','cerita','acara','hitung','rsvp','amplop','protokol']},
  'minimalis-editorial':{gaya:'editorial-kiri',urutan:['profil','galeri','acara','hitung','cerita','ayat','amplop','rsvp','protokol']},
  'romantis-blush':{gaya:'oval-kartu',urutan:['profil','ayat','galeri','cerita','hitung','acara','rsvp','amplop','protokol']},
- 'klasik-nala':{gaya:'kartu-klasik',urutan:['ayat','profil','acara','hitung','galeri','cerita','rsvp','amplop','protokol']}};
+ 'klasik-nala':{gaya:'kartu-klasik',urutan:['ayat','profil','acara','hitung','galeri','cerita','rsvp','amplop','protokol']},
+ 'betawi-ondel':{gaya:'panggung-betawi',urutan:['profil','galeri','ayat','cerita','acara','hitung','rsvp','amplop','protokol']},
+ 'bugis-makassar':{gaya:'layar-pinisi',urutan:['hitung','galeri','profil','ayat','acara','cerita','amplop','rsvp','protokol']},
+ 'dayak-enggang':{gaya:'perisai-rimba',urutan:['ayat','cerita','profil','galeri','hitung','acara','rsvp','amplop','protokol']},
+ 'papua-cenderawasih':{gaya:'senja-tifa',urutan:['galeri','cerita','ayat','profil','acara','hitung','amplop','rsvp','protokol']},
+ 'tionghoa-peranakan':{gaya:'gerbang-lampion',urutan:['hitung','ayat','profil','galeri','cerita','acara','rsvp','amplop','protokol']},
+ 'arab-melayu':{gaya:'kubah-menara',urutan:['ayat','acara','profil','hitung','galeri','cerita','amplop','rsvp','protokol']},
+ 'korea-pastel':{gaya:'pastel-lembut',urutan:['profil','cerita','galeri','ayat','hitung','acara','rsvp','amplop','protokol']},
+ 'jepang-sakura':{gaya:'washi-sakura',urutan:['galeri','ayat','cerita','profil','hitung','acara','amplop','rsvp','protokol']},
+ 'eropa-klasik':{gaya:'istana-kolom',urutan:['profil','hitung','acara','galeri','ayat','cerita','rsvp','amplop','protokol']},
+ 'tropis-pantai':{gaya:'senja-pantai',urutan:['cerita','galeri','profil','ayat','acara','hitung','rsvp','amplop','protokol']}};
 
 /* ===== EFEK KHAS TIAP TEMA: partikel, motif melayang, sudut =====
    Tidak ada elemen generik berulang: kupu/burung emoji, ❀, percik,
@@ -106,7 +177,17 @@ const EFEK_TEMA={
  'rustic-bohemian':{partikel:'pampas',mode:'naik',jumlah:15,percik:0,sudut:'❦'},
  'minimalis-editorial':{partikel:'garis',mode:'geser',jumlah:7,percik:0,sudut:'—'},
  'romantis-blush':{partikel:'mawar',mode:'jatuh',jumlah:12,percik:0,sudut:'❁'},
- 'klasik-nala':{partikel:'tanpa',mode:'diam',jumlah:0,percik:0,sudut:'❖'}};
+ 'klasik-nala':{partikel:'tanpa',mode:'diam',jumlah:0,percik:0,sudut:'❖'},
+ 'betawi-ondel':{partikel:'konfeti',mode:'jatuh',jumlah:18,percik:0,sudut:'▲'},
+ 'bugis-makassar':{partikel:'ombak-kecil',mode:'geser',jumlah:9,percik:8,sudut:'≋'},
+ 'dayak-enggang':{partikel:'bulu',mode:'jatuh',jumlah:10,percik:0,sudut:'✜'},
+ 'papua-cenderawasih':{partikel:'biji',mode:'tempat',jumlah:16,percik:0,sudut:'●'},
+ 'tionghoa-peranakan':{partikel:'lampion-kecil',mode:'naik',jumlah:9,percik:10,sudut:'囍'},
+ 'arab-melayu':{partikel:'bintang-kecil',mode:'tempat',jumlah:15,percik:0,sudut:'☪'},
+ 'korea-pastel':{partikel:'hati-pastel',mode:'naik',jumlah:12,percik:0,sudut:'♡'},
+ 'jepang-sakura':{partikel:'sakura',mode:'jatuh',jumlah:16,percik:0,sudut:'✿'},
+ 'eropa-klasik':{partikel:'debu-emas',mode:'tempat',jumlah:18,percik:0,sudut:'⚜'},
+ 'tropis-pantai':{partikel:'gelembung',mode:'naik',jumlah:14,percik:0,sudut:'≋'}};
 /* motif melayang pembuka: SVG original, beda tiap tema */
 const MOTIF_SVG={
  'jawa-keraton':'<circle cx="50" cy="26" r="15"/><circle cx="73" cy="43" r="15"/><circle cx="64" cy="70" r="15"/><circle cx="36" cy="70" r="15"/><circle cx="27" cy="43" r="15"/><circle cx="50" cy="50" r="8" fill="#d9b45f"/>',
@@ -119,7 +200,17 @@ const MOTIF_SVG={
  'rustic-bohemian':'<path d="M50 96V40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><ellipse cx="50" cy="30" rx="13" ry="28"/><path d="M50 78C38 66 32 52 32 38M50 78c12-12 18-26 18-40" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>',
  'minimalis-editorial':'<rect x="10" y="44" width="62" height="5"/><rect x="10" y="58" width="40" height="5" opacity=".55"/><circle cx="84" cy="46" r="7"/>',
  'romantis-blush':'<path d="M50 88c-24-6-36-22-32-40 3-15 17-24 32-24s29 9 32 24c4 18-8 34-32 40Z"/><path d="M50 72c-13-3-20-12-18-22 2-9 10-14 18-14s16 5 18 14c2 10-5 19-18 22Z" fill="#fff" opacity=".65"/><circle cx="50" cy="52" r="7"/>',
- 'klasik-nala':'<path d="M50 12 84 50 50 88 16 50Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M50 30 68 50 50 70 32 50Z"/><circle cx="50" cy="50" r="4" fill="#f4f6fa"/>'};
+ 'klasik-nala':'<path d="M50 12 84 50 50 88 16 50Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M50 30 68 50 50 70 32 50Z"/><circle cx="50" cy="50" r="4" fill="#f4f6fa"/>',
+ 'betawi-ondel':'<circle cx="50" cy="38" r="24" fill="#f3d9b0"/><path d="M26 38c6-18 14-26 24-26s18 8 24 26c-8-6-16-9-24-9s-16 3-24 9Z" fill="#1e6b4f"/><path d="M24 96V74c0-12 12-18 26-18s26 6 26 18v22Z" fill="#7a1f1f"/><circle cx="41" cy="36" r="3.4" fill="#2b1a10"/><circle cx="59" cy="36" r="3.4" fill="#2b1a10"/>',
+ 'bugis-makassar':'<path d="M8 74c22 12 62 12 84 0l-8 14H16Z"/><path d="M50 74V14" stroke="currentColor" stroke-width="4"/><path d="M50 18c17 4 29 17 33 36-13-3-24-10-33-21Z"/><path d="M50 28c-13 5-22 15-25 29 9-3 18-9 25-17Z" fill="#f3e2c2"/>',
+ 'dayak-enggang':'<path d="M50 6c20 18 28 40 25 67-2 13-11 21-25 23-14-2-23-10-25-23C22 46 30 24 50 6Z"/><circle cx="50" cy="50" r="14" fill="#f3e2c2"/><path d="M50 36c6 8 6 20 0 28-6-8-6-20 0-28Z" fill="#1e6b4f"/>',
+ 'papua-cenderawasih':'<path d="M50 94V52" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><ellipse cx="50" cy="42" rx="17" ry="21"/><path d="M36 34C24 20 12 14 4 15c4 11 14 20 27 25M64 34c12-14 24-20 32-19-4 11-14 20-27 25"/><path d="M40 60c-7 15-16 26-27 34M60 60c7 15 16 26 27 34" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ 'tionghoa-peranakan':'<ellipse cx="50" cy="48" rx="34" ry="36"/><path d="M50 12v72M28 22c8 16 8 36 0 52M72 22c-8 16-8 36 0 52M18 34h64M18 62h64" stroke="#f7d98b" stroke-width="3" fill="none"/><text x="50" y="60" font-size="30" text-anchor="middle" fill="#f7d98b" font-family="serif" font-weight="bold">囍</text><path d="M38 84h24M44 84v14M56 84v14" stroke="currentColor" stroke-width="4"/>',
+ 'arab-melayu':'<path d="M50 16c4 14 24 19 24 42v18H26V58c0-23 20-28 24-42Z"/><path d="M50 4a8 8 0 1 0 5 13A10 10 0 1 1 50 4Z" fill="#e8cf8f"/><path d="M16 76h68M22 76v20M78 76v20M16 96h68" stroke="currentColor" stroke-width="4" fill="none"/>',
+ 'korea-pastel':'<circle cx="50" cy="40" r="28" fill="#fdf3f6"/><path d="M22 40a28 28 0 0 1 56 0 14 14 0 0 1-28 0 14 14 0 0 0-28 0Z" fill="#d96a7e"/><path d="M78 40a28 28 0 0 1-56 0 14 14 0 0 1 28 0 14 14 0 0 0 28 0Z" fill="#5b7fa6"/><path d="M50 68v8M40 76h20M36 84v14M46 84v18M56 84v18M64 84v14" stroke="#d96a7e" stroke-width="4" stroke-linecap="round"/>',
+ 'jepang-sakura':'<path d="M6 26c30-8 58-8 88 0M20 42h60M30 26v68M70 26v68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/><g fill="#f2a9bc"><circle cx="24" cy="14" r="7"/><circle cx="80" cy="10" r="6"/><circle cx="50" cy="62" r="5"/></g>',
+ 'eropa-klasik':'<path d="M50 6c8 12 8 26 0 38-8-12-8-26 0-38Z"/><path d="M50 44c-14-3-24-13-27-27 13 1 23 10 27 23M50 44c14-3 24-13 27-27-13 1-23 10-27 23"/><rect x="32" y="50" width="36" height="8" rx="3"/><path d="M28 70h44M36 70v24M64 70v24M22 94h56" stroke="currentColor" stroke-width="4" fill="none"/>',
+ 'tropis-pantai':'<path d="M52 92c-2-28 1-50 11-69" stroke="#8a5a2b" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M63 23C47 7 27 2 8 7M63 23c-4-21-18-33-35-38M63 23c11-17 28-25 45-24M63 23c17-9 33-9 46-2" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M6 94c12-8 24-8 36 0s24 8 36 0" stroke="#2e9db8" stroke-width="6" fill="none" stroke-linecap="round"/>'};
 function motifPembuka(slug){
   const isi=MOTIF_SVG[slug];if(!isi)return '';
   const svg=`<svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">${isi}</svg>`;

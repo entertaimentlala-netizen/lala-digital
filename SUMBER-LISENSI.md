@@ -71,3 +71,21 @@ Foto hanya contoh demo; pesanan asli diganti foto mempelai pembeli.
 - Minimalis Editorial: alirezamani wedding team — https://www.pexels.com/photo/elegant-black-and-white-wedding-portrait-31117638/
 - Romantis Blush: Jin Wedding — https://www.pexels.com/photo/happy-bride-and-groom-posing-under-flowers-arch-5729204/ (4480×6720)
 - Klasik NALA: Jonathan Borba — https://www.pexels.com/photo/couple-standing-near-pendant-lights-3014860/
+
+## Batch 2: 10 tema premium baru (2026-12-20)
+Galeri jadi 21 tema. Foto contoh stok asli Pexels (lisensi Pexels bebas
+komersial, atribusi dicatat), unduh lebar 1600, versi web WebP retina
+maks 1200px; ilustrasi pembuka foto Pexels kedua; ornamen SVG original
+digambar sendiri per tema (ondel-ondel, pinisi, perisai enggang,
+cenderawasih, lampion 囍, kubah, norigae, torii, fleur-de-lis, kelapa).
+Foto hanya contoh demo; pesanan asli diganti foto pembeli.
+- Betawi Ondel-Ondel: https://www.pexels.com/photo/traditional-wedding-ceremony-in-jakarta-32333211/ + https://www.pexels.com/photo/vintage-building-in-jakarta-s-historic-district-33884208/
+- Bugis Makassar: https://www.pexels.com/photo/elegant-wedding-couple-in-floral-decor-36119009/ + https://www.pexels.com/photo/traditional-south-sulawesi-wedding-decoration-detail-34088041/
+- Dayak Enggang: https://www.pexels.com/photo/pesona-warisan-budaya-dalam-busana-adat-27009790/ + https://www.pexels.com/photo/pesona-adat-dan-tradisi-suku-dayak-27009846/
+- Papua Cenderawasih: https://www.pexels.com/photo/traditional-clothing-in-papua-forest-indonesia-32141152/ + https://www.pexels.com/photo/people-on-parade-in-traditional-clothing-13454756/
+- Tionghoa Peranakan: cottonbro studio https://www.pexels.com/photo/couple-wearing-traditional-chinese-clothes-7595893/ + https://www.pexels.com/photo/couple-standing-near-chinese-building-15957023/
+- Arab Melayu: Ihsan Adityawarman https://www.pexels.com/photo/close-up-shot-of-a-romantic-wedding-couple-12908954/ + Khairul M Hannafi https://www.pexels.com/photo/close-up-of-bride-with-henna-tattoos-and-groom-holding-hands-6191054/
+- Korea Pastel: https://www.pexels.com/photo/couple-in-traditional-costumes-on-courtyard-of-a-temple-19777344/ + Alexander London https://www.pexels.com/photo/traditional-hanbok-at-gyeongbokgung-palace-in-autumn-29562547/
+- Jepang Sakura: Nguyen Hung https://www.pexels.com/photo/japanese-woman-in-a-kimono-at-cherry-blossom-season-11746332/ + Elifinatlasi https://www.pexels.com/photo/women-in-kimonos-enjoying-spring-in-kyoto-32284047/
+- Eropa Klasik: Ulyana Tim https://www.pexels.com/photo/newly-couple-standing-on-the-building-2041101/ + https://www.pexels.com/photo/wedding-couple-walking-on-a-square-in-paris-18156061/
+- Tropis Pantai: Alexandr Molokov https://www.pexels.com/photo/romantic-beach-wedding-in-dominican-republic-36611061/ + Irina Mazur https://www.pexels.com/photo/wedding-altar-on-beach-in-tropical-resort-15679210/
