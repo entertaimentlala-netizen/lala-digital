@@ -1662,3 +1662,66 @@ body.premium .isi-undangan{padding-bottom:190px}
 .palet-dresscode{display:flex;gap:10px;justify-content:center;margin:14px auto 4px}
 .palet-dresscode span{width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.22),inset 0 0 0 1px rgba(0,0,0,.12)}
 @media(prefers-reduced-motion:reduce){.pembuka-medali .ornamen-pembuka,.pembuka-medali .gunungan-pembuka{animation:none}.ilustrasi-img,.joglo-img{transform:none}}
+
+/* ============================================================
+   NAVIGASI KEMBALI + PEMBUKA HERO MENYATU + ISI BERVARIASI
+   (2026-12-20) Bos: habis nonton contoh tidak ada tombol
+   kembali; pembuka kurang pas/aneh di semua tema; isi tiap
+   template harus bervariasi total, bukan satu cetakan.
+   ============================================================ */
+/* --- tombol kembali: selalu terlihat, tidak menutupi isi --- */
+.nav-kembali{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:12px;z-index:140;display:flex;gap:8px}
+.nav-kembali a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;background:rgba(18,10,4,.72);color:#fff7e8;border:1px solid rgba(255,247,232,.55);font:700 13.5px 'Plus Jakarta Sans',sans-serif;text-decoration:none;backdrop-filter:blur(8px);box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .25s ease,background .25s ease}
+.nav-kembali a:hover,.nav-kembali a:focus-visible{background:rgba(18,10,4,.92);transform:translateY(-1px);outline:2px solid #f3d98b;outline-offset:2px}
+body.undangan .cover{padding-top:84px}
+.aksi-kembali{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+@media(max-width:640px){.nav-kembali{left:10px;gap:6px}.nav-kembali a{padding:9px 13px;font-size:12.5px;min-height:42px}}
+@media(min-width:900px){body.jawa-premium .nav-kembali,body.tema-aset .nav-kembali{left:18px}}
+
+/* --- pembuka hero menyatu: gambar + gradasi + nama + sapaan khas
+   tema dalam SATU komposisi. Medali melayang & kartu putih lama
+   dihapus: itulah yang terasa aneh/tidak sinkron. --- */
+.pembuka-tema,.pembuka-joglo{margin-top:64px;border-radius:28px}
+.ilustrasi-lapis,.joglo-lapis{aspect-ratio:4/5!important;max-height:78dvh;min-height:480px}
+.ilustrasi-img,.joglo-img{object-position:center 30%}
+.pembuka-overlay{position:absolute;inset:auto 0 0;z-index:3;padding:110px 28px 34px;text-align:center;color:#fff7e8;background:linear-gradient(180deg,transparent,rgba(10,5,2,.55) 42%,rgba(8,4,1,.92));pointer-events:none}
+.pembuka-tag{display:inline-block;padding:6px 14px;border:1px solid rgba(255,247,232,.65);border-radius:999px;font:700 11px 'Plus Jakarta Sans',sans-serif;letter-spacing:3px;text-transform:uppercase;background:rgba(10,5,2,.35);backdrop-filter:blur(4px)}
+.pembuka-nama{font-family:var(--font-script,'Great Vibes',cursive);font-size:clamp(52px,13vw,76px);line-height:1.15;margin:12px 0 4px;color:#fff;text-shadow:0 4px 26px rgba(0,0,0,.65)}
+.pembuka-nama.denyut-sekali{animation:denyutSekali 1.2s ease}
+.pembuka-overlay .pembuka-teks{max-width:360px;margin:0 auto;padding:0;color:#fff3df;font-size:15.5px;line-height:1.8;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.pembuka-tanggal{display:inline-block;margin-top:16px;padding:8px 18px;border-top:1px solid rgba(255,247,232,.6);border-bottom:1px solid rgba(255,247,232,.6);font:700 12px 'Plus Jakarta Sans',sans-serif;letter-spacing:3px;text-transform:uppercase}
+/* arah komposisi pembuka beda per gaya desain */
+body[data-gaya="editorial-kiri"] .pembuka-overlay,body[data-gaya="sinematik-kiri"] .pembuka-overlay,
+body[data-gaya="washi-sakura"] .pembuka-overlay,body[data-gaya="senja-tifa"] .pembuka-overlay,
+body[data-gaya="layar-pinisi"] .pembuka-overlay{text-align:left;padding-left:30px;padding-right:56px}
+body[data-gaya="editorial-kiri"] .pembuka-overlay .pembuka-teks,body[data-gaya="sinematik-kiri"] .pembuka-overlay .pembuka-teks,
+body[data-gaya="washi-sakura"] .pembuka-overlay .pembuka-teks,body[data-gaya="senja-tifa"] .pembuka-overlay .pembuka-teks,
+body[data-gaya="layar-pinisi"] .pembuka-overlay .pembuka-teks{margin:0}
+body[data-gaya="kartu-klasik"] .pembuka-tema{border-radius:6px}
+body[data-gaya="kartu-klasik"] .pembuka-tag{border-radius:3px}
+body[data-gaya="pastel-lembut"] .pembuka-tema,body[data-gaya="kartu-bunga"] .pembuka-tema{border-radius:44px}
+body[data-gaya="oval-kartu"] .pembuka-tema{border-radius:50%/8%}
+body[data-gaya="gerbang-kubah"] .pembuka-tema,body[data-gaya="kubah-menara"] .pembuka-tema{border-radius:160px 160px 28px 28px}
+body[data-gaya="atap-gonjong"] .pembuka-tema{clip-path:polygon(0 4%,50% 0,100% 4%,100% 100%,0 100%);border-radius:0}
+body[data-gaya="senja-pantai"] .pembuka-tema{border-radius:28px 28px 64px 64px}
+body[data-gaya="medali-deco"] .pembuka-tema{border-radius:4px}
+
+/* --- isi bervariasi: arah baca & ritme beda per gaya --- */
+body[data-gaya="editorial-kiri"] .blok,body[data-gaya="washi-sakura"] .blok,
+body[data-gaya="sinematik-kiri"] .blok{text-align:left}
+body[data-gaya="editorial-kiri"] .blok .script,body[data-gaya="washi-sakura"] .blok .script{text-align:left}
+body[data-gaya="editorial-kiri"] .mempelai,body[data-gaya="washi-sakura"] .mempelai{text-align:center}
+body[data-gaya="panggung-betawi"] .blok:nth-of-type(odd){transform:rotate(-.35deg)}
+body[data-gaya="panggung-betawi"] .blok:nth-of-type(even){transform:rotate(.35deg)}
+body[data-gaya="pastel-lembut"] .blok{border-radius:44px}
+body[data-gaya="senja-pantai"] .blok{border-radius:28px 28px 56px 56px}
+/* gaya foto galeri beda karakter per tema */
+body[data-premium="minimalis-editorial"] .galeri button{filter:grayscale(55%) contrast(1.06)}
+body[data-premium="rustic-bohemian"] .galeri button,body[data-premium="dayak-enggang"] .galeri button{filter:sepia(.32) saturate(1.05)}
+body[data-premium="tropis-pantai"] .galeri button,body[data-premium="betawi-ondel"] .galeri button,
+body[data-premium="tionghoa-peranakan"] .galeri button{filter:saturate(1.22)}
+body[data-premium="elegan-noir"] .galeri button{filter:contrast(1.12) brightness(.94)}
+body[data-premium="korea-pastel"] .galeri button,body[data-premium="romantis-blush"] .galeri button{filter:brightness(1.06) saturate(.92)}
+body[data-premium="jepang-sakura"] .galeri button{filter:brightness(1.05) hue-rotate(-6deg)}
+body[data-premium="eropa-klasik"] .galeri button,body[data-premium="klasik-nala"] .galeri button{filter:sepia(.16) contrast(1.03)}
+@media(prefers-reduced-motion:reduce){.nav-kembali a{transition:none}body[data-gaya="panggung-betawi"] .blok{transform:none}}
