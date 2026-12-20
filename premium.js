@@ -75,6 +75,20 @@ const KARAKTER_TEMA={
  'minimalis-editorial':{pola:'garis',partikel:'garis',gerak:'geser',bentuk:'kotak'},
  'romantis-blush':{pola:'mawar',partikel:'hati',gerak:'melayang',bentuk:'oval'},
  'klasik-nala':{pola:'klasik',partikel:'mutiara',gerak:'kilau',bentuk:'lengkung'}};
+/* GAYA DESAIN tiap tema: beda beneran, bukan satu cetakan ganti kulit.
+   gaya = tata letak sampul; urutan = ritme susunan bagian undangan. */
+const GAYA_TEMA={
+ 'jawa-keraton':{gaya:'sinematik-keraton',urutan:['ayat','profil','hitung','acara','galeri','rsvp','amplop']},
+ 'sunda-priangan':{gaya:'split-lembar',urutan:['profil','ayat','galeri','hitung','acara','amplop','rsvp']},
+ 'minang-gonjong':{gaya:'atap-gonjong',urutan:['hitung','profil','acara','ayat','galeri','rsvp','amplop']},
+ 'bali-pura':{gaya:'sinematik-kiri',urutan:['galeri','profil','ayat','acara','hitung','amplop','rsvp']},
+ 'elegan-noir':{gaya:'medali-deco',urutan:['profil','hitung','galeri','acara','ayat','amplop','rsvp']},
+ 'floral-peony':{gaya:'kartu-bunga',urutan:['ayat','galeri','profil','hitung','acara','rsvp','amplop']},
+ 'islami-zamrud':{gaya:'gerbang-kubah',urutan:['ayat','profil','acara','hitung','galeri','amplop','rsvp']},
+ 'rustic-bohemian':{gaya:'arch-krem',urutan:['galeri','ayat','profil','acara','hitung','rsvp','amplop']},
+ 'minimalis-editorial':{gaya:'editorial-kiri',urutan:['profil','galeri','acara','hitung','ayat','amplop','rsvp']},
+ 'romantis-blush':{gaya:'oval-kartu',urutan:['profil','ayat','galeri','hitung','acara','rsvp','amplop']},
+ 'klasik-nala':{gaya:'kartu-klasik',urutan:['ayat','profil','acara','hitung','galeri','rsvp','amplop']}};
 const svgPremium=(t,cls)=>`<svg class="${cls||'ornamen-premium'}" viewBox="0 0 120 116" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t.svg}</svg>`;
 const escPremium=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -110,6 +124,17 @@ function terapkanPremium(t){
   const simbol=document.getElementById('coverSimbol');
   if(simbol){simbol.innerHTML=svgPremium(t,'ornamen-cover');simbol.removeAttribute('style');}
   document.querySelectorAll('.ornamen-svg').forEach(el=>{el.outerHTML=svgPremium(t,'ornamen-svg ornamen-divider');});
+  /* gaya desain khas + ritme urutan bagian yang beda per tema */
+  const gt=GAYA_TEMA[t.slug]||{}; b.dataset.gaya=gt.gaya||'';
+  const isiEl=document.getElementById('isi');
+  if(isiEl&&gt.urutan){
+    const namaBagian=['ayat','profil','hitung','acara','galeri','rsvp','amplop'];
+    const blok=[...isiEl.querySelectorAll(':scope > .blok')];
+    blok.forEach((el,i)=>{if(namaBagian[i])el.dataset.bagian=namaBagian[i];});
+    const penutupEl=isiEl.querySelector(':scope > .penutup');
+    gt.urutan.forEach(nama=>{const el=blok.find(x=>x.dataset.bagian===nama);if(el)isiEl.appendChild(el);});
+    if(penutupEl)isiEl.appendChild(penutupEl);
+  }
   const label=document.getElementById('labelTema');
   if(label){label.hidden=false;
     label.innerHTML=`Tema Premium <b>${escPremium(t.nama)}</b> · `+
@@ -269,7 +294,12 @@ function terapkanTemaAset(t){
     panel.innerHTML=`<img class="panel-ornamen" src="${A.ornamen}" alt=""><div class="panel-label">The Wedding Of</div><div class="panel-script">Rizki &amp; Ayu</div><div class="panel-tanggal">SABTU · 14 FEBRUARI 2027</div><div class="panel-tema-nama">${escPremium(t.nama)}</div>`;
     body.appendChild(panel);
     const cover=document.getElementById('cover'),bingkai=cover.querySelector('.bingkai');
-    bingkai.style.backgroundImage=`linear-gradient(180deg,rgba(10,6,4,.40) 0%,rgba(10,6,4,.06) 34%,rgba(10,6,4,.26) 58%,rgba(8,4,2,.88) 100%),url(${A.foto})`;
+    /* latar sampul = ilustrasi tema; foto jadi elemen sendiri agar bentuknya
+       bisa beda per gaya (split/arch/oval/medali/polaroid/full-bleed) */
+    bingkai.style.backgroundImage=`linear-gradient(180deg,rgba(10,6,4,.52) 0%,rgba(10,6,4,.34) 40%,rgba(8,4,2,.78) 100%),url(${A.ilustrasi})`;
+    const fotoSampul=document.createElement('div');fotoSampul.className='foto-sampul';
+    fotoSampul.innerHTML=`<img src="${A.foto}" alt="Foto contoh mempelai tema ${escPremium(t.nama)}">`;
+    bingkai.prepend(fotoSampul);
     const simbol=document.getElementById('coverSimbol');
     if(simbol)simbol.innerHTML=`<img class="ornamen-cover-img" src="${A.ornamen}" alt="Ornamen ${escPremium(t.nama)}">`;
     const btn=document.getElementById('btnBuka');if(btn)btn.innerHTML='✉&nbsp; Buka Undangan';

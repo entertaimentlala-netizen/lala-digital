@@ -847,3 +847,216 @@ body[data-pola="kubah"].tema-aset .cover .bingkai::before,body[data-bentuk="kuba
 body[data-bentuk="oval"].tema-aset .cover .bingkai::before{border-radius:50%/40%}
 body[data-bentuk="gonjong"].tema-aset .cover .bingkai::before{clip-path:polygon(0 7%,50% 0,100% 7%,100% 100%,0 100%)}
 @media(prefers-reduced-motion:reduce){body.tema-aset .ornamen-divider-img,body.tema-aset .ornamen-cover-img{animation:none!important}}
+
+/* ============================================================
+   GAYA DESAIN PER TEMA — beda beneran, bukan satu cetakan.
+   Sampul, foto, galeri, hitung mundur, ritme bagian tiap tema
+   punya tata letak sendiri (data-gaya dari premium.js).
+   ============================================================ */
+.foto-sampul{position:absolute;inset:0;z-index:0;overflow:hidden}
+.foto-sampul img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+body.tema-aset .cover .bingkai{isolation:isolate}
+body.tema-aset .cover .bingkai::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,4,2,.34),transparent 38%,rgba(8,4,2,.72) 92%);pointer-events:none}
+
+/* ---------- 2. SUNDA PRIANGAN: split, foto atas + lembar bawah ---------- */
+body[data-gaya="split-lembar"].tema-aset .cover .bingkai{justify-content:flex-end;background:#f4f7ee!important;padding:0 0 5vh}
+body[data-gaya="split-lembar"] .foto-sampul{inset:0 0 auto;height:54dvh;border-radius:0 0 50% 50%/0 0 44px 44px}
+body[data-gaya="split-lembar"] .cover .bingkai::after{background:linear-gradient(180deg,transparent 42%,#f4f7ee 56%)}
+body[data-gaya="split-lembar"] .cover .bingkai::before{display:none}
+body[data-gaya="split-lembar"] .cover .kecil2,body[data-gaya="split-lembar"] .cover .tamu{color:#56684f}
+body[data-gaya="split-lembar"] .cover .script{background:none;color:#2c4a2e;filter:none;font-size:clamp(54px,13vw,72px)}
+body[data-gaya="split-lembar"] .cover .nama-tamu{color:#22301f;text-shadow:none}
+body[data-gaya="split-lembar"] #btnBuka{background:#2c4a2e;color:#eef5dc;border-color:#7a9a52}
+body[data-premium="sunda-priangan"] .blok{border-radius:8px 44px 8px 44px}
+body[data-premium="sunda-priangan"] .mempelai{grid-template-columns:1fr;gap:26px}
+body[data-premium="sunda-priangan"] .mempelai>div{display:flex;flex-direction:column;align-items:center}
+body[data-premium="sunda-priangan"] .mempelai>div:first-child{align-items:flex-start;text-align:left;padding-left:8%}
+body[data-premium="sunda-priangan"] .mempelai>div:last-child{align-items:flex-end;text-align:right;padding-right:8%}
+body[data-premium="sunda-priangan"] .foto{width:168px;height:168px;border-radius:50%}
+body[data-premium="sunda-priangan"] .galeri{grid-template-columns:1fr 1fr;align-items:start}
+body[data-premium="sunda-priangan"] .galeri button:nth-child(odd){height:250px}
+body[data-premium="sunda-priangan"] .galeri button:nth-child(even){height:180px;margin-top:34px}
+body[data-premium="sunda-priangan"] .hitung div{border-radius:999px;min-width:70px}
+body[data-premium="sunda-priangan"] .reveal{transform:translateX(-38px)}
+body[data-premium="sunda-priangan"] .reveal.tampil{transform:none}
+
+/* ---------- 3. MINANG GONJONG: atap gonjong + pita songket ---------- */
+body[data-gaya="atap-gonjong"].tema-aset .cover .bingkai{justify-content:flex-end;padding:0 26px 6vh}
+body[data-gaya="atap-gonjong"] .foto-sampul{inset:9dvh 12% auto;height:46dvh;clip-path:polygon(0 16%,50% 0,100% 16%,100% 100%,0 100%);border:0}
+body[data-gaya="atap-gonjong"] .cover .bingkai::before{clip-path:polygon(0 6%,50% 0,100% 6%,100% 100%,0 100%);border-radius:0}
+body[data-gaya="atap-gonjong"] .cover .script{font-size:clamp(56px,14vw,76px)}
+body[data-premium="minang-gonjong"] .blok{border-radius:4px;border-width:2.5px}
+body[data-premium="minang-gonjong"] .blok[data-bagian="hitung"],body[data-premium="minang-gonjong"] .blok[data-bagian="galeri"]{background:#6d1f12;color:#fbe3b8;margin-left:-14px;margin-right:-14px;border-radius:0}
+body[data-premium="minang-gonjong"] .blok[data-bagian="hitung"] .script,body[data-premium="minang-gonjong"] .blok[data-bagian="galeri"] .script{color:#fbe3b8}
+body[data-premium="minang-gonjong"] .foto{width:172px;height:216px;clip-path:polygon(0 13%,50% 0,100% 13%,100% 100%,0 100%);border-radius:0}
+body[data-premium="minang-gonjong"] .hitung{gap:8px}
+body[data-premium="minang-gonjong"] .hitung div{border-radius:4px;clip-path:polygon(0 18%,50% 0,100% 18%,100% 100%,0 100%);padding-top:26px;background:#fdf6ec}
+body[data-premium="minang-gonjong"] .acara{border-radius:4px;clip-path:polygon(0 5%,50% 0,100% 5%,100% 100%,0 100%);padding-top:52px}
+body[data-premium="minang-gonjong"] .galeri button{border-radius:4px;height:200px}
+body[data-premium="minang-gonjong"] .galeri button:nth-child(1){grid-column:1/-1;height:240px}
+body[data-premium="minang-gonjong"] .reveal{transform:translateY(30px) scale(.96)}
+body[data-premium="minang-gonjong"] .reveal.tampil{transform:none}
+
+/* ---------- 4. BALI PURA: sinematik kiri-bawah + tangga pura ---------- */
+body[data-gaya="sinematik-kiri"].tema-aset .cover .bingkai{align-items:flex-start;text-align:left;justify-content:flex-end;padding:0 30px 7vh}
+body[data-gaya="sinematik-kiri"] .cover .bingkai::before{border-radius:4px;inset:16px}
+body[data-gaya="sinematik-kiri"] .cover .script{font-size:clamp(60px,15vw,82px);line-height:1.02}
+body[data-gaya="sinematik-kiri"] .ornamen-cover-img{margin:0}
+body[data-premium="bali-pura"] .blok{border-radius:4px;margin-left:0;margin-right:26px}
+body[data-premium="bali-pura"] .blok:nth-of-type(even){margin-left:26px;margin-right:0}
+body[data-premium="bali-pura"] .foto{width:180px;height:230px;border-radius:6px}
+body[data-premium="bali-pura"] .galeri{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-left:-6px;margin-right:-6px}
+body[data-premium="bali-pura"] .galeri button{flex:0 0 74%;height:270px;scroll-snap-align:center;border-radius:6px}
+body[data-premium="bali-pura"] .hitung div{border-radius:4px 4px 18px 18px}
+body[data-premium="bali-pura"] .hitung div:nth-child(2){margin-top:12px}
+body[data-premium="bali-pura"] .hitung div:nth-child(3){margin-top:24px}
+body[data-premium="bali-pura"] .hitung div:nth-child(4){margin-top:36px}
+body[data-premium="bali-pura"] .reveal{transform:translateX(42px)}
+body[data-premium="bali-pura"] .reveal.tampil{transform:none}
+
+/* ---------- 5. ELEGAN NOIR: medali deco simetris ---------- */
+body[data-gaya="medali-deco"].tema-aset .cover .bingkai{justify-content:center;padding:5vh 30px;background:#0b0908!important}
+body[data-gaya="medali-deco"] .cover .bingkai::after{display:none}
+body[data-gaya="medali-deco"] .foto-sampul{position:relative;inset:auto;width:min(56vw,230px);height:min(56vw,230px);border-radius:50%;margin:0 auto 8px;border:2px solid #c9a24b;outline:1px solid rgba(201,162,75,.55);outline-offset:9px;flex:none}
+body[data-gaya="medali-deco"] .cover .script{font-size:clamp(48px,12vw,64px)}
+body[data-gaya="medali-deco"] .cover .kecil2{letter-spacing:9px}
+body[data-premium="elegan-noir"] .blok{border-radius:2px}
+body[data-premium="elegan-noir"] .blok h2{letter-spacing:6px;font-weight:600}
+body[data-premium="elegan-noir"] .foto{width:178px;height:178px;border-radius:50%}
+body[data-premium="elegan-noir"] .hitung div{border-radius:0;transform:rotate(45deg);width:78px;height:78px;min-width:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;animation:none}
+body[data-premium="elegan-noir"] .hitung b,body[data-premium="elegan-noir"] .hitung span{transform:rotate(-45deg)}
+body[data-premium="elegan-noir"] .hitung{gap:26px;margin:44px 0 22px}
+body[data-premium="elegan-noir"] .galeri{gap:6px}
+body[data-premium="elegan-noir"] .galeri button{border-radius:0;height:210px;outline-offset:-14px}
+body[data-premium="elegan-noir"] .acara{border-radius:2px}
+body[data-premium="elegan-noir"] .reveal{transform:scale(.94);filter:blur(3px)}
+body[data-premium="elegan-noir"] .reveal.tampil{transform:none;filter:none}
+
+/* ---------- 6. FLORAL PEONY: kartu tengah + polaroid ---------- */
+body[data-gaya="kartu-bunga"].tema-aset .cover .bingkai{justify-content:center;padding:5vh 34px}
+body[data-gaya="kartu-bunga"] .foto-sampul{position:relative;inset:auto;width:min(52vw,210px);height:min(52vw,210px);border-radius:50%;margin:0 auto 6px;border:6px solid #fff;box-shadow:0 0 0 3px #f6dbe0,0 24px 50px rgba(61,28,40,.45);flex:none}
+body[data-gaya="kartu-bunga"] .cover .bingkai::before{border-radius:44px}
+body[data-gaya="kartu-bunga"] .cover .script{font-size:clamp(56px,14vw,74px)}
+body[data-premium="floral-peony"] .blok{border-radius:46px}
+body[data-premium="floral-peony"] .foto{width:176px;height:176px;border-radius:50%}
+body[data-premium="floral-peony"] .galeri button{border:10px solid #fff;border-bottom-width:34px;border-radius:6px;height:215px;box-shadow:0 18px 38px rgba(110,53,66,.28)}
+body[data-premium="floral-peony"] .galeri button:nth-child(odd){transform:rotate(-2.4deg)}
+body[data-premium="floral-peony"] .galeri button:nth-child(even){transform:rotate(2.2deg)}
+body[data-premium="floral-peony"] .hitung div{border-radius:50%;width:80px;height:80px;min-width:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0}
+body[data-premium="floral-peony"] .acara{border-radius:36px}
+body[data-premium="floral-peony"] .reveal{transform:translateY(36px) rotate(-1.2deg)}
+body[data-premium="floral-peony"] .reveal.tampil{transform:none}
+
+/* ---------- 7. ISLAMI ZAMRUD: gerbang kubah ---------- */
+body[data-gaya="gerbang-kubah"].tema-aset .cover .bingkai{justify-content:flex-end;padding:0 30px 6vh}
+body[data-gaya="gerbang-kubah"] .foto-sampul{inset:6dvh 9% auto;height:52dvh;border-radius:999px 999px 22px 22px;border:2px solid rgba(247,231,189,.85)}
+body[data-gaya="gerbang-kubah"] .cover .bingkai::before{border-radius:999px 999px 18px 18px}
+body[data-premium="islami-zamrud"] .blok{border-radius:120px 120px 24px 24px;padding-top:74px}
+body[data-premium="islami-zamrud"] .foto{width:176px;height:228px;border-radius:999px 999px 20px 20px}
+body[data-premium="islami-zamrud"] .galeri button{border-radius:999px 999px 16px 16px;height:235px}
+body[data-premium="islami-zamrud"] .hitung div{border-radius:999px 999px 14px 14px;padding-top:26px}
+body[data-premium="islami-zamrud"] .acara{border-radius:90px 90px 20px 20px;padding-top:52px}
+body[data-premium="islami-zamrud"] .ayat{font-size:18px}
+body[data-premium="islami-zamrud"] .reveal{transform:translateY(48px)}
+body[data-premium="islami-zamrud"] .reveal.tampil{transform:none}
+
+/* ---------- 8. RUSTIC BOHEMIAN: arch di atas krem + polaroid ---------- */
+body[data-gaya="arch-krem"].tema-aset .cover .bingkai{justify-content:flex-end;background:#f8f0e4!important;padding:0 30px 5vh}
+body[data-gaya="arch-krem"] .cover .bingkai::after{display:none}
+body[data-gaya="arch-krem"] .cover .bingkai::before{border-color:rgba(192,138,90,.6);border-radius:999px 999px 22px 22px;inset:14px}
+body[data-gaya="arch-krem"] .foto-sampul{inset:5dvh 13% auto;height:47dvh;border-radius:999px 999px 18px 18px;box-shadow:14px 14px 0 #eeddc4}
+body[data-gaya="arch-krem"] .cover .kecil2,body[data-gaya="arch-krem"] .cover .tamu{color:#7a5f46}
+body[data-gaya="arch-krem"] .cover .script{background:none;color:#6b4630;filter:none}
+body[data-gaya="arch-krem"] .cover .nama-tamu{color:#3a2a1c;text-shadow:none}
+body[data-gaya="arch-krem"] #btnBuka{background:#6b4630;color:#fff1dc;border-color:#c08a5a}
+body[data-premium="rustic-bohemian"] .blok{border-radius:70px 70px 18px 18px}
+body[data-premium="rustic-bohemian"] .mempelai>div:first-child{transform:rotate(-1.6deg)}
+body[data-premium="rustic-bohemian"] .mempelai>div:last-child{transform:rotate(1.6deg) translateY(14px)}
+body[data-premium="rustic-bohemian"] .foto{width:172px;height:222px;border-radius:999px 999px 14px 14px}
+body[data-premium="rustic-bohemian"] .galeri button{border:9px solid #fffaf2;border-bottom-width:30px;border-radius:4px;height:210px}
+body[data-premium="rustic-bohemian"] .galeri button:nth-child(odd){transform:rotate(2deg)}
+body[data-premium="rustic-bohemian"] .galeri button:nth-child(even){transform:rotate(-2deg)}
+body[data-premium="rustic-bohemian"] .hitung div{border-radius:999px 999px 12px 12px}
+body[data-premium="rustic-bohemian"] .reveal{transform:translateY(34px) rotate(1deg)}
+body[data-premium="rustic-bohemian"] .reveal.tampil{transform:none}
+
+/* ---------- 9. MINIMALIS EDITORIAL: majalah, rata kiri ---------- */
+body[data-gaya="editorial-kiri"].tema-aset .cover .bingkai{align-items:flex-start;text-align:left;justify-content:flex-end;background:#14130f!important;padding:0 30px 6vh}
+body[data-gaya="editorial-kiri"] .cover .bingkai::before{display:none}
+body[data-gaya="editorial-kiri"] .cover .bingkai::after{background:linear-gradient(90deg,rgba(10,10,8,.88) 30%,transparent 78%)}
+body[data-gaya="editorial-kiri"] .foto-sampul{inset:0 0 0 auto;width:64%}
+body[data-gaya="editorial-kiri"] .foto-sampul img{filter:grayscale(35%) contrast(1.05)}
+body[data-gaya="editorial-kiri"] .cover .kecil2{letter-spacing:8px}
+body[data-gaya="editorial-kiri"] .cover .script{font-size:clamp(64px,16vw,88px);line-height:.98;background:none;color:#f7f2e6;filter:none}
+body[data-gaya="editorial-kiri"] #btnBuka{border-radius:2px;background:#f7f2e6;color:#14130f;border-color:#f7f2e6}
+body[data-premium="minimalis-editorial"] .isi-undangan{text-align:left}
+body[data-premium="minimalis-editorial"] .blok{border:0;border-top:2px solid #22211d;border-radius:0;box-shadow:none;background:#fbfaf7;padding:44px 4px 36px;margin:0}
+body[data-premium="minimalis-editorial"] .blok::before,body[data-premium="minimalis-editorial"] .blok::after{display:none}
+body[data-premium="minimalis-editorial"] .blok h2{letter-spacing:5px;font-size:clamp(20px,5vw,26px)}
+body[data-premium="minimalis-editorial"] .blok .script{font-size:clamp(52px,12vw,68px)}
+body[data-premium="minimalis-editorial"] .ornamen-divider-img{margin:0 0 14px;width:54px!important}
+body[data-premium="minimalis-editorial"] .mempelai{grid-template-columns:1fr;gap:8px}
+body[data-premium="minimalis-editorial"] .mempelai>div{display:grid;grid-template-columns:118px 1fr;column-gap:20px;align-items:center;text-align:left}
+body[data-premium="minimalis-editorial"] .profil-bungkus{grid-row:1/5}
+body[data-premium="minimalis-editorial"] .foto{width:118px;height:158px;border-radius:2px;border-width:0;outline-offset:6px}
+body[data-premium="minimalis-editorial"] .nama-overlap{margin-top:0;font-size:46px!important}
+body[data-premium="minimalis-editorial"] .dan{text-align:left;font-size:40px}
+body[data-premium="minimalis-editorial"] .galeri{grid-template-columns:1.5fr 1fr;gap:8px}
+body[data-premium="minimalis-editorial"] .galeri button{border-radius:2px;height:180px;border:0;outline:none}
+body[data-premium="minimalis-editorial"] .galeri button:first-child{grid-row:span 2;height:368px}
+body[data-premium="minimalis-editorial"] .hitung{justify-content:flex-start;gap:0}
+body[data-premium="minimalis-editorial"] .hitung div{background:transparent;border:0;border-left:2px solid #22211d;border-radius:0;box-shadow:none;min-width:72px;padding:6px 14px;animation:none}
+body[data-premium="minimalis-editorial"] .acara,body[data-premium="minimalis-editorial"] form.rsvp{border-radius:2px;box-shadow:none;margin-left:0}
+body[data-premium="minimalis-editorial"] .amplop{border-radius:2px;margin-left:0}
+body[data-premium="minimalis-editorial"] .reveal{transform:translateX(-46px)}
+body[data-premium="minimalis-editorial"] .reveal.tampil{transform:none}
+
+/* ---------- 10. ROMANTIS BLUSH: kartu oval ---------- */
+body[data-gaya="oval-kartu"].tema-aset .cover .bingkai{justify-content:center;padding:5vh 36px}
+body[data-gaya="oval-kartu"] .foto-sampul{position:relative;inset:auto;width:min(54vw,220px);height:min(68vw,278px);border-radius:50%/42%;margin:0 auto 4px;border:5px solid #fff;outline:1.5px solid #c98a9b;outline-offset:7px;flex:none}
+body[data-gaya="oval-kartu"] .cover .bingkai::before{border-radius:50%/42%}
+body[data-gaya="oval-kartu"] .cover .script{font-size:clamp(56px,14vw,74px)}
+body[data-premium="romantis-blush"] .blok{border-radius:60px}
+body[data-premium="romantis-blush"] .foto{width:172px;height:220px;border-radius:50%/42%}
+body[data-premium="romantis-blush"] .galeri button{border-radius:50%/40%;height:228px}
+body[data-premium="romantis-blush"] .hitung div{border-radius:50%/42%;min-width:76px;padding:24px 8px}
+body[data-premium="romantis-blush"] .acara{border-radius:48px}
+body[data-premium="romantis-blush"] .reveal{transform:translateY(38px) scale(.97)}
+body[data-premium="romantis-blush"] .reveal.tampil{transform:none}
+
+/* ---------- 11. KLASIK NALA: kartu undangan formal ---------- */
+body[data-gaya="kartu-klasik"].tema-aset .cover .bingkai{justify-content:center;background:#f4f6fa!important;padding:5vh 34px}
+body[data-gaya="kartu-klasik"] .cover .bingkai::after{display:none}
+body[data-gaya="kartu-klasik"] .cover .bingkai::before{inset:16px;border:2px solid #22344d;border-radius:3px;box-shadow:inset 0 0 0 6px #f4f6fa,inset 0 0 0 7.5px #b9975b}
+body[data-gaya="kartu-klasik"] .foto-sampul{position:relative;inset:auto;width:min(50vw,200px);height:min(62vw,248px);margin:0 auto 10px;border:5px solid #fff;outline:1.5px solid #b9975b;outline-offset:5px;border-radius:3px;flex:none}
+body[data-gaya="kartu-klasik"] .cover .kecil2{color:#5a6a7d;letter-spacing:7px}
+body[data-gaya="kartu-klasik"] .cover .script{background:none;color:#22344d;filter:none;font-size:clamp(52px,13vw,68px)}
+body[data-gaya="kartu-klasik"] .cover .tamu{color:#5a6a7d}
+body[data-gaya="kartu-klasik"] .cover .nama-tamu{color:#1d2735;text-shadow:none}
+body[data-gaya="kartu-klasik"] #btnBuka{background:#22344d;color:#f0e6cf;border-color:#b9975b;border-radius:3px}
+body[data-premium="klasik-nala"] .blok{border-radius:3px}
+body[data-premium="klasik-nala"] .blok h2{letter-spacing:4px}
+body[data-premium="klasik-nala"] .foto{width:172px;height:224px;border-radius:3px}
+body[data-premium="klasik-nala"] .galeri{gap:10px}
+body[data-premium="klasik-nala"] .galeri button{border-radius:3px;height:205px}
+body[data-premium="klasik-nala"] .hitung div{border-radius:3px}
+body[data-premium="klasik-nala"] .acara{border-radius:3px}
+body[data-premium="klasik-nala"] .reveal{transform:translateY(26px)}
+body[data-premium="klasik-nala"] .reveal.tampil{transform:none}
+
+/* mini kartu galeri index: gaya sampul ikut beda */
+.mini-premium[data-mini-tema="sunda-priangan"]{justify-content:flex-end;padding-bottom:34px;border-radius:0 0 46px 46px}
+.mini-premium[data-mini-tema="minang-gonjong"]{clip-path:polygon(0 9%,50% 0,100% 9%,100% 100%,0 100%)}
+.mini-premium[data-mini-tema="bali-pura"]{align-items:flex-start;text-align:left;padding-left:30px;justify-content:flex-end;padding-bottom:36px}
+.mini-premium[data-mini-tema="elegan-noir"] .ornamen-mini{border-radius:50%}
+.mini-premium[data-mini-tema="floral-peony"]{border-radius:44px}
+.mini-premium[data-mini-tema="islami-zamrud"]{border-radius:130px 130px 18px 18px}
+.mini-premium[data-mini-tema="rustic-bohemian"]{border-radius:130px 130px 18px 18px;justify-content:flex-end;padding-bottom:36px}
+.mini-premium[data-mini-tema="minimalis-editorial"]{align-items:flex-start;text-align:left;padding-left:30px;justify-content:flex-end;padding-bottom:36px}
+.mini-premium[data-mini-tema="minimalis-editorial"] .script{font-size:58px;line-height:1}
+.mini-premium[data-mini-tema="romantis-blush"]{border-radius:50%/38%}
+.mini-premium[data-mini-tema="klasik-nala"]{border-radius:3px;box-shadow:inset 0 0 0 7px rgba(244,246,250,.16),inset 0 0 0 8.5px rgba(185,151,91,.8)}
+
+@media(prefers-reduced-motion:reduce){
+  body.tema-aset .reveal{transform:none!important;filter:none!important}
+}
