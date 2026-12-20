@@ -68,13 +68,13 @@ const KARAKTER_TEMA={
  'sunda-priangan':{pola:'daun-teh',partikel:'daun',gerak:'ayun',bentuk:'lengkung'},
  'minang-gonjong':{pola:'songket',partikel:'emas',gerak:'denyut',bentuk:'gonjong'},
  'bali-pura':{pola:'kamboja',partikel:'kamboja',gerak:'melayang',bentuk:'gerbang'},
- 'elegan-noir':{pola:'deco',partikel:'bintang',gerak:'kilau',bentuk:'deco'},
+ 'elegan-noir':{pola:'deco',partikel:'deco',gerak:'kilau',bentuk:'deco'},
  'floral-peony':{pola:'peony',partikel:'kelopak',gerak:'ayun',bentuk:'bulat'},
  'islami-zamrud':{pola:'geometris',partikel:'bintang',gerak:'denyut',bentuk:'kubah'},
  'rustic-bohemian':{pola:'anyaman',partikel:'pampas',gerak:'ayun',bentuk:'boho'},
  'minimalis-editorial':{pola:'garis',partikel:'garis',gerak:'geser',bentuk:'kotak'},
- 'romantis-blush':{pola:'mawar',partikel:'hati',gerak:'melayang',bentuk:'oval'},
- 'klasik-nala':{pola:'klasik',partikel:'mutiara',gerak:'kilau',bentuk:'lengkung'}};
+ 'romantis-blush':{pola:'mawar',partikel:'mawar',gerak:'melayang',bentuk:'oval'},
+ 'klasik-nala':{pola:'klasik',partikel:'tanpa',gerak:'diam',bentuk:'lengkung'}};
 /* GAYA DESAIN tiap tema: beda beneran, bukan satu cetakan ganti kulit.
    gaya = tata letak sampul; urutan = ritme susunan bagian undangan. */
 const GAYA_TEMA={
@@ -89,6 +89,69 @@ const GAYA_TEMA={
  'minimalis-editorial':{gaya:'editorial-kiri',urutan:['profil','galeri','acara','hitung','ayat','amplop','rsvp']},
  'romantis-blush':{gaya:'oval-kartu',urutan:['profil','ayat','galeri','hitung','acara','rsvp','amplop']},
  'klasik-nala':{gaya:'kartu-klasik',urutan:['ayat','profil','acara','hitung','galeri','rsvp','amplop']}};
+
+/* ===== EFEK KHAS TIAP TEMA: partikel, motif melayang, sudut =====
+   Tidak ada elemen generik berulang: kupu/burung emoji, ❀, percik,
+   dan kilau yang sama di semua tema sudah dihapus. Tiap tema punya
+   partikel + motif pembuka + ornamen sudut sesuai karakternya.
+   mode: jatuh | tempat (berkilau di tempat) | naik | geser */
+const EFEK_TEMA={
+ 'jawa-keraton':{partikel:'melati',mode:'jatuh',jumlah:14,percik:14,sudut:'✿'},
+ 'sunda-priangan':{partikel:'daun',mode:'jatuh',jumlah:12,percik:0,sudut:'❧'},
+ 'minang-gonjong':{partikel:'emas',mode:'tempat',jumlah:18,percik:0,sudut:'◆'},
+ 'bali-pura':{partikel:'kamboja',mode:'jatuh',jumlah:11,percik:0,sudut:'✾'},
+ 'elegan-noir':{partikel:'deco',mode:'naik',jumlah:16,percik:10,sudut:'✦'},
+ 'floral-peony':{partikel:'kelopak',mode:'jatuh',jumlah:13,percik:0,sudut:'❀'},
+ 'islami-zamrud':{partikel:'bintang',mode:'tempat',jumlah:14,percik:0,sudut:'✴'},
+ 'rustic-bohemian':{partikel:'pampas',mode:'naik',jumlah:15,percik:0,sudut:'❦'},
+ 'minimalis-editorial':{partikel:'garis',mode:'geser',jumlah:7,percik:0,sudut:'—'},
+ 'romantis-blush':{partikel:'mawar',mode:'jatuh',jumlah:12,percik:0,sudut:'❁'},
+ 'klasik-nala':{partikel:'tanpa',mode:'diam',jumlah:0,percik:0,sudut:'❖'}};
+/* motif melayang pembuka: SVG original, beda tiap tema */
+const MOTIF_SVG={
+ 'jawa-keraton':'<circle cx="50" cy="26" r="15"/><circle cx="73" cy="43" r="15"/><circle cx="64" cy="70" r="15"/><circle cx="36" cy="70" r="15"/><circle cx="27" cy="43" r="15"/><circle cx="50" cy="50" r="8" fill="#d9b45f"/>',
+ 'sunda-priangan':'<path d="M78 14C46 20 26 42 22 78c34-4 56-26 60-58 0-4-1-6-4-6Z"/><path d="M28 76C42 54 58 38 76 24" stroke="#2c4a2e" stroke-width="3" fill="none"/>',
+ 'minang-gonjong':'<path d="M50 8 88 50 50 92 12 50Z"/><path d="M50 26 72 50 50 74 28 50Z" fill="#6d1f12"/><circle cx="50" cy="50" r="7"/>',
+ 'bali-pura':'<g><ellipse cx="50" cy="26" rx="13" ry="22"/><ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(72 50 50)"/><ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(144 50 50)"/><ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(216 50 50)"/><ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(288 50 50)"/><circle cx="50" cy="50" r="8" fill="#c2693a"/></g>',
+ 'elegan-noir':'<g stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M50 88V34M50 88 26 46M50 88l24-42M50 88 12 66M50 88l38-22"/></g><circle cx="50" cy="26" r="10"/>',
+ 'floral-peony':'<circle cx="50" cy="50" r="34" opacity=".45"/><circle cx="50" cy="50" r="24" opacity=".65"/><circle cx="50" cy="50" r="14"/><circle cx="50" cy="50" r="6" fill="#fff"/>',
+ 'islami-zamrud':'<path d="M50 6l10 26 26-10-16 23 22 16-27 3-3 27-12-24-12 24-3-27-27-3 22-16L14 22l26 10Z"/>',
+ 'rustic-bohemian':'<path d="M50 96V40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><ellipse cx="50" cy="30" rx="13" ry="28"/><path d="M50 78C38 66 32 52 32 38M50 78c12-12 18-26 18-40" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>',
+ 'minimalis-editorial':'<rect x="10" y="44" width="62" height="5"/><rect x="10" y="58" width="40" height="5" opacity=".55"/><circle cx="84" cy="46" r="7"/>',
+ 'romantis-blush':'<path d="M50 88c-24-6-36-22-32-40 3-15 17-24 32-24s29 9 32 24c4 18-8 34-32 40Z"/><path d="M50 72c-13-3-20-12-18-22 2-9 10-14 18-14s16 5 18 14c2 10-5 19-18 22Z" fill="#fff" opacity=".65"/><circle cx="50" cy="52" r="7"/>',
+ 'klasik-nala':'<path d="M50 12 84 50 50 88 16 50Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M50 30 68 50 50 70 32 50Z"/><circle cx="50" cy="50" r="4" fill="#f4f6fa"/>'};
+function motifPembuka(slug){
+  const isi=MOTIF_SVG[slug];if(!isi)return '';
+  const svg=`<svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">${isi}</svg>`;
+  return `<span class="motif-pembuka motif-${slug} m1">${svg}</span><span class="motif-pembuka motif-${slug} m2">${svg}</span>`;
+}
+function sudutHtml(slug){
+  const g=(EFEK_TEMA[slug]||{}).sudut||'✿';
+  return `<span class="sudut-ornamen ka">${g}</span><span class="sudut-ornamen kb">${g}</span><span class="kilau-sapu"></span>`;
+}
+/* partikel khas: bentuk, arah, dan ritme beda per tema (CSS per kelas) */
+function buatPartikel(bingkai,slug){
+  const e=EFEK_TEMA[slug];if(!e||!e.jumlah)return;
+  for(let i=0;i<e.jumlah;i++){
+    const k=document.createElement('span');
+    k.className='partikel partikel-'+e.partikel;
+    const uk=e.partikel==='garis'?26+Math.random()*30:7+Math.random()*10;
+    k.style.width=uk+'px';
+    k.style.height=(e.partikel==='garis'?2:e.partikel==='pampas'?uk*2.6:uk*1.25)+'px';
+    k.style.left=(Math.random()*94)+'%';
+    if(e.mode==='tempat'||e.mode==='geser')k.style.top=(6+Math.random()*82)+'%';
+    if(e.mode==='naik')k.style.top='auto',k.style.bottom='-4%';
+    k.style.animationDuration=(e.mode==='tempat'?3.2+Math.random()*3.4:9+Math.random()*8)+'s';
+    k.style.animationDelay=(-Math.random()*12)+'s';
+    bingkai.appendChild(k);
+  }
+  for(let i=0;i<(e.percik||0);i++){
+    const px=document.createElement('span');px.className='percik';
+    const uk=4+Math.random()*7;px.style.width=uk+'px';px.style.height=uk+'px';
+    px.style.left=(Math.random()*96)+'%';px.style.top=(8+Math.random()*80)+'%';
+    px.style.animationDelay=(-Math.random()*5)+'s';bingkai.appendChild(px);
+  }
+}
 const svgPremium=(t,cls)=>`<svg class="${cls||'ornamen-premium'}" viewBox="0 0 120 116" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t.svg}</svg>`;
 const escPremium=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -174,16 +237,13 @@ function terapkanJawaPremium(){
     const simbol=document.getElementById('coverSimbol');
     if(simbol)simbol.innerHTML=`<img class="gunungan-cover" src="${A.gunungan}" alt="Gunungan Jawa">`;
     const btn=document.getElementById('btnBuka');if(btn)btn.innerHTML='✉&nbsp; Buka Undangan';
-    if(gerak)for(let i=0;i<16;i++){const k=document.createElement('span');k.className='kelopak';
-      const uk=7+Math.random()*9;k.style.width=uk+'px';k.style.height=uk*1.35+'px';
-      k.style.left=(Math.random()*96)+'%';k.style.animationDuration=(9+Math.random()*8)+'s';
-      k.style.animationDelay=(-Math.random()*14)+'s';bingkai.appendChild(k);}
+    if(gerak)buatPartikel(bingkai,'jawa-keraton');
     /* ilustrasi pembuka joglo berlapis + parallax */
     const isi=document.getElementById('isi');
     const pembuka=document.createElement('section');pembuka.className='pembuka-joglo reveal';
     pembuka.innerHTML=`<div class="joglo-lapis"><img class="joglo-img" src="${B.joglo}" alt="Ilustrasi joglo Jawa dengan janur, pohon ukiran, burung, dan kupu-kupu">
       <img class="bunga-sudut kiri" src="${B.bunga}" alt=""><img class="bunga-sudut kanan" src="${B.bunga}" alt="">
-      <span class="kupu k1">🦋</span><span class="kupu k2">🦋</span><span class="burung b1">🕊️</span>
+      ${motifPembuka('jawa-keraton')}
       <div class="siluet-daun"></div></div>
       <img class="gunungan-pembuka" src="${A.gunungan}" alt="">
       <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT,<br>kami mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dan memberikan doa restu.</p>`;
@@ -226,12 +286,8 @@ function terapkanJawaPremium(){
         lb.style.backgroundPosition='center 20%';lb.textContent='';}}).observe(lbLabel,{childList:true});
     }
     /* ornamen & animasi tambahan: percik emas, sudut, kilau, segel ND */
-    if(gerak)for(let i=0;i<22;i++){const p=document.createElement('span');p.className='percik';
-      const uk=4+Math.random()*8;p.style.width=uk+'px';p.style.height=uk+'px';
-      p.style.left=(Math.random()*96)+'%';p.style.top=(8+Math.random()*80)+'%';
-      p.style.animationDelay=(-Math.random()*5)+'s';bingkai.appendChild(p);}
     document.querySelectorAll('#isi .blok,#isi .penutup').forEach(blok=>{
-      blok.insertAdjacentHTML('beforeend','<span class="sudut-ornamen ka">❀</span><span class="sudut-ornamen kb">❀</span><span class="kilau-sapu"></span>');});
+      blok.insertAdjacentHTML('beforeend',sudutHtml('jawa-keraton'));});
     const segel='<div class="segel-nala" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="lingkarSegel" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="#d9b45f" stroke-width="1"/><circle cx="50" cy="50" r="29" fill="none" stroke="#d9b45f" stroke-width=".7"/><text font-size="8.2" letter-spacing="2.6" fill="#f3d98b"><textPath href="#lingkarSegel">NALA DIGITAL • UNDANGAN PREMIUM • </textPath></text></svg><div class="inti">ND</div></div>';
     const penutup=document.querySelector('#isi .penutup');if(penutup)penutup.insertAdjacentHTML('beforeend',segel);
     panel.insertAdjacentHTML('beforeend',segel.replaceAll('lingkarSegel','lingkarSegelPanel'));
@@ -303,21 +359,12 @@ function terapkanTemaAset(t){
     const simbol=document.getElementById('coverSimbol');
     if(simbol)simbol.innerHTML=`<img class="ornamen-cover-img" src="${A.ornamen}" alt="Ornamen ${escPremium(t.nama)}">`;
     const btn=document.getElementById('btnBuka');if(btn)btn.innerHTML='✉&nbsp; Buka Undangan';
-    if(gerak){
-      for(let i=0;i<16;i++){const k=document.createElement('span');k.className='kelopak kelopak-tema partikel-'+(KARAKTER_TEMA[t.slug]||{}).partikel;
-        const uk=7+Math.random()*9;k.style.width=uk+'px';k.style.height=uk*1.35+'px';
-        k.style.left=(Math.random()*96)+'%';k.style.animationDuration=(9+Math.random()*8)+'s';
-        k.style.animationDelay=(-Math.random()*14)+'s';bingkai.appendChild(k);}
-      for(let i=0;i<20;i++){const px=document.createElement('span');px.className='percik percik-tema';
-        const uk=4+Math.random()*8;px.style.width=uk+'px';px.style.height=uk+'px';
-        px.style.left=(Math.random()*96)+'%';px.style.top=(8+Math.random()*80)+'%';
-        px.style.animationDelay=(-Math.random()*5)+'s';bingkai.appendChild(px);}
-    }
+    if(gerak)buatPartikel(bingkai,t.slug);
     const isi=document.getElementById('isi');
     const pembuka=document.createElement('section');pembuka.className='pembuka-tema reveal';
     pembuka.innerHTML=`<div class="ilustrasi-lapis"><img class="ilustrasi-img" src="${A.ilustrasi}" alt="Ilustrasi pembuka tema ${escPremium(t.nama)}">
       <img class="ornamen-sudut kiri" src="${A.ornamen}" alt=""><img class="ornamen-sudut kanan" src="${A.ornamen}" alt="">
-      <span class="kupu k1">🦋</span><span class="kupu k2">🦋</span><span class="burung b1">🕊️</span>
+      ${motifPembuka(t.slug)}
       <div class="siluet-daun"></div></div>
       <img class="ornamen-pembuka" src="${A.ornamen}" alt="">
       <p class="pembuka-teks">Dengan memohon rahmat dan ridha Allah SWT,<br>kami mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dan memberikan doa restu.</p>`;
@@ -360,7 +407,7 @@ function terapkanTemaAset(t){
         lb.style.backgroundSize=aktif.style.backgroundSize||'cover';
         lb.style.backgroundPosition='center 20%';lb.textContent='';}}).observe(lbLabel,{childList:true});}
     document.querySelectorAll('#isi .blok,#isi .penutup').forEach(blok=>{
-      blok.insertAdjacentHTML('beforeend','<span class="sudut-ornamen ka">❀</span><span class="sudut-ornamen kb">❀</span><span class="kilau-sapu"></span>');});
+      blok.insertAdjacentHTML('beforeend',sudutHtml(t.slug));});
     const segel='<div class="segel-nala" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="lingkarSegelTema" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="50" cy="50" r="29" fill="none" stroke="currentColor" stroke-width=".7"/><text font-size="8.2" letter-spacing="2.6" fill="currentColor"><textPath href="#lingkarSegelTema">NALA DIGITAL • UNDANGAN PREMIUM • </textPath></text></svg><div class="inti">ND</div></div>';
     const penutup=document.querySelector('#isi .penutup');if(penutup)penutup.insertAdjacentHTML('beforeend',segel);
     panel.insertAdjacentHTML('beforeend',segel.replaceAll('lingkarSegelTema','lingkarSegelTemaPanel'));

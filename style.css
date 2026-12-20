@@ -1117,3 +1117,124 @@ body[data-gaya="editorial-kiri"] .blok h2{font-family:'Archivo',sans-serif}
 @media(prefers-reduced-motion:reduce){
   .foto-sampul,.foto-sampul img,.ornamen-cover-img,.gunungan-cover{animation:none!important}
 }
+
+/* ============================================================
+   EFEK KHAS TIAP TEMA (2026-12-20) — animasi & ornamen TIDAK
+   sama semua. Kupu/burung emoji, ❀ generik, percik generik,
+   kilau-sapu generik, siluet daun generik, dan transisi zoom
+   generik dihapus/dibedakan. Tiap tema: partikel, motif
+   melayang pembuka, ornamen sudut, dan transisi sendiri.
+   ============================================================ */
+/* --- partikel: bentuk + arah + ritme beda per tema --- */
+.partikel{position:absolute;top:-4%;z-index:1;pointer-events:none;opacity:0;will-change:transform,opacity}
+.partikel-melati{border-radius:80% 0 80% 0;background:radial-gradient(circle at 35% 35%,#fffdf4,#f3d98b);animation:jatuhMelati linear infinite}
+@keyframes jatuhMelati{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}8%{opacity:.92}50%{transform:translate3d(30px,52vh,0) rotate(200deg)}92%{opacity:.85}100%{transform:translate3d(-16px,106vh,0) rotate(400deg);opacity:0}}
+.partikel-daun{border-radius:100% 0 100% 0;background:radial-gradient(circle at 35% 35%,#eef5dc,#5d7f43);animation:daunTehMelayang linear infinite}
+@keyframes daunTehMelayang{0%{transform:translate3d(0,-5vh,0) rotate(-24deg);opacity:0}10%{opacity:.9}35%{transform:translate3d(64px,34vh,0) rotate(38deg)}65%{transform:translate3d(-38px,68vh,0) rotate(-30deg)}100%{transform:translate3d(44px,106vh,0) rotate(24deg);opacity:0}}
+.partikel-emas{border-radius:2px;background:linear-gradient(135deg,#fbe3b8,#b8862b);animation:songketKilau ease-in-out infinite}
+@keyframes songketKilau{0%,100%{transform:rotate(45deg) scale(.55);opacity:0}50%{transform:rotate(45deg) scale(1.15);opacity:.95}}
+.partikel-kamboja{border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 78%,#f6c453 12%,#fff 42%,#f6c9a0 78%,#c2693a);animation:kambojaJatuh linear infinite}
+@keyframes kambojaJatuh{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}9%{opacity:.94}55%{transform:translate3d(-30px,56vh,0) rotate(300deg)}100%{transform:translate3d(18px,106vh,0) rotate(560deg);opacity:0}}
+.partikel-deco{border-radius:0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:linear-gradient(180deg,#fff3cf,#c9a24b);animation:decoNaik linear infinite}
+@keyframes decoNaik{0%{transform:translate3d(0,4vh,0) scale(.6);opacity:0}14%{opacity:.95}82%{opacity:.8}100%{transform:translate3d(0,-104vh,0) scale(1.05);opacity:0}}
+.partikel-kelopak{border-radius:90% 0 90% 0;background:radial-gradient(circle at 35% 35%,#fff0f3,#c26d85);animation:peonyAyun linear infinite}
+@keyframes peonyAyun{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}9%{opacity:.9}30%{transform:translate3d(52px,30vh,0) rotate(120deg)}58%{transform:translate3d(-44px,58vh,0) rotate(230deg)}82%{transform:translate3d(36px,84vh,0) rotate(320deg)}100%{transform:translate3d(-10px,106vh,0) rotate(390deg);opacity:0}}
+.partikel-bintang{border-radius:0;clip-path:polygon(50% 0,60% 34%,92% 18%,68% 46%,100% 62%,66% 66%,72% 100%,50% 74%,28% 100%,34% 66%,0 62%,32% 46%,8% 18%,40% 34%);background:radial-gradient(circle,#fff8e7,#b9975b);animation:bintangDenyut ease-in-out infinite}
+@keyframes bintangDenyut{0%,100%{transform:scale(.5) rotate(0);opacity:.12}50%{transform:scale(1.18) rotate(22.5deg);opacity:.96}}
+.partikel-pampas{border-radius:999px;background:linear-gradient(180deg,#fff6e6,#c08a5a);animation:pampasNaik linear infinite;transform-origin:50% 100%}
+@keyframes pampasNaik{0%{transform:translate3d(0,4vh,0) rotate(-7deg);opacity:0}16%{opacity:.88}55%{transform:translate3d(20px,-52vh,0) rotate(8deg)}100%{transform:translate3d(-12px,-104vh,0) rotate(-6deg);opacity:0}}
+.partikel-garis{border-radius:0;background:linear-gradient(90deg,transparent,#f7f2e6,transparent);animation:garisGeser linear infinite}
+@keyframes garisGeser{0%{transform:translate3d(-16vw,0,0);opacity:0}18%{opacity:.75}82%{opacity:.55}100%{transform:translate3d(46vw,0,0);opacity:0}}
+.partikel-mawar{border-radius:70% 0 70% 0;background:radial-gradient(circle at 38% 38%,#ffe4ea,#c98a9b 62%,#8a465e);animation:mawarJatuh linear infinite}
+@keyframes mawarJatuh{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}9%{opacity:.92}50%{transform:translate3d(-36px,52vh,0) rotate(-190deg)}100%{transform:translate3d(20px,106vh,0) rotate(-360deg);opacity:0}}
+/* Klasik: diam formal, tanpa partikel sama sekali (jumlah 0 di JS) */
+
+/* --- motif melayang pembuka: SVG khas, gerak khas --- */
+.motif-pembuka{position:absolute;z-index:2;pointer-events:none;width:44px;height:44px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.38))}
+.motif-pembuka svg{width:100%;height:100%;display:block}
+.motif-pembuka.m1{top:13%;left:8%}
+.motif-pembuka.m2{top:27%;right:8%;width:32px;height:32px}
+.motif-jawa-keraton{color:#fff8e7;animation:motifMelati 7s ease-in-out infinite}
+.motif-jawa-keraton.m2{animation-delay:-3.2s}
+@keyframes motifMelati{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(18px,-16px) rotate(14deg)}}
+.motif-sunda-priangan{color:#7a9a52;animation:motifDaun 8s ease-in-out infinite}
+.motif-sunda-priangan.m2{animation-delay:-4s}
+@keyframes motifDaun{0%,100%{transform:translate(0,0) rotate(-16deg)}50%{transform:translate(30px,10px) rotate(20deg)}}
+.motif-minang-gonjong{color:#b8862b;animation:motifSongket 4.6s ease-in-out infinite}
+.motif-minang-gonjong.m2{animation-delay:-2.3s}
+@keyframes motifSongket{0%,100%{transform:scale(.92);opacity:.72}50%{transform:scale(1.1);opacity:1}}
+.motif-bali-pura{color:#fff3e2;animation:motifKamboja 9s ease-in-out infinite}
+.motif-bali-pura.m2{animation-delay:-4.5s}
+@keyframes motifKamboja{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-16px,-20px) rotate(120deg)}}
+.motif-elegan-noir{color:#c9a24b;animation:motifDeco 12s linear infinite}
+.motif-elegan-noir.m2{animation-direction:reverse}
+@keyframes motifDeco{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.motif-floral-peony{color:#d98aa0;animation:motifPeony 8s ease-in-out infinite;transform-origin:50% -30%}
+.motif-floral-peony.m2{animation-delay:-4s}
+@keyframes motifPeony{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.motif-islami-zamrud{color:#b9975b;animation:motifBintang 6s ease-in-out infinite}
+.motif-islami-zamrud.m2{animation-delay:-3s}
+@keyframes motifBintang{0%,100%{transform:scale(.9) rotate(0);opacity:.75}50%{transform:scale(1.12) rotate(22.5deg);opacity:1}}
+.motif-rustic-bohemian{color:#e8c39a;animation:motifPampas 6.5s ease-in-out infinite;transform-origin:50% 100%}
+.motif-rustic-bohemian.m2{animation-delay:-3.2s}
+@keyframes motifPampas{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.motif-minimalis-editorial{color:#22211d;width:64px;animation:motifGaris 7s ease-in-out infinite}
+.motif-minimalis-editorial.m2{display:none}
+@keyframes motifGaris{0%,100%{transform:translateX(0)}50%{transform:translateX(26px)}}
+.motif-romantis-blush{color:#e3a7b8;animation:motifMawar 8.5s ease-in-out infinite}
+.motif-romantis-blush.m2{animation-delay:-4.2s}
+@keyframes motifMawar{0%,100%{transform:translate(0,0) rotate(-5deg) scale(1)}50%{transform:translate(-14px,-14px) rotate(9deg) scale(1.07)}}
+.motif-klasik-nala{color:#b9975b;animation:none;opacity:.9}
+.motif-klasik-nala.m2{display:none}
+
+/* --- kilau sapu: hanya tema emas/songket/deco/zamrud, bukan semua --- */
+body.tema-aset .kilau-sapu{display:none}
+body[data-premium="minang-gonjong"] .kilau-sapu,body[data-premium="elegan-noir"] .kilau-sapu,body[data-premium="islami-zamrud"] .kilau-sapu{display:block}
+body[data-premium="minang-gonjong"] .reveal.tampil .kilau-sapu{background:linear-gradient(115deg,transparent 32%,rgba(184,134,43,.26) 50%,transparent 68%);animation:sapuKilau 2.8s .3s ease both}
+body[data-premium="elegan-noir"] .reveal.tampil .kilau-sapu{background:linear-gradient(100deg,transparent 40%,rgba(243,217,139,.30) 50%,transparent 60%);animation:sapuKilau 2s .2s ease both}
+body[data-premium="islami-zamrud"] .reveal.tampil .kilau-sapu{background:linear-gradient(115deg,transparent 36%,rgba(185,151,91,.20) 50%,transparent 64%);animation:sapuKilau 3.4s .4s ease both}
+/* --- siluet bawah pembuka: warna per karakter, hilang di tema formal --- */
+body[data-premium="sunda-priangan"] .siluet-daun{background:linear-gradient(180deg,transparent,rgba(28,52,30,.52))}
+body[data-premium="bali-pura"] .siluet-daun{background:linear-gradient(180deg,transparent,rgba(90,42,18,.52))}
+body[data-premium="floral-peony"] .siluet-daun{background:linear-gradient(180deg,transparent,rgba(150,83,106,.42))}
+body[data-premium="islami-zamrud"] .siluet-daun{background:linear-gradient(180deg,transparent,rgba(10,52,32,.52))}
+body[data-premium="rustic-bohemian"] .siluet-daun{background:linear-gradient(180deg,transparent,rgba(107,70,48,.46))}
+body[data-premium="romantis-blush"] .siluet-daun{background:linear-gradient(180deg,transparent,rgba(138,70,94,.42))}
+body[data-premium="minang-gonjong"] .siluet-daun,body[data-premium="elegan-noir"] .siluet-daun,body[data-premium="minimalis-editorial"] .siluet-daun,body[data-premium="klasik-nala"] .siluet-daun{display:none}
+/* --- ornamen sudut pembuka: putar hanya peony/islami/noir --- */
+body.tema-aset .ornamen-sudut{animation:motifPeony 11s ease-in-out infinite}
+body[data-premium="floral-peony"] .ornamen-sudut,body[data-premium="islami-zamrud"] .ornamen-sudut{animation:putarLambat 52s linear infinite}
+body[data-premium="elegan-noir"] .ornamen-sudut{animation:putarLambat 64s linear infinite}
+body[data-premium="minimalis-editorial"] .ornamen-sudut,body[data-premium="klasik-nala"] .ornamen-sudut,body[data-premium="minang-gonjong"] .ornamen-sudut{animation:none}
+body[data-premium="sunda-priangan"] .ornamen-sudut{animation:motifDaun 12s ease-in-out infinite}
+body[data-premium="bali-pura"] .ornamen-sudut{animation:napas 8s ease-in-out infinite}
+body[data-premium="rustic-bohemian"] .ornamen-sudut{animation:motifPampas 10s ease-in-out infinite}
+body[data-premium="romantis-blush"] .ornamen-sudut{animation:motifMawar 12s ease-in-out infinite}
+body.tema-aset .ornamen-sudut.kanan{animation-direction:reverse}
+/* --- segel ND: diam di editorial/klasik, ritme beda lainnya --- */
+body[data-premium="minimalis-editorial"] .segel-nala svg,body[data-premium="klasik-nala"] .segel-nala svg{animation:none}
+body[data-premium="elegan-noir"] .segel-nala svg{animation-duration:60s}
+body[data-premium="islami-zamrud"] .segel-nala svg{animation-duration:26s}
+/* --- hitung mundur: klasik/editorial diam (editorial sudah), blush napas --- */
+body[data-premium="klasik-nala"] .hitung div{animation:none}
+body[data-premium="romantis-blush"] .hitung div{animation:napas 6s ease-in-out infinite}
+body[data-premium="minang-gonjong"] .hitung div{animation:motifSongket 5s ease-in-out infinite}
+body[data-premium="islami-zamrud"] .hitung div{animation:motifBintang 7s ease-in-out infinite}
+
+/* --- transisi buka: beda per gaya, bukan zoom generik semua --- */
+body[data-gaya="split-lembar"] .transisi-ornamen.jalan img{transform:scale(1.7) rotate(-9deg);filter:blur(1px) drop-shadow(0 18px 44px rgba(0,0,0,.5));transition:transform 1.15s cubic-bezier(.3,.7,.3,1),filter 1.15s ease}
+body[data-gaya="atap-gonjong"] .transisi-ornamen.jalan img{transform:scale(2.6);clip-path:polygon(0 18%,50% 0,100% 18%,100% 100%,0 100%);transition:transform 1.1s cubic-bezier(.55,.06,.35,1)}
+body[data-gaya="sinematik-kiri"] .transisi-ornamen.jalan img{transform:scale(2.2) translateX(-9%);transition:transform 1.2s ease}
+body[data-gaya="medali-deco"] .transisi-ornamen.jalan img{transform:scale(2.4) rotate(180deg);transition:transform 1.25s cubic-bezier(.4,.1,.3,1)}
+body[data-gaya="kartu-bunga"] .transisi-ornamen.jalan img{transform:scale(2.5) rotate(24deg);border-radius:50%;transition:transform 1.2s ease}
+body[data-gaya="gerbang-kubah"] .transisi-ornamen.jalan img{transform:scale(2.7);clip-path:ellipse(58% 72% at 50% 42%);transition:transform 1.2s ease}
+body[data-gaya="arch-krem"] .transisi-ornamen.jalan img{transform:scale(2.3) rotate(-5deg);clip-path:ellipse(62% 78% at 50% 40%);transition:transform 1.15s ease}
+body[data-gaya="editorial-kiri"] .transisi-ornamen.jalan img{transform:scale(1.35) translateX(38%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+body[data-gaya="oval-kartu"] .transisi-ornamen.jalan img{transform:scale(2.45,3.1);border-radius:50%;transition:transform 1.2s ease}
+body[data-gaya="kartu-klasik"] .transisi-ornamen.jalan img{transform:scale(1.12);transition:transform 1.1s ease}
+body[data-gaya="kartu-klasik"] .transisi-ornamen{background:rgba(244,246,250,.94)}
+
+@media(prefers-reduced-motion:reduce){
+  .partikel,.motif-pembuka,.percik,.kilau-sapu{display:none!important}
+  .transisi-ornamen{display:none!important}
+}
