@@ -73,7 +73,7 @@ function pasangGaleriPremium(){
     <p>${escPremium(t.desc)}</p>
     <a class="btn" href="contoh.html?tema=${t.slug}&amp;to=Bapak%2FIbu%20Tamu%20Undangan">Lihat Contoh Live</a></div>
   </div>`).join('');
-  muatAsetJawa(()=>{const m=wadah.querySelector('[data-mini-jawa]');if(m&&window.ASET_JAWA){m.style.backgroundImage=`url(${window.ASET_JAWA.thumb})`;m.querySelectorAll('[data-aset-jawa]').forEach(i=>i.src=window.ASET_JAWA[i.dataset.asetJawa]);}});
+  muatAsetJawa(()=>{const m=wadah.querySelector('[data-mini-jawa]');if(m&&window.ASET_JAWA){m.style.backgroundImage=`url(${window.ASET_JAWA.thumb})`;m.querySelectorAll('[data-aset-jawa]').forEach(i=>i.src=(window.ASET_CANVA&&window.ASET_CANVA[i.dataset.asetJawa])||window.ASET_JAWA[i.dataset.asetJawa]);}});
   if(window.__pengamatReveal) wadah.querySelectorAll('.reveal').forEach(el=>window.__pengamatReveal.observe(el));
   else wadah.querySelectorAll('.reveal').forEach(el=>el.classList.add('tampil'));
 }
@@ -100,16 +100,16 @@ function terapkanPremium(t){
 
 /* ===== Jawa Keraton premium: aset gambar + animasi lengkap ===== */
 function muatAsetJawa(cb,semua){
-  if(window.ASET_JAWA&&(!semua||window.ASET_JAWA2)){cb&&cb();return;}
+  if(window.ASET_JAWA&&window.ASET_CANVA&&(!semua||window.ASET_JAWA2)){cb&&cb();return;}
   let sisa=0;const selesai=()=>{if(--sisa<=0)cb&&cb();};
-  [['jawa-aset.js','ASET_JAWA']].concat(semua?[['jawa-aset2.js','ASET_JAWA2']]:[]).forEach(([src,k])=>{
+  [['jawa-aset.js','ASET_JAWA'],['jawa-aset3.js','ASET_CANVA']].concat(semua?[['jawa-aset2.js','ASET_JAWA2']]:[]).forEach(([src,k])=>{
     if(window[k])return;sisa++;const sc=document.createElement('script');sc.src=src;
     sc.onload=selesai;sc.onerror=selesai;document.head.appendChild(sc);});
   if(!sisa)cb&&cb();
 }
 function terapkanJawaPremium(){
   muatAsetJawa(()=>{
-    const A=window.ASET_JAWA,B=window.ASET_JAWA2;if(!A)return;if(!B){muatAsetJawa(()=>terapkanJawaPremium(),true);return;}
+    const A=window.ASET_JAWA,B=window.ASET_JAWA2;if(!A)return;if(window.ASET_CANVA){A.gunungan=window.ASET_CANVA.gunungan;A.bingkai=window.ASET_CANVA.bingkai;if(B){B.joglo=window.ASET_CANVA.joglo;B.bunga=window.ASET_CANVA.bunga;}}if(!B){muatAsetJawa(()=>terapkanJawaPremium(),true);return;}
     const body=document.body;body.classList.add('jawa-premium');
     body.style.setProperty('--kawung',`url(${B.kawung})`);
     body.style.setProperty('--bingkai-ukir',`url(${A.bingkai})`);
