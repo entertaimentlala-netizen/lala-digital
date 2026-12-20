@@ -1,6 +1,6 @@
 'use strict';
 /* ============================================================
-   NALA DIGITAL — Tema Premium Batch 1+2+3+4 (32 tema)
+   NALA DIGITAL — Tema Premium Batch 1+2+3+4 (42 tema)
    Setiap tema dirancang satu-satu sebagai desain utuh:
    palet + ornamen SVG original + tipografi + layout sampul khas.
    Bukan kombinasi otomatis. Demo: contoh.html?tema=<slug>
@@ -165,7 +165,58 @@ const TEMA_PREMIUM=[
  desc:'Navy pekat, blush, dan emas lembut dengan bunga delphinium biru. Romantis, tegas, dan sangat elegan.',
  bg:'#f4f6fb',card:'#ffffff',ink:'#1d2735',muted:'#5a6a7d',utama:'#16283f',aksen:'#c98a9b',lembut:'#dfe7f2',
  cover:['#1d3552','#081426'],coverInk:'#f7e8ee',script:"'Lavishly Yours',cursive",judul:"'Vidaloka',Georgia,serif",gelap:1,
- svg:'<circle cx="60" cy="52" r="13"/><path d="M60 20c9 8 9 17 0 26-9-9-9-18 0-26ZM60 84c-9-8-9-17 0-26 9 9 9 18 0 26ZM28 52c8-9 17-9 26 0-9 9-18 9-26 0ZM92 52c-8 9-17 9-26 0 9-9 18-9 26 0Z"/><path d="M60 98v16M60 106c-12-1-20-8-24-19M60 110c12-1 20-8 24-19"/>'}
+ svg:'<circle cx="60" cy="52" r="13"/><path d="M60 20c9 8 9 17 0 26-9-9-9-18 0-26ZM60 84c-9-8-9-17 0-26 9 9 9 18 0 26ZM28 52c8-9 17-9 26 0-9 9-18 9-26 0ZM92 52c-8 9-17 9-26 0 9-9 18-9 26 0Z"/><path d="M60 98v16M60 106c-12-1-20-8-24-19M60 110c12-1 20-8 24-19"/>'},
+{slug:'banjar-sasirangan',nama:'Banjar Sasirangan',tag:'Adat Banjar',layout:'sasirangan',
+ desc:'Kuning emas kain sasirangan, atap Bubungan Tinggi, dan kilau Sungai Martapura. Hangat dan megah khas tanah Banjar.',
+ bg:'#fdf6e0',card:'#fffdf4',ink:'#33270e',muted:'#7a6535',utama:'#7a5410',aksen:'#c9971f',lembut:'#f3e2ae',
+ cover:['#8a6414','#2e1f04'],coverInk:'#fff3cf',script:"'MonteCarlo',cursive",judul:"'Cormorant Unicase',Georgia,serif",
+ svg:'<path d="M60 6 92 58H28Z"/><path d="M60 24 80 58H40Z"/><path d="M36 58v30M84 58v30M30 88h60"/><path d="M48 88V70h24v18"/><path d="M10 104c14-9 28-9 42 0s28 9 42 0 14-6 16-4"/>'},
+{slug:'banten-baduy',nama:'Banten Baduy',tag:'Adat Baduy',layout:'baduy',
+ desc:'Putih-hitam tenun Baduy, bambu, dan hijau hutan Banten. Sederhana, jujur, dan menenangkan seperti hidup selaras alam.',
+ bg:'#f7f4ec',card:'#fffefa',ink:'#26241f',muted:'#6b665a',utama:'#33302a',aksen:'#8a7a5a',lembut:'#e6dfd0',
+ cover:['#4a463c','#17150f'],coverInk:'#f5efe0',script:"'Water Brush',cursive",judul:"'Comfortaa',sans-serif",
+ svg:'<path d="M30 44 60 22l30 22"/><path d="M38 44v26M82 44v26M38 70h44"/><path d="M50 70V54h20v16"/><path d="M12 96c16-14 32-20 48-20s32 6 48 20"/><path d="M24 96V84M44 84v-8M76 84v-8M96 96V84"/>'},
+{slug:'cirebon-mega-mendung',nama:'Cirebon Mega Mendung',tag:'Adat Cirebon',layout:'mega-mendung',
+ desc:'Biru berlapis awan mega mendung, lambang kesabaran dan ketenangan hati. Sejuk, anggun, penuh makna keraton Cirebon.',
+ bg:'#eef4fb',card:'#ffffff',ink:'#1c2c40',muted:'#546a82',utama:'#1d4a7a',aksen:'#5b8fc4',lembut:'#d4e4f4',
+ cover:['#245a8f','#0a2138'],coverInk:'#e8f2fc',script:"'Niconne',cursive",judul:"'Almendra SC',Georgia,serif",
+ svg:'<path d="M22 84c-10-14 2-30 16-28-2-14 12-24 24-18 10-9 27-4 30 8 13 1 20 15 12 25-7 9-20 8-27 2-9 7-24 6-31-2-8 6-19 4-24-7Z"/><path d="M40 84c6-8 16-10 24-5 7-6 18-5 24 2"/><path d="M18 106h84"/>'},
+{slug:'manado-bunaken',nama:'Manado Bunaken',tag:'Adat Manado',layout:'bunaken',
+ desc:'Biru laut Bunaken, koral, dan siluet gunung Minahasa. Segar, ceria, dan terbuka seperti sambutan orang Manado.',
+ bg:'#f0f7f7',card:'#ffffff',ink:'#17303a',muted:'#4a6b74',utama:'#0f4a6b',aksen:'#d96a4a',lembut:'#d9ecec',
+ cover:['#14708c','#062a38'],coverInk:'#e6f7f2',script:"'Praise',cursive",judul:"'Raleway',sans-serif",
+ svg:'<path d="M60 14l34 46H26Z"/><path d="M60 14l12 20H48Z"/><path d="M10 82c14-10 28-10 42 0s28 10 42 0 14-7 16-5"/><path d="M10 100c14-10 28-10 42 0s28 10 42 0 14-7 16-5"/><circle cx="92" cy="26" r="7"/>'},
+{slug:'ambon-pala',nama:'Ambon Pala',tag:'Adat Ambon',layout:'pala',
+ desc:'Hijau daun pala, merah biji pala, dan biru Teluk Ambon. Harum rempah Kepulauan Banda dalam balutan yang anggun.',
+ bg:'#f6f4e8',card:'#fffdf6',ink:'#2e2c18',muted:'#6b6a4a',utama:'#4a5a2e',aksen:'#b03a2e',lembut:'#e8e4c8',
+ cover:['#5c6e38','#1d2410'],coverInk:'#f7ecd2',script:"'Quintessential',cursive",judul:"'Cardo',Georgia,serif",
+ svg:'<path d="M60 108V64"/><path d="M60 78C44 74 34 62 31 46c16 3 26 14 29 32ZM60 66c16-4 26-16 29-32-16 3-26 14-29 32Z"/><circle cx="60" cy="40" r="17"/><path d="M60 23c8 9 8 25 0 34-8-9-8-25 0-34Z"/><circle cx="60" cy="40" r="5"/>'},
+{slug:'ntt-tenun',nama:'NTT Tenun Ikat',tag:'Adat NTT',layout:'tenun-ikat',
+ desc:'Merah bata dan cokelat tanah tenun ikat Nusa Tenggara, savana, dan laut biru kepulauan. Kuat, hangat, berkarakter.',
+ bg:'#faf0e2',card:'#fffdf8',ink:'#33190f',muted:'#7a5138',utama:'#4a2010',aksen:'#a83a26',lembut:'#f0d9ac',
+ cover:['#5c2a14','#1d0d04'],coverInk:'#ffe9d2',script:"'Send Flowers',cursive",judul:"'Alegreya Sans SC',sans-serif",
+ svg:'<path d="M16 30h88M16 52h88M16 74h88"/><path d="M32 30l14 22-14 22M60 30l14 22-14 22M88 30l14 22-14 22"/><path d="M60 6l10 16H50Z"/><path d="M22 96c26 10 50 10 76 0"/>'},
+{slug:'kalimantan-melayu',nama:'Kalimantan Melayu',tag:'Melayu Kalimantan',layout:'kapuas',
+ desc:'Hijau Melayu dan emas, Sungai Kapuas yang panjang, dan Tugu Khatulistiwa Pontianak. Anggun dengan pantun dan adat Melayu.',
+ bg:'#f4f7e8',card:'#fffdf4',ink:'#24301a',muted:'#5f6b4a',utama:'#0f5a3a',aksen:'#c9971f',lembut:'#e8ecc8',
+ cover:['#146b48','#062a1a'],coverInk:'#f7e7bd',script:"'Imperial Script',cursive",judul:"'Forum',Georgia,serif",
+ svg:'<path d="M52 108V44M68 108V44"/><path d="M44 44h32M48 32h24"/><circle cx="60" cy="20" r="11"/><path d="M60 9v22M49 20h22"/><path d="M10 112c14-8 28-8 42 0s28 8 42 0"/>'},
+{slug:'sunda-klasik',nama:'Sunda Klasik',tag:'Adat Sunda Klasik',layout:'angklung',
+ desc:'Krem, cokelat bambu, dan bunyi angklung yang lembut. Klasik dan bersahaja, berbeda dari hijau teh Priangan.',
+ bg:'#f8f1e4',card:'#fffaf0',ink:'#33261a',muted:'#75604a',utama:'#5c422a',aksen:'#a87c4f',lembut:'#e8dcc4',
+ cover:['#6b4a2e','#241708'],coverInk:'#f7ecd7',script:"'WindSong',cursive",judul:"'IM Fell English',Georgia,serif",
+ svg:'<path d="M22 34h76"/><path d="M36 34v52M52 34v64M68 34v52M84 34v64"/><path d="M28 86h16M44 98h16M60 86h16M76 98h16"/><path d="M36 34l-6-14M84 34l6-14"/>'},
+{slug:'maroon-gold-luxury',nama:'Maroon Gold Luxury',tag:'Elegan Mewah',layout:'maroon',
+ desc:'Marun pekat dan emas berkilau, mahkota laurel, dan suasana ballroom malam. Mewah, dramatis, tak terlupakan.',
+ bg:'#160a0d',card:'#241116',ink:'#f3e2d3',muted:'#c9a995',utama:'#e8b64c',aksen:'#c9973f',lembut:'#3a1c22',
+ cover:['#4a1420','#14050a'],coverInk:'#f7ddae',script:"'Meow Script',cursive",judul:"'Playfair Display SC',Georgia,serif",gelap:1,
+ svg:'<path d="M32 62l-8-30 20 14L60 18l16 28 20-14-8 30Z"/><path d="M32 76h56"/><circle cx="60" cy="52" r="6"/><path d="M28 96c20 10 44 10 64 0"/><path d="M24 84c4 14 12 24 24 30M96 84c-4 14-12 24-24 30"/>'},
+{slug:'sage-botanical',nama:'Sage Botanical',tag:'Botanical',layout:'botanical',
+ desc:'Sage segar, putih bersih, dan ranting eucalyptus. Ringan, modern, dan menenangkan seperti taman pagi hari.',
+ bg:'#f4f8f2',card:'#ffffff',ink:'#2e3a2c',muted:'#66745f',utama:'#4a6b4f',aksen:'#8aab8f',lembut:'#dde8da',
+ cover:['#5c8263','#1d2e20'],coverInk:'#eef7ea',script:"'Charmonman',cursive",judul:"'Cormorant',Georgia,serif",
+ svg:'<path d="M60 110V30"/><circle cx="44" cy="44" r="13"/><circle cx="76" cy="44" r="13"/><circle cx="40" cy="72" r="11"/><circle cx="80" cy="72" r="11"/><circle cx="60" cy="22" r="12"/><path d="M44 44l16 10M76 44L60 54M40 72l20 6M80 72l-20 6"/>'}
+
 ];
 
 /* identitas visual khas tiap tema: pola latar, partikel, gerak, bentuk */
@@ -201,7 +252,17 @@ const KARAKTER_TEMA={
  'palembang-songket':{pola:'songket-palembang',partikel:'benang-emas',gerak:'kilau',bentuk:'songket'},
  'vintage-sage':{pola:'botanical-vintage',partikel:'daun-sage',gerak:'jatuh-putar',bentuk:'vintage'},
  'minimalist-luxury':{pola:'garis-luxury',partikel:'debu-luxury',gerak:'melayang',bentuk:'luxury'},
- 'floral-navy':{pola:'delphinium',partikel:'kelopak-navy',gerak:'jatuh-putar',bentuk:'navy'}};
+ 'floral-navy':{pola:'delphinium',partikel:'kelopak-navy',gerak:'jatuh-putar',bentuk:'navy'},
+ 'banjar-sasirangan':{pola:'sasirangan',partikel:'kilau-sungai',gerak:'ayun-laut',bentuk:'bubungan'},
+ 'banten-baduy':{pola:'tenun-baduy',partikel:'daun-bambu',gerak:'ayun',bentuk:'leuit'},
+ 'cirebon-mega-mendung':{pola:'mega-mendung',partikel:'awan-biru',gerak:'geser',bentuk:'awan'},
+ 'manado-bunaken':{pola:'terumbu',partikel:'buih-laut',gerak:'naik',bentuk:'terumbu'},
+ 'ambon-pala':{pola:'daun-pala',partikel:'biji-pala',gerak:'denyut',bentuk:'pala'},
+ 'ntt-tenun':{pola:'ikat-ntt',partikel:'benang-ikat',gerak:'denyut',bentuk:'ikat'},
+ 'kalimantan-melayu':{pola:'songket-kapuas',partikel:'percik-kapuas',gerak:'kilau',bentuk:'khatulistiwa'},
+ 'sunda-klasik':{pola:'anyaman-bambu',partikel:'serbuk-bambu',gerak:'ayun',bentuk:'angklung'},
+ 'maroon-gold-luxury':{pola:'damask-maroon',partikel:'debu-maroon',gerak:'kilau',bentuk:'maroon'},
+ 'sage-botanical':{pola:'daun-eucalyptus',partikel:'daun-sage-segar',gerak:'jatuh-putar',bentuk:'botanical'}};
 /* GAYA DESAIN tiap tema: beda beneran, bukan satu cetakan ganti kulit.
    gaya = tata letak sampul; urutan = ritme susunan bagian undangan. */
 const GAYA_TEMA={
@@ -233,10 +294,20 @@ const GAYA_TEMA={
  'sasak-lombok':{gaya:'puncak-rinjani',urutan:['galeri','profil','cerita','ayat','hitung','acara','amplop','rsvp','protokol']},
  'toraja-tongkonan':{gaya:'atap-tongkonan',urutan:['cerita','ayat','profil','galeri','acara','hitung','rsvp','amplop','protokol']},
  'madura-kerapan':{gaya:'lintasan-kerapan',urutan:['hitung','profil','galeri','cerita','ayat','acara','rsvp','amplop','protokol']},
- 'palembang-songket':{gaya:'songket-emas',urutan:['profil','hitung','ayat','acara','galeri','cerita','amplop','rsvp','protokol']},
+ 'palembang-songket':{gaya:'songket-emas',urutan:['hitung','profil','galeri','cerita','ayat','acara','amplop','rsvp','protokol']},
  'vintage-sage':{gaya:'kertas-vintage',urutan:['galeri','cerita','profil','ayat','acara','hitung','rsvp','amplop','protokol']},
  'minimalist-luxury':{gaya:'luxury-putih',urutan:['profil','galeri','hitung','ayat','acara','cerita','amplop','rsvp','protokol']},
- 'floral-navy':{gaya:'taman-navy',urutan:['ayat','galeri','cerita','profil','hitung','acara','rsvp','amplop','protokol']}};
+ 'floral-navy':{gaya:'taman-navy',urutan:['ayat','galeri','cerita','profil','hitung','acara','rsvp','amplop','protokol']},
+ 'banjar-sasirangan':{gaya:'bubungan-tinggi',urutan:['profil','hitung','galeri','ayat','cerita','acara','amplop','rsvp','protokol']},
+ 'banten-baduy':{gaya:'leuit-baduy',urutan:['galeri','profil','cerita','ayat','acara','hitung','rsvp','amplop','protokol']},
+ 'cirebon-mega-mendung':{gaya:'awan-mega',urutan:['ayat','galeri','hitung','profil','acara','cerita','amplop','rsvp','protokol']},
+ 'manado-bunaken':{gaya:'laut-bunaken',urutan:['cerita','profil','galeri','hitung','ayat','acara','rsvp','amplop','protokol']},
+ 'ambon-pala':{gaya:'kebun-pala',urutan:['profil','cerita','ayat','galeri','hitung','acara','amplop','rsvp','protokol']},
+ 'ntt-tenun':{gaya:'tenun-ikat-ntt',urutan:['hitung','cerita','profil','galeri','acara','ayat','rsvp','amplop','protokol']},
+ 'kalimantan-melayu':{gaya:'sungai-kapuas',urutan:['ayat','hitung','profil','cerita','galeri','acara','rsvp','amplop','protokol']},
+ 'sunda-klasik':{gaya:'angklung-klasik',urutan:['galeri','cerita','profil','hitung','ayat','acara','amplop','rsvp','protokol']},
+ 'maroon-gold-luxury':{gaya:'ballroom-maroon',urutan:['profil','galeri','hitung','cerita','acara','ayat','amplop','rsvp','protokol']},
+ 'sage-botanical':{gaya:'taman-sage',urutan:['ayat','cerita','galeri','profil','acara','hitung','rsvp','amplop','protokol']}};
 
 /* ===== EFEK KHAS TIAP TEMA: partikel, motif melayang, sudut =====
    Tidak ada elemen generik berulang: kupu/burung emoji, ❀, percik,
@@ -275,7 +346,17 @@ const EFEK_TEMA={
  'palembang-songket':{partikel:'benang-emas',mode:'tempat',jumlah:17,percik:6,sudut:'◆'},
  'vintage-sage':{partikel:'daun-sage',mode:'jatuh',jumlah:11,percik:0,sudut:'❦'},
  'minimalist-luxury':{partikel:'debu-luxury',mode:'tempat',jumlah:9,percik:4,sudut:'✧'},
- 'floral-navy':{partikel:'kelopak-navy',mode:'jatuh',jumlah:14,percik:0,sudut:'✿'}};
+ 'floral-navy':{partikel:'kelopak-navy',mode:'jatuh',jumlah:14,percik:0,sudut:'✿'},
+ 'banjar-sasirangan':{partikel:'kilau-sungai',mode:'tempat',jumlah:16,percik:6,sudut:'✺'},
+ 'banten-baduy':{partikel:'daun-bambu',mode:'jatuh',jumlah:11,percik:0,sudut:'☘'},
+ 'cirebon-mega-mendung':{partikel:'awan-biru',mode:'geser',jumlah:9,percik:0,sudut:'☁'},
+ 'manado-bunaken':{partikel:'buih-laut',mode:'naik',jumlah:14,percik:0,sudut:'≈'},
+ 'ambon-pala':{partikel:'biji-pala',mode:'tempat',jumlah:13,percik:0,sudut:'✤'},
+ 'ntt-tenun':{partikel:'benang-ikat',mode:'jatuh',jumlah:14,percik:0,sudut:'◇'},
+ 'kalimantan-melayu':{partikel:'percik-kapuas',mode:'tempat',jumlah:15,percik:6,sudut:'☀'},
+ 'sunda-klasik':{partikel:'serbuk-bambu',mode:'jatuh',jumlah:12,percik:0,sudut:'♪'},
+ 'maroon-gold-luxury':{partikel:'debu-maroon',mode:'tempat',jumlah:18,percik:8,sudut:'♛'},
+ 'sage-botanical':{partikel:'daun-sage-segar',mode:'jatuh',jumlah:12,percik:0,sudut:'✽'}};
 /* motif melayang pembuka: SVG original, beda tiap tema */
 const MOTIF_SVG={
  'jawa-keraton':'<circle cx="50" cy="26" r="15"/><circle cx="73" cy="43" r="15"/><circle cx="64" cy="70" r="15"/><circle cx="36" cy="70" r="15"/><circle cx="27" cy="43" r="15"/><circle cx="50" cy="50" r="8" fill="#d9b45f"/>',
@@ -309,7 +390,18 @@ const MOTIF_SVG={
  'vintage-sage':'<path d="M50 96V48" stroke="currentColor" stroke-width="4"/><path d="M50 70C36 66 27 55 23 40c15 3 24 13 27 30ZM50 58c14-4 23-15 27-30-15 3-24 13-27 30Z"/><circle cx="50" cy="30" r="13"/><circle cx="50" cy="30" r="6" fill="#fffdf6"/>',
  'minimalist-luxury':'<path d="M28 96V50a22 22 0 0 1 44 0v46" fill="none" stroke="currentColor" stroke-width="3"/><path d="M39 96V56a11 11 0 0 1 22 0v40" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="34" r="3"/><path d="M16 96h68" stroke="currentColor" stroke-width="3"/>',
  'floral-navy':'<circle cx="50" cy="44" r="11"/><path d="M50 16c8 7 8 15 0 23-8-8-8-16 0-23ZM50 72c-8-7-8-15 0-23 8 8 8 16 0 23ZM22 44c7-8 15-8 23 0-8 8-16 8-23 0ZM78 44c-7 8-15 8-23 0 8-8 16-8 23 0Z"/><path d="M50 84v14M50 90c-10-1-17-7-20-16M50 94c10-1 17-7 20-16" stroke="currentColor" stroke-width="4" fill="none"/>',
- 'tropis-pantai':'<path d="M52 92c-2-28 1-50 11-69" stroke="#8a5a2b" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M63 23C47 7 27 2 8 7M63 23c-4-21-18-33-35-38M63 23c11-17 28-25 45-24M63 23c17-9 33-9 46-2" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M6 94c12-8 24-8 36 0s24 8 36 0" stroke="#2e9db8" stroke-width="6" fill="none" stroke-linecap="round"/>'};
+ 'tropis-pantai':'<path d="M52 92c-2-28 1-50 11-69" stroke="#8a5a2b" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M63 23C47 7 27 2 8 7M63 23c-4-21-18-33-35-38M63 23c11-17 28-25 45-24M63 23c17-9 33-9 46-2" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M6 94c12-8 24-8 36 0s24 8 36 0" stroke="#2e9db8" stroke-width="6" fill="none" stroke-linecap="round"/>',
+ 'banjar-sasirangan':'<path d="M50 4 78 46H22Z"/><path d="M50 22 66 46H34Z" fill="#f3e2ae"/><path d="M30 46v28M70 46v28M26 74h48" stroke="currentColor" stroke-width="5"/><path d="M8 90c14-9 28-9 42 0s28 9 42 0" stroke="#c9971f" stroke-width="5" fill="none" stroke-linecap="round"/>',
+ 'banten-baduy':'<path d="M24 40 50 20l26 20"/><path d="M32 40v24M68 40v24M32 64h36" stroke="currentColor" stroke-width="5"/><path d="M8 86c14-12 28-17 42-17s28 5 42 17" stroke="#8a7a5a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M20 86V74M50 69v-6M80 86V74" stroke="#8a7a5a" stroke-width="4"/>',
+ 'cirebon-mega-mendung':'<path d="M18 72c-8-12 2-26 14-24-2-12 10-21 21-16 9-8 24-3 26 7 11 1 17 13 10 22-6 8-17 7-23 2-8 6-21 5-27-2-7 5-16 3-21-6Z"/><path d="M34 72c5-7 14-9 21-4 6-5 16-4 21 2" stroke="#e8f2fc" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M14 90h72" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
+ 'manado-bunaken':'<path d="M50 10l30 40H20Z"/><path d="M50 10l10 16H40Z" fill="#e6f7f2"/><path d="M6 70c13-9 26-9 39 0s26 9 39 0 12-6 14-4M6 88c13-9 26-9 39 0s26 9 39 0 12-6 14-4" stroke="#2e9db8" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="80" cy="20" r="6" fill="#d96a4a"/>',
+ 'ambon-pala':'<path d="M50 94V56" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M50 68C36 64 27 54 24 40c14 3 23 12 26 28ZM50 58c14-4 23-14 26-28-14 3-23 12-26 28Z"/><circle cx="50" cy="34" r="15"/><path d="M50 19c7 8 7 22 0 30-7-8-7-22 0-30Z" fill="#b03a2e"/><circle cx="50" cy="34" r="4" fill="#f7ecd2"/>',
+ 'ntt-tenun':'<path d="M10 24h80M10 44h80M10 64h80" stroke="currentColor" stroke-width="5"/><path d="M26 24l12 20-12 20M50 24l12 20-12 20M74 24l12 20-12 20" stroke="#e8a13c" stroke-width="4" fill="none"/><path d="M50 4l9 14H41Z"/><path d="M18 84c22 9 42 9 64 0" stroke="currentColor" stroke-width="4" fill="none"/>',
+ 'kalimantan-melayu':'<path d="M43 94V38M57 94V38" stroke="currentColor" stroke-width="5"/><path d="M36 38h28M40 27h20" stroke="currentColor" stroke-width="5"/><circle cx="50" cy="15" r="10" fill="none" stroke="#c9971f" stroke-width="4"/><path d="M50 5v20M40 15h20" stroke="#c9971f" stroke-width="3"/><path d="M6 96c13-8 26-8 39 0s26 8 39 0" stroke="#2e9db8" stroke-width="5" fill="none" stroke-linecap="round"/>',
+ 'sunda-klasik':'<path d="M16 28h68" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M28 28v46M42 28v56M56 28v46M70 28v56" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M21 74h14M35 84h14M49 74h14M63 84h14" stroke="#a87c4f" stroke-width="5" stroke-linecap="round"/>',
+ 'maroon-gold-luxury':'<path d="M26 54l-7-26 17 12L50 14l14 26 17-12-7 26Z"/><path d="M26 66h48" stroke="currentColor" stroke-width="5"/><circle cx="50" cy="44" r="5" fill="#7a1f2e"/><path d="M22 84c18 9 38 9 56 0M18 72c4 12 11 21 21 26M82 72c-4 12-11 21-21 26" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ 'sage-botanical':'<path d="M50 96V26" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="36" cy="38" r="11"/><circle cx="64" cy="38" r="11"/><circle cx="33" cy="62" r="9"/><circle cx="67" cy="62" r="9"/><circle cx="50" cy="18" r="10"/><path d="M36 38l14 9M64 38L50 47M33 62l17 5M67 62l-17 5" stroke="currentColor" stroke-width="3"/>'
+};
 function motifPembuka(slug){
   const isi=MOTIF_SVG[slug];if(!isi)return '';
   const svg=`<svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">${isi}</svg>`;
@@ -381,7 +473,17 @@ const ISI_TEMA={
 'palembang-songket':{buka:'Selamat datang di Bumi Sriwijaya. Semewah songket emas, kami mengundang Bapak/Ibu merayakan hari istimewa kami.',ayat:'Ayat Suci',profil:'Salam dari Palembang',hitung:'Menanti Hari Istimewa',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Benang Emas',galeriJ:'Galeri Songket Emas',galeriK:'Kenangan seindah benang emas yang ditenun jadi songket.',dress:'Dresscode tamu: busana sopan nuansa merah songket & emas',amplop:'Doa restu Bapak/Ibu adalah pusaka terindah. Bila berkenan:',tutup:'Terima kasih banyak atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu pertama kali, keanggunannya seperti songket emas.'],['Semakin Dekat','Saling mengenal keluarga dan menjaga rasa dengan hormat.'],['Melamar','Pinangan disampaikan menurut adat, diterima penuh sukacita.'],['Hari Istimewa','Kini kami melangkah ke pelaminan. Mohon doa restu.']]},
 'vintage-sage':{buka:'Selamat datang. Dalam nuansa sage dan kertas tua, kami mengundang Bapak/Ibu merayakan cinta yang tumbuh perlahan.',ayat:'Ayat Suci',profil:'Dengan Penuh Syukur',hitung:'Menanti Hari Kami',acara:'Waktu & Tempat',rsvp:'Konfirmasi Kehadiran',protokol:'Catatan untuk Tamu',ceritaJ:'Cerita Lama yang Baru',galeriJ:'Galeri Sage',galeriK:'Bingkai-bingkai lembut seperti foto lama yang disimpan rapi.',dress:'Dresscode tamu: sage, krem & cokelat pudar',amplop:'Kehadiran dan doa Bapak/Ibu adalah hadiah terindah. Bila berkenan:',tutup:'Terima kasih sudah meluangkan waktu untuk kami.',cerita:[['Bertemu','Pertemuan sederhana yang terasa hangat sejak awal.'],['Tumbuh Perlahan','Saling mengenal, saling menjaga, dengan restu keluarga.'],['Lamaran','Niat baik disampaikan dengan tenang, diterima dengan haru.'],['Menikah','Kini kami melangkah bersama. Mohon doa restu.']]},
 'minimalist-luxury':{buka:'Selamat datang. Sebuah perayaan tenang dan mewah, untuk orang-orang terdekat kami.',ayat:'Ayat Suci',profil:'Mempelai',hitung:'Save The Date',acara:'Waktu & Tempat',rsvp:'Konfirmasi Kehadiran',protokol:'Catatan untuk Tamu',ceritaJ:'Cerita Kami',galeriJ:'Galeri Kami',galeriK:'Bingkai-bingkai bersih perjalanan kami, tanpa banyak hiasan.',dress:'Dresscode tamu: putih ivory, emas & netral',amplop:'Tanpa mengurangi rasa hormat, tanda kasih dapat disampaikan melalui:',tutup:'Terima kasih atas kehadiran dan doa restunya.',cerita:[['Bertemu','Satu pertemuan. Satu percakapan. Berlanjut.'],['Semakin Dekat','Saling mengenal. Keluarga ikut mendoakan.'],['Lamaran','Niat baik disampaikan. Diterima dengan haru.'],['Menikah','Kami melangkah bersama. Mohon doa restu.']]},
-'floral-navy':{buka:'Selamat datang. Di taman navy dan blush, kami mengundang Bapak/Ibu merayakan hari paling romantis kami.',ayat:'Ayat Suci',profil:'Dengan Sepenuh Hati',hitung:'Menanti Hari Impian',acara:'Rangkaian Acara',rsvp:'Tulis Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Delphinium Biru',galeriJ:'Galeri Navy Blush',galeriK:'Potret romantis dalam navy pekat dan blush lembut.',dress:'Dresscode tamu: navy, blush & emas lembut',amplop:'Doa Anda adalah hadiah terindah. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih sudah menjadi bagian dari hari impian kami.',cerita:[['Awal Kisah','Bertemu tanpa diduga, seperti bunga yang mekar tepat waktu.'],['Semakin Dekat','Saling mengenal, saling jatuh cinta, saling menjaga.'],['Lamaran','Sebuah pertanyaan sederhana dengan jawaban seumur hidup: iya.'],['Selamanya','Kini kisah kami memasuki bab selamanya. Mohon doa restu.']]}
+'floral-navy':{buka:'Selamat datang. Di taman navy dan blush, kami mengundang Bapak/Ibu merayakan hari paling romantis kami.',ayat:'Ayat Suci',profil:'Dengan Sepenuh Hati',hitung:'Menanti Hari Impian',acara:'Rangkaian Acara',rsvp:'Tulis Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Delphinium Biru',galeriJ:'Galeri Navy Blush',galeriK:'Potret romantis dalam navy pekat dan blush lembut.',dress:'Dresscode tamu: navy, blush & emas lembut',amplop:'Doa Anda adalah hadiah terindah. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih sudah menjadi bagian dari hari impian kami.',cerita:[['Awal Kisah','Bertemu tanpa diduga, seperti bunga yang mekar tepat waktu.'],['Semakin Dekat','Saling mengenal, saling jatuh cinta, saling menjaga.'],['Lamaran','Sebuah pertanyaan sederhana dengan jawaban seumur hidup: iya.'],['Selamanya','Kini kisah kami memasuki bab selamanya. Mohon doa restu.']]},
+'banjar-sasirangan':{buka:'Selamat datang, dangsanak sabarataan. Di tepian Sungai Martapura, kami mengundang Bapak/Ibu menyaksikan janji suci kami.',ayat:'Ayat Suci',profil:'Salam dari Tanah Banjar',hitung:'Menanti Hari Bahagia',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah di Tepi Martapura',galeriJ:'Galeri Sasirangan Emas',galeriK:'Kenangan sekuning kain sasirangan dan sehangat pasar terapung di pagi hari.',dress:'Dresscode tamu: busana sopan nuansa kuning emas & cokelat',amplop:'Doa restu Bapak/Ibu adalah berkah terbesar. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih banyak atas kehadiran dan doanya. Semoga berkah untuk kita semua.',cerita:[['Bertemu Pertama','Pertama bertemu, tutur katanya lembut seperti arus Martapura di pagi hari.'],['Semakin Dekat','Saling mengenal keluarga, saling menjaga rasa dengan penuh hormat.'],['Melamar','Pinangan disampaikan dengan adat dan doa, diterima keluarga dengan haru.'],['Hari Bahagia','Kini kami melangkah ke pelaminan. Mohon doa restu Bapak/Ibu.']]},
+'banten-baduy':{buka:'Wilujeng sumping. Dalam kesederhanaan alam Baduy, kami mengundang Bapak/Ibu merayakan janji suci kami dengan apa adanya.',ayat:'Ayat Suci',profil:'Salam dari Tanah Baduy',hitung:'Menanti Hari Sederhana',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah di Jembatan Bambu',galeriJ:'Galeri Alam Baduy',galeriK:'Potret sesederhana tenun Baduy dan setenang hutan yang dijaga turun-temurun.',dress:'Dresscode tamu: busana sopan nuansa putih, hitam & krem alam',amplop:'Kehadiran dan doa Bapak/Ibu sudah lebih dari cukup. Bila berkenan memberi tanda kasih:',tutup:'Hatur nuhun atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu dalam kegiatan sosial, kesederhanaannya membuat hati tenang.'],['Saling Menjaga','Belajar hidup selaras, saling menghormati, dan menjaga rasa.'],['Lamaran','Niat baik disampaikan di hadapan keluarga dengan penuh hormat.'],['Janji Suci','Kini kami mengikat janji seumur hidup. Mohon doa restu.']]},
+'cirebon-mega-mendung':{buka:'Sugeng rawuh. Seperti mega mendung yang menaungi dengan sabar, kami mengundang Bapak/Ibu menyaksikan hari bahagia kami.',ayat:'Ayat Suci',profil:'Salam dari Kota Udang',hitung:'Menanti Hari Teduh',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah di Bawah Mega Mendung',galeriJ:'Galeri Mega Mendung',galeriK:'Kenangan sebiru mega mendung dan seteduh hati yang sabar menunggu.',dress:'Dresscode tamu: busana sopan nuansa biru mega mendung & putih',amplop:'Doa restu Bapak/Ibu adalah keteduhan bagi kami. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih banyak atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu pertama kali, ketenangannya seperti langit Cirebon selepas hujan.'],['Semakin Dekat','Saling mengenal keluarga dan menjaga rasa dengan sabar.'],['Melamar','Pinangan disampaikan dengan hormat, diterima keluarga penuh sukacita.'],['Hari Teduh','Kini kami melangkah bersama. Mohon doa restu Bapak/Ibu.']]},
+'manado-bunaken':{buka:'Selamat datang, torang samua. Sejernih laut Bunaken, kami mengundang Bapak/Ibu merayakan hari bahagia kami.',ayat:'Ayat Suci',profil:'Salam dari Tanah Minahasa',hitung:'Menanti Hari Bahagia',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah di Laut Bunaken',galeriJ:'Galeri Bunaken',galeriK:'Potret sejernih air Bunaken dan seceria sambutan orang Manado.',dress:'Dresscode tamu: busana sopan nuansa biru laut, putih & koral',amplop:'Kehadiran dan doa Bapak/Ibu sangat berarti bagi torang. Bila berkenan:',tutup:'Terima kasih banyak atas kehadiran dan doanya. Tuhan memberkati.',cerita:[['Pertemuang Pertama','Bertemu tanpa sengaja, senyumnya secerah pagi di Manado.'],['Semakin Dekat','Saling mengenal keluarga, saling mendukung dalam suka dan duka.'],['Melamar','Niat baik disampaikan di hadapan keluarga, diterima dengan sukacita.'],['Hari Bahagia','Kini torang melangkah bersama. Mohon doa restu.']]},
+'ambon-pala':{buka:'Selamat datang, basudara samua. Seharum pala dan cengkeh, kami mengundang Bapak/Ibu merayakan cinta kami di tanah Maluku.',ayat:'Ayat Suci',profil:'Salam dari Tanah Ambon',hitung:'Menanti Hari Bahagia',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Pala dan Cengkeh',galeriJ:'Galeri Teluk Ambon',galeriK:'Kenangan seharum rempah Banda dan seindah senja di Teluk Ambon.',dress:'Dresscode tamu: busana sopan nuansa hijau pala, merah & krem',amplop:'Doa basudara samua adalah kekuatan bagi kami. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih banyak atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu pertama kali, kehangatannya seperti sambutan basudara di Ambon.'],['Semakin Dekat','Saling mengenal keluarga dan budaya dengan penuh hormat.'],['Melamar','Pinangan diterima keluarga dengan sukacita dan doa.'],['Hari Bahagia','Kini kami melangkah bersama. Mohon doa restu.']]},
+'ntt-tenun':{buka:'Selamat datang. Sekuat tenun ikat yang ditenun benang demi benang, cinta kami pun terjalin dan siap dirayakan.',ayat:'Ayat Suci',profil:'Salam dari Nusa Tenggara',hitung:'Menanti Hari Bahagia',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Sehelai Tenun Ikat',galeriJ:'Galeri Tenun Ikat',galeriK:'Potret sekuat motif tenun ikat dan seluas savana Nusa Tenggara.',dress:'Dresscode tamu: busana sopan nuansa merah bata, cokelat tanah & krem',amplop:'Doa restu Bapak/Ibu adalah benang penguat kami. Bila berkenan:',tutup:'Terima kasih banyak atas kehadiran dan doa restunya.',cerita:[['Pertemuan Pertama','Bertemu dalam kegiatan sosial, keteguhannya berkesan di hati.'],['Terjalin Perlahan','Benang demi benang, rasa itu terjalin menjadi kain yang kuat.'],['Melamar','Niat baik disampaikan di hadapan keluarga dengan penuh hormat.'],['Hari Bahagia','Kini kami melangkah bersama. Mohon doa restu.']]},
+'kalimantan-melayu':{buka:'Assalamu’alaikum warahmatullahi wabarakatuh. Sepanjang Sungai Kapuas mengalir, sejauh itu pula doa kami untuk Bapak/Ibu yang berkenan hadir.',ayat:'Ayat Suci Al-Qur’an',profil:'Assalamu’alaikum Wr. Wb.',hitung:'Menuju Hari Akad',acara:'Rangkaian Acara',rsvp:'Ucapan & Doa',protokol:'Adab Tamu',ceritaJ:'Kisah di Sungai Kapuas',galeriJ:'Galeri Khatulistiwa',galeriK:'Kenangan seanggun adat Melayu dan setegak Tugu Khatulistiwa.',dress:'Dresscode tamu: busana muslim sopan nuansa hijau Melayu & emas',amplop:'Jazakumullah khairan atas doanya. Bila berkenan memberi tanda kasih:',tutup:'Semoga Allah memberkahi kehadiran Bapak/Ibu. Wassalamu’alaikum Wr. Wb.',cerita:[['Ta’aruf','Diperkenalkan melalui keluarga dengan cara yang baik dan terjaga.'],['Khitbah','Setelah istikharah, niat baik diterima dengan penuh syukur.'],['Persiapan','Menyiapkan akad sambil memohon kemudahan dari Allah SWT.'],['Menuju Akad','Kini kami melangkah ke gerbang halal. Mohon doa restu.']]},
+'sunda-klasik':{buka:'Wilujeng sumping. Selembut bunyi angklung di sore hari, kami mengundang Bapak/Ibu menyaksikan janji suci kami.',ayat:'Ayat Suci',profil:'Salam Sunda Klasik',hitung:'Ngitung Poe Bahagia',acara:'Runtuyan Acara',rsvp:'Kintun Ucapan',protokol:'Tata Titi Tamu',ceritaJ:'Kisah Bunyi Angklung',galeriJ:'Galeri Bambu Klasik',galeriK:'Momen seklasik kebaya Sunda dan sehangat bunyi angklung.',dress:'Dresscode tamu: busana sopan nuansa krem, cokelat bambu & putih',amplop:'Kanyaah ti Bapak/Ibu mangrupi kado pangsaena. Upami kersa masihan tanda asih:',tutup:'Hatur nuhun kana kasumpingan sareng doana.',cerita:[['Patepang Kahiji','Bertemu pertama kali, tutur katanya halus dan menenangkan.'],['Mimiti Deukeut','Saling berkabar, saling menjaga, sampai keluarga ikut mendoakan.'],['Ngalamar','Lamaran disampaikan dengan lembut, diterima dengan haru.'],['Nuju Ka Halal','Ayeuna urang ngalengkah ka jenjang pernikahan. Nyuhunkeun piduana.']]},
+'maroon-gold-luxury':{buka:'Selamat malam. Di bawah cahaya emas dan balutan marun, kami mengundang Anda merayakan malam paling mewah kami.',ayat:'Ayat Suci',profil:'Dengan Segala Hormat',hitung:'Menuju Malam Istimewa',acara:'Rangkaian Acara',rsvp:'Konfirmasi & Ucapan',protokol:'Etiket Tamu',ceritaJ:'Kisah di Ballroom Marun',galeriJ:'Galeri Maroon Gold',galeriK:'Potret semewah marun dan emas di bawah lampu ballroom.',dress:'Dresscode tamu: formal marun, hitam & emas',amplop:'Kehadiran Anda adalah kehormatan bagi kami. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih telah menjadi bagian dari malam istimewa kami.',cerita:[['Pertemuan Pertama','Bertemu tanpa sengaja, percakapan singkat yang tak terlupakan.'],['Semakin Dekat','Dari kekaguman menjadi keyakinan untuk melangkah bersama.'],['Lamaran','Sebuah cincin, sebuah pertanyaan, dan jawaban seumur hidup.'],['Menuju Pelaminan','Kini kami siap melangkah. Mohon doa restu Anda.']]},
+'sage-botanical':{buka:'Selamat datang di taman kami. Seperti daun sage yang tumbuh segar, cinta kami pun mekar dan siap dirayakan.',ayat:'Ayat Suci',profil:'Dengan Penuh Cinta',hitung:'Menanti Hari Mekar',acara:'Rangkaian Acara',rsvp:'Kirim Ucapan',protokol:'Etika Tamu',ceritaJ:'Kisah Daun Sage',galeriJ:'Galeri Sage Botanical',galeriK:'Momen-momen segar seperti pagi di taman penuh eucalyptus.',dress:'Dresscode tamu: sage, putih & hijau lembut',amplop:'Doa Anda adalah daun terindah untuk kami. Bila berkenan memberi tanda kasih:',tutup:'Terima kasih sudah ikut merayakan mekarnya hari bahagia kami.',cerita:[['Benih Pertemuan','Bertemu di acara bakti sosial, senyumnya membuat hari terasa segar.'],['Tumbuh Bersama','Saling menyiram dengan perhatian, saling menjaga dengan doa.'],['Lamaran','Lamaran diterima keluarga dengan haru dan sukacita.'],['Mekar Bersama','Kini kami memanen janji suci. Mohon doa restunya.']]}
 };
 function terapkanIsiTema(t){
   const isi=ISI_TEMA[t.slug];if(!isi)return;

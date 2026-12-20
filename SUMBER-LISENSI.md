@@ -142,3 +142,29 @@ Musik 10 tema batch 3 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
 yang sudah ada (Canon in D, Gymnopedie No 1, Wholesome, Sincerely,
 Eternal Hope, Heartwarming, Bathed in the Light), diatur bergilir per
 tema; atribusi tampil di kredit penutup undangan.
+
+## Batch 4: 10 tema premium baru, total 42 (2026-12-20)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(bubungan tinggi, leuit Baduy, awan mega mendung, Bunaken, buah pala,
+tenun ikat, Tugu Khatulistiwa, angklung, mahkota laurel, eucalyptus).
+Foto hanya contoh demo; pesanan asli diganti foto pembeli.
+Detail sumber + catatan kejujuran: aset-src/batch4/SUMBER-A.md + SUMBER-B.md.
+- Banjar Sasirangan: Sandi Yudha https://www.pexels.com/photo/37875895/ + nourrie zein https://www.pexels.com/photo/41360509/
+- Banten Baduy: Tubagus Alief Leo https://www.pexels.com/photo/27037459/ + Rismaaaaaa Imas https://www.pexels.com/photo/37857727/
+- Cirebon Mega Mendung: iskandar zovanda https://www.pexels.com/photo/34723946/ + Mohammed Alim https://www.pexels.com/photo/34238962/
+- Manado Bunaken: giuseppe messina https://www.pexels.com/photo/4364773/ + Melda Ismail https://www.pexels.com/photo/3714537/
+- Ambon Pala: Galang Abdian https://www.pexels.com/photo/34173090/ + Art https://www.pexels.com/photo/35339664/
+- NTT Tenun Ikat: Sony Feo https://www.pexels.com/photo/traditional-attire-in-east-nusa-tenggara-34343872/ + Andreas Suwardy https://www.pexels.com/photo/traditional-handloom-weaving-with-red-thread-40524483/
+- Kalimantan Melayu: Fiqhy Firdaus https://www.pexels.com/photo/bride-and-groom-standing-side-by-side-10107559/ + Dee Onederer https://www.pexels.com/photo/man-walking-around-boats-stacked-on-shore-15917109/
+- Sunda Klasik: 9project est https://www.pexels.com/photo/traditional-indonesian-wedding-attire-with-floral-backdrop-32216085/ + Andreas Suwardy https://www.pexels.com/photo/young-man-playing-traditional-angklung-in-bamboo-grove-40646569/
+- Maroon Gold Luxury: Gökhan Yetimova https://www.pexels.com/photo/woman-in-red-dress-and-man-in-suit-15291705/ + Amar Preciado https://www.pexels.com/photo/a-table-set-up-with-red-roses-flower-arrangement-13045649/
+- Sage Botanical: Abdallah Mahmoud https://www.pexels.com/photo/elegant-outdoor-wedding-portrait-of-a-couple-32671360/ + Vie Studio https://www.pexels.com/photo/eucalyptus-leaves-in-close-up-shot-6168329/
+Musik 10 tema batch 4 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+(Canon in D, Gymnopedie No 1, Wholesome, Sincerely, Eternal Hope,
+Heartwarming, Bathed in the Light), diatur bergilir per tema; atribusi
+tampil di kredit penutup undangan.
+ATM ringvitation (rasa saja, desain original): palet disiplin sampai
+bawah, foto asli di semua tema, animasi scroll halus tidak clip/tumpang
+tindih, desktop berpanel rapi, tombol musik di dalam bingkai undangan.
