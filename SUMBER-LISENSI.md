@@ -20,3 +20,12 @@
 ## Aset generate sebelumnya
 - Foto mempelai fiktif, gunungan/batik/bunga versi awal (jawa-aset.js, jawa-aset2.js):
   generate original, digantikan sebagian oleh aset Canva di atas.
+
+## Tema Klasik LALA (adaptasi fitur MIT, kode sendiri)
+- Tema `klasik-lala` di premium.js mengadaptasi set fitur dewanakl/undangan
+  (MIT License, Copyright (c) 2023 dewana_kl, https://github.com/dewanakl/undangan)
+  dengan kode, desain, palet, dan branding LALA DIGITAL yang ditulis sendiri.
+  Tidak ada kode/aset repo tersebut yang disalin ke repo LALA. Atribusi ini
+  dicatat sebagai penghargaan dan kepatuhan lisensi MIT.
+- Foto mempelai hires tema Jawa: Canva generate-image akun bos,
+  https://www.canva.com/M/MAHeOF5tOgo (1664x2496), versi web 1080x1620.

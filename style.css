@@ -638,3 +638,55 @@ body.jawa-premium .penutup .kredit,body.jawa-premium .penutup .kredit a{color:#e
   body.jawa-premium .label-tema{left:auto;right:16px}
 }
 @media(prefers-reduced-motion:reduce){.kupu,.burung,.transisi-gunungan{display:none}.joglo-img{transform:none}}
+
+/* ===== Jawa Keraton: palet sempit, animasi & ornamen premium ===== */
+body.jawa-premium{--sogan:#3d2412;--sogan-tua:#1c0f05;--emas:#b98a2e;--emas-terang:#f3d98b;--krem:#fffaf0;--peach:#e8b48c;color:#4a3421}
+body.jawa-premium .blok p,body.jawa-premium .penutup p{line-height:1.85}
+body.jawa-premium .blok h2{color:var(--sogan)}
+body.jawa-premium .blok h2::after{content:"◆";display:block;font-size:10px;color:var(--emas);letter-spacing:0;margin-top:10px}
+body.jawa-premium .cover .bingkai{animation:kenBurns 26s ease-in-out infinite alternate}
+@keyframes kenBurns{from{background-position:center 14%}to{background-position:center 26%}}
+.percik{position:absolute;z-index:1;pointer-events:none;border-radius:50%;background:radial-gradient(circle,#fff3cf,rgba(243,217,139,0) 70%);opacity:0;animation:percik 4.5s ease-in-out infinite}
+@keyframes percik{0%,100%{opacity:0;transform:translateY(10px) scale(.6)}50%{opacity:.95;transform:translateY(-16px) scale(1.15)}}
+.kelopak{animation-name:jatuh,ayunKelopak}
+@keyframes ayunKelopak{0%,100%{margin-left:0}50%{margin-left:26px}}
+body.jawa-premium .gunungan-divider{animation:melayang 6s ease-in-out infinite,goyangHalus 9s ease-in-out infinite}
+body.jawa-premium .blok:nth-of-type(even) .gunungan-divider{animation-delay:-3s,-4s}
+@keyframes goyangHalus{0%,100%{rotate:-1.6deg}50%{rotate:1.6deg}}
+.bunga-sudut{animation:putarLambat 46s linear infinite}
+.bunga-sudut.kanan{animation-direction:reverse}
+@keyframes putarLambat{to{rotate:360deg}}
+.gunungan-profil{animation:melayang 6s ease-in-out infinite,goyangHalus 10s ease-in-out infinite}
+.bunga-profil{animation:putarLambat 52s linear infinite}
+.panel-bunga{animation:melayang 8s ease-in-out infinite,putarLambat 70s linear infinite}
+.panel-gunungan{animation:melayang 7s ease-in-out infinite,goyangHalus 11s ease-in-out infinite}
+body.jawa-premium .blok,body.jawa-premium .acara,body.jawa-premium .amplop{overflow:hidden}
+body.jawa-premium .blok::selection{background:var(--emas-terang)}
+.kilau-sapu{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 32%,rgba(243,217,139,.20) 48%,rgba(255,255,255,.34) 52%,transparent 68%);transform:translateX(-130%);z-index:1}
+body.jawa-premium .reveal.tampil .kilau-sapu{animation:sapuKilau 2.4s .35s ease both}
+@keyframes sapuKilau{to{transform:translateX(130%)}}
+body.jawa-premium .reveal>*{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.25,1)}
+body.jawa-premium .reveal:not(.tampil)>*{opacity:0;transform:translateY(26px)}
+body.jawa-premium .reveal.tampil>*:nth-child(2){transition-delay:.12s}
+body.jawa-premium .reveal.tampil>*:nth-child(3){transition-delay:.24s}
+body.jawa-premium .reveal.tampil>*:nth-child(4){transition-delay:.36s}
+body.jawa-premium .reveal.tampil>*:nth-child(5){transition-delay:.48s}
+.sudut-ornamen{position:absolute;color:var(--emas);font-size:20px;line-height:1;z-index:2;pointer-events:none}
+.sudut-ornamen.ka{top:12px;right:16px;transform:scaleX(-1)}
+.sudut-ornamen.kb{bottom:12px;left:16px;transform:scaleY(-1)}
+body.jawa-premium .hitung div{animation:melayang 5.5s ease-in-out infinite}
+body.jawa-premium .hitung div:nth-child(2){animation-delay:-1.4s}
+body.jawa-premium .hitung div:nth-child(3){animation-delay:-2.8s}
+body.jawa-premium .hitung div:nth-child(4){animation-delay:-4.2s}
+body.jawa-premium .galeri button{transition:transform .65s cubic-bezier(.2,.8,.25,1),box-shadow .65s ease;will-change:transform}
+body.jawa-premium .galeri button:hover{transform:scale(1.045) rotate(-.5deg);box-shadow:0 26px 52px rgba(61,36,18,.4)}
+body.jawa-premium #btnBuka{position:relative;overflow:hidden}
+body.jawa-premium #btnBuka::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,243,207,.45) 50%,transparent 70%);transform:translateX(-130%);animation:sapuKilau 3.2s ease-in-out infinite}
+.kupu{animation:terbang 8s ease-in-out infinite,kepak .55s ease-in-out infinite alternate}
+@keyframes kepak{from{scale:1 1}to{scale:.82 1.08}}
+.segel-lala{width:104px;height:104px;margin:22px auto 6px;position:relative;opacity:.92}
+.segel-lala svg{width:100%;height:100%;animation:putarLambat 34s linear infinite}
+.segel-lala .inti{position:absolute;inset:0;display:grid;place-items:center;font-family:'Pinyon Script',cursive;font-size:34px;color:var(--emas-terang);text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.panel-kiri .segel-lala{width:88px;height:88px}
+body.jawa-premium .penutup .script{filter:drop-shadow(0 4px 14px rgba(0,0,0,.65))}
+@media(prefers-reduced-motion:reduce){.percik,.kilau-sapu{display:none}body.jawa-premium .reveal:not(.tampil)>*{opacity:1;transform:none}}
