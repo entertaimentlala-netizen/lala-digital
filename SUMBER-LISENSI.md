@@ -102,3 +102,21 @@ Foto hanya contoh demo; pesanan asli diganti foto pembeli.
 - Loop mulus 21-32 detik, MP3 80 kbps base64 di musik-<slug>.js
   (273-418 KB), dimuat hanya saat undangan dibuka. Nama lagu tidak
   ditampilkan di undangan; katalog judul internal di KATALOG-MUSIK-INTERNAL.md.
+
+## Tema Minimalis Cokelat Premium + ATM referensi (2026-12-20)
+Tema ke-22, desain original NALA DIGITAL (rasa minimalis cokelat tua/krem:
+palet sempit, ruang napas, ornamen menembus tepi panel, panel selang
+terang-gelap, galeri coverflow 3D, kalender mini tanda hati, timeline
+jadwal, kotak kado tap-to-open, tombol musik equalizer — diterapkan ke
+semua tema premium; tidak menyalin desain/teks/aset situs referensi).
+- Foto: Ba Tik — https://www.pexels.com/photo/woman-and-man-in-brown-sheer-fabric-3754272/ (lisensi Pexels)
+- Ilustrasi pembuka: SAN Wedding — https://www.pexels.com/photo/man-in-beige-suit-sitting-beside-woman-in-white-wedding-dress-5544662/ (lisensi Pexels)
+- Ornamen: SVG original digambar sendiri.
+
+## Musik instrumental asli lisensi bebas (2026-12-20, ganti sintesis)
+Musik tema + pustaka 7 lagu teratas: Kevin MacLeod (incompetech.com),
+lisensi Creative Commons By Attribution 4.0
+(http://creativecommons.org/licenses/by/4.0/). Atribusi kecil ditampilkan
+di kredit penutup undangan; katalog lengkap internal di
+KATALOG-MUSIK-INTERNAL.md (tidak ikut dipush). Segmen 45 detik dipotong,
+dinormalisasi, fade in/out untuk loop undangan.

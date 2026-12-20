@@ -174,7 +174,7 @@ function gambar(){
     '',
     `Pratinjau desain saya: ${tautanPratinjau}`
   ].join('\n');
-  $('btnPesanWa').href=`https://wa.me/6285136947971?text=${encodeURIComponent(pesan)}`;
+  $('btnPesanWa').href=window.linkWaForm?window.linkWaForm({paket:'Premium Rp49.000',tema:'Studio Bebas Desain — '+nama+' ('+kode+')',catatan:pesan}):`https://wa.me/6285136947971?text=${encodeURIComponent(pesan)}`;
   $('btnSalinKode').onclick=e=>salin(kode,e.currentTarget);
   $('btnSalinRincian').onclick=e=>salin(pesan,e.currentTarget);
 }

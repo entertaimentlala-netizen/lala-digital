@@ -22,10 +22,11 @@ if($('cover')){
   /* Musik khas tiap tema premium: file musik-<slug>.js dimuat HANYA saat
      undangan dibuka (lazy), lalu diputar loop. Nama lagu tidak ditampilkan
      di undangan — katalognya internal (KATALOG-MUSIK-INTERNAL.md). */
-  const SLUG_MUSIK=['jawa-keraton','sunda-priangan','minang-gonjong','bali-pura','elegan-noir','floral-peony','islami-zamrud','rustic-bohemian','minimalis-editorial','romantis-blush','klasik-nala','betawi-ondel','bugis-makassar','dayak-enggang','papua-cenderawasih','tionghoa-peranakan','arab-melayu','korea-pastel','jepang-sakura','eropa-klasik','tropis-pantai'];
+  const SLUG_MUSIK=['jawa-keraton','sunda-priangan','minang-gonjong','bali-pura','elegan-noir','floral-peony','islami-zamrud','rustic-bohemian','minimalis-editorial','romantis-blush','klasik-nala','betawi-ondel','bugis-makassar','dayak-enggang','papua-cenderawasih','tionghoa-peranakan','arab-melayu','korea-pastel','jepang-sakura','eropa-klasik','tropis-pantai','minimalis-cokelat'];
+  const JUDUL_MUSIK={'jawa-keraton':'Virtutes Instrumenti','sunda-priangan':'Ripples','minang-gonjong':'Folk Round','bali-pura':'Blue Feather','elegan-noir':'Smooth Lovin','floral-peony':'Dreamer','islami-zamrud':'Desert City','rustic-bohemian':'Autumn Day','minimalis-editorial':'Meditation Impromptu 01','romantis-blush':'In Your Arms','klasik-nala':'Prelude in C - BWV 846','betawi-ondel':'Merry Go Slower','bugis-makassar':'At The Shore','dayak-enggang':'Moorland','papua-cenderawasih':'Night of the Owl','tionghoa-peranakan':'Shenyang','arab-melayu':'Dhaka','korea-pastel':'Plucky Daisy','jepang-sakura':'Senbazuru','eropa-klasik':'Frost Waltz','tropis-pantai':'Easy Lemon','minimalis-cokelat':'Gymnopedie No 3'};
   let musikNyala=false,audioEl=null,musikDimuat=false;
   function ikonMusik(){
-    $('btnMusik').textContent=musikNyala?'🎵':'🔇';
+    $('btnMusik').innerHTML=musikNyala?'<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>':'<span class="eq-mati" aria-hidden="true">🔇</span>';
     $('btnMusik').classList.toggle('putar',musikNyala);
     $('btnMusik').setAttribute('aria-label',musikNyala?'Matikan musik':'Nyalakan musik');
   }
@@ -33,7 +34,7 @@ if($('cover')){
     if(musikDimuat){cb(audioEl);return;}
     musikDimuat=true;
     const slug=SLUG_MUSIK.includes(q.get('tema'))?q.get('tema'):'klasik-nala';
-    $('btnMusik').textContent='⏳';
+    $('btnMusik').innerHTML='<span class="eq-mati" aria-hidden="true">⏳</span>';
     const sc=document.createElement('script');sc.src='musik-'+slug+'.js';
     sc.onload=()=>{
       if(window.MUSIK_DATA&&window.MUSIK_DATA.src){
@@ -66,6 +67,12 @@ if($('cover')){
     window.scrollTo(0,0);
     document.querySelectorAll('#isi .reveal').forEach(el=>pengamat.observe(el));
     musik(true);
+    const kredit=document.querySelector('.penutup .kredit');
+    const slugMusik=SLUG_MUSIK.includes(q.get('tema'))?q.get('tema'):'klasik-nala';
+    if(kredit&&JUDUL_MUSIK[slugMusik]&&!kredit.dataset.musik){
+      kredit.dataset.musik='1';
+      kredit.insertAdjacentHTML('beforeend','<br><small style="opacity:.75;font-size:10.5px">Musik: “'+JUDUL_MUSIK[slugMusik]+'” Kevin MacLeod (incompetech.com), lisensi CC BY 4.0</small>');
+    }
     };
     if(window.__transisiJawa)window.__transisiJawa(bukaIsi);else bukaIsi();
   });

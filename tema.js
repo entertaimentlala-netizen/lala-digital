@@ -1,4 +1,88 @@
 'use strict';
+/* ===== FORM PESAN WHATSAPP NALA DIGITAL =====
+   Semua tombol pesan WA membuka chat ke 6285136947971 dengan teks
+   form isian lengkap, pelanggan tinggal mengisi lalu kirim. */
+window.NOMOR_WA_NALA='6285136947971';
+window.formPesanWa=function(pilihan){
+  pilihan=pilihan||{};
+  const baris=[
+    'Halo NALA DIGITAL, saya mau pesan undangan digital. Berikut data saya, saya isi lengkap ya:',
+    '',
+    '— PILIHAN UNDANGAN —',
+    'Tema: '+(pilihan.tema||''),
+    'Paket (Promo Rp15.000 / Normal Rp25.000 / Premium Rp49.000): '+(pilihan.paket||''),
+    'Lagu pilihan (lagu tema / pustaka 1-7 / lagu sendiri): ',
+    'Warna / permintaan khusus: ',
+    '',
+    '— MEMPELAI PRIA —',
+    'Nama panggilan: ',
+    'Nama lengkap + gelar: ',
+    'Anak ke- dari Bapak: ',
+    'dan Ibu: ',
+    'Alamat / kota asal: ',
+    'Instagram: ',
+    '',
+    '— MEMPELAI WANITA —',
+    'Nama panggilan: ',
+    'Nama lengkap + gelar: ',
+    'Anak ke- dari Bapak: ',
+    'dan Ibu: ',
+    'Alamat / kota asal: ',
+    'Instagram: ',
+    '',
+    '— ACARA —',
+    'Akad — hari/tanggal: ',
+    'Akad — jam: ',
+    'Akad — tempat & alamat lengkap: ',
+    'Akad — link Google Maps: ',
+    'Resepsi — hari/tanggal: ',
+    'Resepsi — jam: ',
+    'Resepsi — tempat & alamat lengkap: ',
+    'Resepsi — link Google Maps: ',
+    'Dresscode tamu (kalau ada): ',
+    '',
+    '— ISI UNDANGAN —',
+    'Ayat / kutipan pilihan (kalau ada): ',
+    'Cerita cinta singkat (kalau mau ditampilkan): ',
+    'Foto: saya kirim menyusul di chat ini (foto sampul + galeri)',
+    'Amplop digital — bank/e-wallet, nomor, atas nama: ',
+    'Alamat kirim kado (kalau mau ditampilkan): ',
+    'Nama tamu contoh untuk link undangan: ',
+    '',
+    '— KONTAK PEMESAN —',
+    'Nama pemesan: ',
+    'Nomor WA aktif: ',
+    'Catatan lain: ',
+    '',
+    'Terima kasih, ditunggu info pembayaran dan prosesnya ya.'
+  ];
+  if(pilihan.catatan)baris.splice(2,0,pilihan.catatan,'');
+  return baris.join('\n');
+};
+window.linkWaForm=function(pilihan){
+  return 'https://wa.me/'+window.NOMOR_WA_NALA+'?text='+encodeURIComponent(window.formPesanWa(pilihan));
+};
+/* ubah semua tombol WA statis jadi form, paket/tema terdeteksi dari teks lama */
+if(typeof document!=='undefined'){
+  const ubahTombolWa=()=>{
+    document.querySelectorAll('a[href*="wa.me/6285136947971"]').forEach(a=>{
+      if(a.dataset.formWa)return;a.dataset.formWa='1';
+      let teksLama='';
+      try{teksLama=new URL(a.href).searchParams.get('text')||'';}catch(e){}
+      const paket=/Promo/i.test(teksLama)?'Promo Rp15.000':/Normal/i.test(teksLama)?'Normal Rp25.000':/Premium/i.test(teksLama)?'Premium Rp49.000':'';
+      const temaMatch=teksLama.match(/tema premium (.+)$/i);
+      a.href=window.linkWaForm({paket:paket,tema:temaMatch?temaMatch[1]:''});
+    });
+  };
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ubahTombolWa);
+  else ubahTombolWa();
+  /* tombol yang dibuat belakangan (galeri tema dll) ikut diubah saat diklik */
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href*="wa.me/6285136947971"]');
+    if(a&&!a.dataset.formWa)ubahTombolWa();
+  },true);
+}
+
 /* ============================================================
    NALA DIGITAL — Mesin Tema Premium
    Bukan tema ngasal: setiap tema adalah kombinasi terkurasi dari
@@ -275,7 +359,7 @@ function terapkanPalet(p,t,labelHtml,pesanWa){
   if(label){
     label.hidden=false;
     label.innerHTML=`${labelHtml} · `+
-      `<a target="_blank" rel="noopener" href="https://wa.me/6285136947971?text=${encodeURIComponent(pesanWa)}">Pesan desain ini</a>`;
+      `<a target="_blank" rel="noopener" href="${window.linkWaForm?window.linkWaForm({paket:'Premium Rp49.000',tema:t.nama+' ('+t.kode+')',catatan:pesanWa}):'https://wa.me/6285136947971?text='+encodeURIComponent(pesanWa)}">Pesan desain ini</a>`;
   }
   document.title=`Undangan Rizki & Ayu — Tema ${t.nama} (${t.kode}) | NALA DIGITAL`;
   window.__temaCustom=t;

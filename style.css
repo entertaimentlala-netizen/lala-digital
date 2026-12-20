@@ -1725,3 +1725,91 @@ body[data-premium="korea-pastel"] .galeri button,body[data-premium="romantis-blu
 body[data-premium="jepang-sakura"] .galeri button{filter:brightness(1.05) hue-rotate(-6deg)}
 body[data-premium="eropa-klasik"] .galeri button,body[data-premium="klasik-nala"] .galeri button{filter:sepia(.16) contrast(1.03)}
 @media(prefers-reduced-motion:reduce){.nav-kembali a{transition:none}body[data-gaya="panggung-betawi"] .blok{transform:none}}
+
+/* ============================================================
+   ATM REFERENSI PREMIUM (desain original) — semua tema premium
+   palet sempit, ruang napas, ornamen menembus tepi panel,
+   panel selang terang-gelap, coverflow 3D, kalender hati,
+   timeline jadwal, kotak kado, tombol musik equalizer.
+   ============================================================ */
+body.premium .isi-undangan{padding-left:22px;padding-right:22px}
+body.tema-aset .blok,body.tema-aset .penutup,body.jawa-premium .blok,body.jawa-premium .penutup{margin:44px 0;padding:74px 30px 56px;overflow:visible}
+body.premium .blok p{max-width:46ch;margin-left:auto;margin-right:auto;line-height:1.9}
+body.premium .blok .keterangan-bagian{max-width:44ch;margin-left:auto;margin-right:auto}
+/* ornamen menembus tepi panel */
+body.premium .ornamen-divider-img,body.premium .gunungan-divider{position:relative;z-index:3;margin-top:-118px;margin-bottom:22px;background:var(--u-card);border-radius:50%;padding:10px;box-shadow:0 16px 36px rgba(0,0,0,.22)}
+body.premium .sudut-ornamen{font-size:26px;background:var(--u-card);width:44px;height:44px;display:grid;place-items:center;border-radius:50%;box-shadow:0 10px 24px rgba(0,0,0,.18);z-index:4}
+body.premium .sudut-ornamen.ka{top:-18px;right:-14px}
+body.premium .sudut-ornamen.kb{bottom:-18px;left:-14px}
+/* panel selang terang-gelap */
+body.premium .blok.panel-gelap{background-color:var(--cover-grad,#2b1d12);background-image:linear-gradient(165deg,color-mix(in srgb,var(--u-utama) 88%,#000),color-mix(in srgb,var(--u-ink) 92%,#000));color:var(--cover-ink)}
+body.premium .blok.panel-gelap h2,body.premium .blok.panel-gelap h3,body.premium .blok.panel-gelap .script{color:var(--cover-ink)}
+body.premium .blok.panel-gelap p,body.premium .blok.panel-gelap .keterangan-bagian,body.premium .blok.panel-gelap .mempelai p,body.premium .blok.panel-gelap .acara p{color:color-mix(in srgb,var(--cover-ink) 82%,transparent)}
+body.premium .blok.panel-gelap .acara,body.premium .blok.panel-gelap form.rsvp,body.premium .blok.panel-gelap .ucapan{background:color-mix(in srgb,var(--u-card) 92%,transparent);color:var(--u-ink)}
+body.premium .blok.panel-gelap .acara p{color:var(--u-muted2)}
+body.premium .blok.panel-gelap .sudut-ornamen,body.premium .blok.panel-gelap .ornamen-divider-img,body.premium .blok.panel-gelap .gunungan-divider{background:color-mix(in srgb,var(--u-utama) 80%,#000)}
+/* kalender mini tanda hati */
+.kalender-mini{max-width:340px;margin:34px auto 6px;padding:22px 20px 18px;border-radius:22px;background:var(--u-card);border:1.5px solid var(--u-aksen);box-shadow:0 20px 44px rgba(0,0,0,.16);color:var(--u-ink)}
+.km-judul{font-family:var(--font-judul);letter-spacing:3px;text-transform:uppercase;font-size:15px;color:var(--u-utama);margin-bottom:14px}
+.km-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;align-items:center}
+.km-hari{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--u-muted2);font-weight:700}
+.km-tgl{position:relative;padding:7px 0;font-size:14px;border-radius:50%;color:var(--u-muted2)}
+.km-hati{background:var(--u-aksen);color:#fff;font-weight:800;box-shadow:0 8px 20px color-mix(in srgb,var(--u-aksen) 55%,transparent);animation:denyutOrnamen 2.6s ease-in-out infinite}
+.km-hati i{position:absolute;top:-9px;right:-3px;font-style:normal;font-size:13px;color:#e05260;filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))}
+/* timeline jadwal */
+.timeline-jadwal{list-style:none;max-width:420px;margin:36px auto 8px;padding:0;text-align:left;position:relative}
+.timeline-jadwal::before{content:"";position:absolute;left:74px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,transparent,var(--u-aksen),transparent)}
+.timeline-jadwal li{display:flex;align-items:flex-start;gap:16px;padding:14px 0;position:relative}
+.tl-jam{width:52px;flex:none;text-align:right;font-family:var(--font-judul);font-weight:700;color:var(--u-aksen);font-size:16px;padding-top:2px}
+.tl-titik{flex:none;width:15px;height:15px;margin-top:4px;border-radius:50%;background:var(--u-card);border:3px solid var(--u-aksen);box-shadow:0 0 0 5px color-mix(in srgb,var(--u-aksen) 22%,transparent);z-index:1}
+.tl-isi b{display:block;font-size:17px;color:inherit}
+.tl-isi small{color:inherit;opacity:.78;font-size:13.5px;line-height:1.6}
+body.premium .blok.panel-gelap .tl-jam{color:var(--cover-ink)}
+/* galeri 3D coverflow */
+body.premium .galeri.coverflow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px calc(50% - 110px) 30px;margin-left:-30px;margin-right:-30px;perspective:900px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+body.premium .galeri.coverflow::-webkit-scrollbar{display:none}
+body.premium .galeri.coverflow button{flex:0 0 220px;width:220px;height:300px;scroll-snap-align:center;transform-style:preserve-3d;will-change:transform,opacity;transition:box-shadow .4s ease;margin:0!important}
+body.premium .galeri.coverflow button:nth-child(n){grid-column:auto}
+.coverflow-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:2px}
+.coverflow-nav>button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--u-aksen);background:var(--u-card);color:var(--u-utama);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.cf-titik{display:flex;gap:7px}
+.cf-titik i{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--u-aksen) 35%,transparent);transition:.3s}
+.cf-titik i.aktif{background:var(--u-aksen);transform:scale(1.45)}
+/* kotak kado tap-to-open */
+.kotak-kado{display:flex;flex-direction:column;align-items:center;gap:10px;margin:30px auto 8px;padding:30px 34px 24px;border:1.5px dashed var(--u-aksen);border-radius:26px;background:color-mix(in srgb,var(--u-card) 88%,transparent);color:inherit;cursor:pointer;font:inherit;box-shadow:0 20px 44px rgba(0,0,0,.16);transition:transform .35s ease,box-shadow .35s ease}
+.kotak-kado:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 28px 56px rgba(0,0,0,.24)}
+.kk-badan{font-size:64px;line-height:1;animation:goyangKado 2.2s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes goyangKado{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}55%{transform:rotate(5deg)}75%{transform:rotate(-2deg)}}
+.kk-teks{font-weight:700;letter-spacing:.4px;font-size:15px}
+body.premium .amplop-tertutup .amplop{display:none}
+body.premium .amplop-muncul{animation:amplopMuncul .8s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes amplopMuncul{from{opacity:0;transform:translateY(34px) scale(.94)}to{opacity:1;transform:none}}
+/* tombol musik equalizer */
+.musik-btn{display:grid;place-items:center}
+.musik-btn .eq{display:flex;align-items:flex-end;gap:3px;height:22px}
+.musik-btn .eq i{width:4px;border-radius:3px;background:#fff;height:6px;transition:height .3s}
+.musik-btn.putar{animation:none}
+.musik-btn.putar .eq i{animation:eqNaik .9s ease-in-out infinite}
+.musik-btn.putar .eq i:nth-child(2){animation-delay:-.25s}
+.musik-btn.putar .eq i:nth-child(3){animation-delay:-.5s}
+.musik-btn.putar .eq i:nth-child(4){animation-delay:-.7s}
+@keyframes eqNaik{0%,100%{height:7px}50%{height:21px}}
+.musik-btn .eq-mati{font-size:20px}
+/* partikel debu cokelat */
+.partikel-debu-cokelat{border-radius:50%;background:radial-gradient(circle,#fff3df,#c9a876)}
+body[data-pola="garis-cokelat"].tema-aset .blok{background-image:linear-gradient(90deg,color-mix(in srgb,var(--tp-aksen) 13%,transparent) 1px,transparent 1px);background-size:56px 100%}
+body[data-bentuk="lengkung-lembut"].tema-aset .blok{border-radius:34px}
+body[data-bentuk="lengkung-lembut"].tema-aset .foto{border-radius:130px 130px 26px 26px}
+/* ---------- MINIMALIS COKELAT PREMIUM: palet sempit, napas lega ---------- */
+body[data-gaya="minimal-cokelat"].tema-aset .cover .bingkai{justify-content:flex-end;padding:0 34px 7vh;text-align:center}
+body[data-gaya="minimal-cokelat"] .foto-sampul{inset:0}
+body[data-gaya="minimal-cokelat"] .cover .bingkai::before{inset:18px;border-radius:170px 170px 22px 22px;border-color:rgba(243,229,207,.65)}
+body[data-gaya="minimal-cokelat"] .cover .script{font-size:clamp(62px,15vw,86px);line-height:1.05}
+body[data-gaya="minimal-cokelat"] .cover .kecil2{letter-spacing:8px}
+body[data-premium="minimalis-cokelat"] .blok{border-radius:34px;border-width:1px}
+body[data-premium="minimalis-cokelat"] .blok h2{letter-spacing:5px;font-weight:400}
+body[data-premium="minimalis-cokelat"] .hitung div{border-radius:18px;min-width:72px}
+body[data-premium="minimalis-cokelat"] .acara{border-radius:26px}
+body[data-premium="minimalis-cokelat"] .reveal{transform:translateY(26px)}
+body[data-premium="minimalis-cokelat"] .reveal.tampil{transform:none}
+@media(prefers-reduced-motion:reduce){.km-hati,.kk-badan,.musik-btn.putar .eq i,body.premium .amplop-muncul{animation:none!important}body.premium .galeri.coverflow button{transform:none!important;opacity:1!important}}
