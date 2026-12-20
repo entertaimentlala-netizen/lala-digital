@@ -1060,3 +1060,60 @@ body[data-premium="klasik-nala"] .reveal.tampil{transform:none}
 @media(prefers-reduced-motion:reduce){
   body.tema-aset .reveal{transform:none!important;filter:none!important}
 }
+
+/* ===== UPGRADE 2026-12-20: foto stok asli + gerak/bentuk khas tiap gaya ===== */
+.foto-sampul img,.cover .bingkai{background-size:cover}
+@keyframes kb-naik{from{transform:scale(1.12) translateY(2%)}to{transform:scale(1.02) translateY(-2%)}}
+@keyframes kb-geser{from{transform:scale(1.14) translateX(-3%)}to{transform:scale(1.04) translateX(3%)}}
+@keyframes kb-zoom{from{transform:scale(1)}to{transform:scale(1.16)}}
+@keyframes ayun-lembut{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
+@keyframes putar-lambat{to{transform:rotate(360deg)}}
+@keyframes napas{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@keyframes muncul-clip{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes geser-masuk{from{transform:translateX(9%) scale(1.08);opacity:.4}to{transform:none;opacity:1}}
+/* Jawa: ken-burns naik + gunungan goyang */
+body[data-gaya="sinematik-keraton"] .cover .bingkai{animation:kb-naik 22s ease-in-out infinite alternate}
+body[data-gaya="sinematik-keraton"] .gunungan-cover{animation:ayun-lembut 7s ease-in-out infinite;transform-origin:50% 90%}
+/* Sunda: foto geser menyamping, tombol daun (radius asimetris) */
+body[data-gaya="split-lembar"] .foto-sampul img{animation:kb-geser 20s ease-in-out infinite alternate}
+body[data-gaya="split-lembar"] #btnBuka{border-radius:999px 999px 999px 8px}
+body[data-gaya="split-lembar"] .ornamen-cover-img{animation:ayun-lembut 6s ease-in-out infinite}
+/* Minang: foto muncul clip dari atas, tombol sudut tajam songket */
+body[data-gaya="atap-gonjong"] .foto-sampul{animation:muncul-clip 1.8s ease both}
+body[data-gaya="atap-gonjong"] .foto-sampul img{animation:kb-zoom 18s ease-in-out infinite alternate}
+body[data-gaya="atap-gonjong"] #btnBuka{border-radius:4px;letter-spacing:3px;text-transform:uppercase}
+/* Bali: zoom sinematik + ornamen napas */
+body[data-gaya="sinematik-kiri"] .foto-sampul img{animation:kb-zoom 24s ease-in-out infinite alternate}
+body[data-gaya="sinematik-kiri"] .ornamen-cover-img{animation:napas 5s ease-in-out infinite}
+/* Noir: medali berputar sangat lambat (bingkai), foto diam elegan */
+body[data-gaya="medali-deco"] .foto-sampul{animation:napas 9s ease-in-out infinite}
+body[data-gaya="medali-deco"] .ornamen-cover-img{animation:putar-lambat 46s linear infinite}
+body[data-gaya="medali-deco"] #btnBuka{border-radius:0;letter-spacing:4px;text-transform:uppercase}
+/* Peony: lingkaran ayun seperti bunga */
+body[data-gaya="kartu-bunga"] .foto-sampul{animation:ayun-lembut 8s ease-in-out infinite;transform-origin:50% -12%}
+body[data-gaya="kartu-bunga"] .ornamen-cover-img{animation:putar-lambat 38s linear infinite}
+/* Islami: kubah napas + bintang berputar */
+body[data-gaya="gerbang-kubah"] .foto-sampul img{animation:kb-naik 20s ease-in-out infinite alternate}
+body[data-gaya="gerbang-kubah"] .ornamen-cover-img{animation:putar-lambat 30s linear infinite}
+body[data-gaya="gerbang-kubah"] #btnBuka{border-radius:999px 999px 10px 10px}
+/* Rustic: arch miring polaroid ayun */
+body[data-gaya="arch-krem"] .foto-sampul{transform:rotate(-1.6deg)}
+body[data-gaya="arch-krem"] .foto-sampul img{animation:kb-geser 22s ease-in-out infinite alternate}
+body[data-gaya="arch-krem"] #btnBuka{border-radius:14px 4px 14px 4px}
+/* Editorial: foto geser masuk, tanpa ornamen berputar, tombol kotak */
+body[data-gaya="editorial-kiri"] .foto-sampul{animation:geser-masuk 1.6s cubic-bezier(.2,.8,.2,1) both}
+body[data-gaya="editorial-kiri"] .cover .kecil2{font-family:'Archivo',sans-serif;font-weight:700}
+body[data-gaya="editorial-kiri"] .blok h2{font-family:'Archivo',sans-serif;text-transform:uppercase;letter-spacing:2px}
+/* Blush: oval napas lembut */
+body[data-gaya="oval-kartu"] .foto-sampul{animation:napas 7s ease-in-out infinite}
+body[data-gaya="oval-kartu"] .ornamen-cover-img{animation:ayun-lembut 9s ease-in-out infinite}
+/* Klasik: foto diam formal, garis ganda, tanpa ayun */
+body[data-gaya="kartu-klasik"] .foto-sampul img{animation:kb-zoom 30s ease-in-out infinite alternate}
+body[data-gaya="kartu-klasik"] .cover .kecil2{font-family:'Libre Baskerville',Georgia,serif}
+/* judul bagian ikut font judul tema (bukan Playfair semua) */
+body.premium .blok h2{font-family:var(--font-judul)}
+body.premium .nama-tamu{font-family:var(--font-judul)}
+body[data-gaya="editorial-kiri"] .blok h2{font-family:'Archivo',sans-serif}
+@media(prefers-reduced-motion:reduce){
+  .foto-sampul,.foto-sampul img,.ornamen-cover-img,.gunungan-cover{animation:none!important}
+}
