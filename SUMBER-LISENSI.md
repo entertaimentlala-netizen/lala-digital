@@ -168,3 +168,122 @@ tampil di kredit penutup undangan.
 ATM ringvitation (rasa saja, desain original): palet disiplin sampai
 bawah, foto asli di semua tema, animasi scroll halus tidak clip/tumpang
 tindih, desktop berpanel rapi, tombol musik di dalam bingkai undangan.
+
+## Batch 5: 10 tema premium baru, total 52 (2026-12-20)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(siger, candi, istana Melayu, raflesia, karawo, megalit, Gamalama, karst
+Raja Ampat, lengkung boho, bunga dusty). Foto hanya contoh demo; pesanan
+asli diganti foto pembeli. Detail sumber + catatan kejujuran:
+aset-src/batch5/SUMBER-A.md + SUMBER-B.md.
+- Lampung Tapis: IN STORY https://www.pexels.com/photo/20142534/ + Mosquegrapher https://www.pexels.com/photo/34061522/
+- Jambi Songket: JURIADI PADDO https://www.pexels.com/photo/28270961/ + Erik Rico Ferdian https://www.pexels.com/photo/4409799/ (Air Terjun Pancuran Rayo, Jambi)
+- Riau Melayu: Tiya Nh https://www.pexels.com/photo/37820568/ + Kopi Hitam Mantap https://www.pexels.com/photo/31303976/
+- Bengkulu Raflesia: fadhil wy_ https://www.pexels.com/photo/11593610/ + Muhammad Yunus https://www.pexels.com/photo/36490025/ (raflesia arnoldii asli)
+- Gorontalo Karawo: misikir tagesse https://www.pexels.com/photo/18806302/ + Emın Alper https://www.pexels.com/photo/27307932/
+- Sulawesi Tengah Kaili: IN STORY https://www.pexels.com/photo/26063336/ + Robert Modalo https://www.pexels.com/photo/5928049/ (Luwuk, Sulawesi Tengah)
+- Maluku Utara: Jonas Wilson https://www.pexels.com/photo/10541657/ + Eva Bronzini https://www.pexels.com/photo/6087276/ (cengkih kering)
+- Papua Barat Raja Ampat: Marina Abrosimova https://www.pexels.com/photo/4995664/ + Angke Widya https://www.pexels.com/photo/32157316/ (Raja Ampat asli)
+- Terracotta Boho: Batuhan Kocabaş https://www.pexels.com/photo/17624890/ + Hamza Semsamaili https://www.pexels.com/photo/35453394/
+- Dusty Blue Elegan: Tuğba Sarıtaş https://www.pexels.com/photo/9416638/ + Jonathan Borba https://www.pexels.com/photo/28931882/
+Musik 10 tema batch 5 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+(Canon in D, Gymnopedie No 1, Wholesome, Sincerely, Eternal Hope,
+Heartwarming, Bathed in the Light), diatur bergilir per tema; atribusi
+tampil di kredit penutup undangan.
+
+## Batch 6: 10 tema premium baru, total 62 (2026-12-21)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(omo sebua, savana Pasola, mbaru niang, layar sandeq, lingkaran kalosara,
+ombak Ngurbloat, batu granit, tangkai lavender, daun zamrud, matahari peach).
+Foto hanya contoh demo; pesanan asli diganti foto pembeli. Detail sumber +
+catatan kejujuran: aset-src/batch6/SUMBER-A.md + SUMBER-B.md.
+- Nias Omo Sebua: Andika Rasyid https://www.pexels.com/photo/32346176/ + Rudi Chandra https://www.pexels.com/photo/37657263/ (rumah adat Batak Samosir + patung batu, bukan Omo Sebua asli — lihat catatan kejujuran)
+- Sumba Pasola: Sony Feo https://www.pexels.com/photo/34343871/ + teras dondon https://www.pexels.com/photo/31987427/ (savana + kuda NTT)
+- Flores Manggarai: M.R. Fathur https://www.pexels.com/photo/41375785/ + 1918s _ https://www.pexels.com/photo/11678903/ (Wae Rebo asli)
+- Mandar Sulawesi Barat: JURIADI PADDO https://www.pexels.com/photo/36798352/ (adat Bugis teal-emas) + Hamdan Syakir https://www.pexels.com/photo/6577190/ (kapal tradisional NTT, bukan sandeq asli)
+- Tolaki Sulawesi Tenggara: JURIADI PADDO https://www.pexels.com/photo/36107655/ (Kendari asli) + Sergey Meshkov https://www.pexels.com/photo/9695849/ (anyaman rotan generik)
+- Kei Maluku Tenggara: https://www.pexels.com/photo/1024993/ + https://www.pexels.com/photo/457882/ (pantai pasir putih generik, bukan Ngurbloat asli)
+- Bangka Belitung: https://www.pexels.com/photo/13924630/ + https://www.pexels.com/photo/5044923/ (granit pantai generik, bukan Tanjung Tinggi asli)
+- Lavender Dream: https://www.pexels.com/photo/18021644/ + https://www.pexels.com/photo/4254619/ (ladang lavender asli)
+- Emerald Garden: https://www.pexels.com/photo/31429049/ + https://www.pexels.com/photo/28905702/
+- Peach Sunset: https://www.pexels.com/photo/28075358/ + https://www.pexels.com/photo/4783723/
+Musik 10 tema batch 6 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+(Canon in D, Gymnopedie No 1, Wholesome, Sincerely, Eternal Hope,
+Heartwarming, Bathed in the Light), diatur bergilir per tema; atribusi
+tampil di kredit penutup undangan.
+
+## Batch 7: 10 tema premium baru, total 72 (2026-12-21)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(kaldera Bromo, omprok gandrung, istana Maimun, gendang moko, pulau
+vulkanik Sangir, tiang bisj Asmat, topi Ti'i Langga, bunga matahari,
+bulan-bintang galaksi, lengkung pelangi groovy). Foto hanya contoh demo;
+pesanan asli diganti foto pembeli. Detail sumber + catatan kejujuran:
+aset-src/batch7/SUMBER-A.md + SUMBER-B.md.
+- Tengger Bromo: Cut Nanda Oemar https://www.pexels.com/photo/38781269/ + Daneswara Eka https://www.pexels.com/photo/38262907/ (Bromo asli saat fajar)
+- Osing Banyuwangi: Iyan Vandya https://www.pexels.com/photo/40896082/ + neilstha firman https://www.pexels.com/photo/35169408/ (Festival Gandrung Sewu Banyuwangi asli; foto mempelai bukan adat Osing — lihat catatan kejujuran)
+- Melayu Deli: Haddy Hartono https://www.pexels.com/photo/37760941/ + Ahmad Fariz https://www.pexels.com/photo/38775959/ (Istana Kadriah Pontianak, bukan Maimun — lihat catatan kejujuran)
+- Alor Moko: Sony Feo https://www.pexels.com/photo/34343874/ + Supreme Lens https://www.pexels.com/photo/34842200/ (pasangan NTT + pantai generik, bukan Alor/moko asli)
+- Sangir Talaud: Francisco Sanchez https://www.pexels.com/photo/13070167/ + Luqman Hakim https://www.pexels.com/photo/33310385/ (pulau vulkanik generik, bukan Sangihe/Talaud asli)
+- Asmat Ukiran: https://www.pexels.com/photo/37821002/ + https://www.pexels.com/photo/37810064/ (mempelai adat sepalet + rombongan Papua di rakit, bukan Asmat persis)
+- Rote Ti'i Langga: https://www.pexels.com/photo/16018910/ + https://www.pexels.com/photo/12582502/ (pantai generik + pondok atap jerami NTT, bukan Rote/Ti'i Langga asli)
+- Bunga Matahari: https://www.pexels.com/photo/7835503/ + https://www.pexels.com/photo/10813091/ (ladang bunga matahari asli)
+- Galaksi Malam: https://www.pexels.com/photo/31280404/ + https://www.pexels.com/photo/1341279/ (tirai lampu bintang + langit berbintang asli)
+- Retro Groovy: https://www.pexels.com/photo/34530279/ + https://www.pexels.com/photo/40881626/ (mempelai vintage + mobil klasik oranye)
+Musik 10 tema batch 7 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+(Canon in D, Gymnopedie No 1, Wholesome, Sincerely, Eternal Hope,
+Heartwarming, Bathed in the Light), diatur bergilir per tema; atribusi
+tampil di kredit penutup undangan.
+
+## Batch 8: 10 tema premium baru, total 82 (2026-12-21)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(kawah Sikidang berkabut, lidah api biru Ijen, bukit Padar Komodo, cabang
+karang Wakatobi, penyu Derawan, rumah Batak Danau Toba, buketan batik
+Pekalongan, menara bata Kudus, lopo Timor, kipas deco zamrud). Foto hanya
+contoh demo; pesanan asli diganti foto pembeli. Detail sumber + catatan
+kejujuran: aset-src/batch8/SUMBER-A.md + SUMBER-B.md.
+- Dieng Kawah Sikidang: ONEPROPHOTO PHOTO & CINEMA https://www.pexels.com/photo/15695174/ + Candra Sasmito https://www.pexels.com/photo/6819389/ (ilustrasi Dataran Tinggi Dieng berkabut persis, Sikidang tidak disebut halaman Pexels; mempelai adat Jawa krem Surakarta)
+- Kawah Ijen Api Biru: ICARO ROGENYS https://www.pexels.com/photo/7777910/ + Lim Jia Le https://www.pexels.com/photo/34391007/ (ilustrasi Kawah Ijen persis tapi siang, bukan api biru malam; mempelai generik navy-sian)
+- Komodo Labuan Bajo: casper somia https://www.pexels.com/photo/15861605/ + hartono subagio https://www.pexels.com/photo/34189978/ (komodo asli lokasi Indonesia, Labuan Bajo/Padar tidak terkonfirmasi; mempelai pantai sunset generik)
+- Wakatobi Karang: Shazmyn Ali https://www.pexels.com/photo/1122856/ + Tom Fisk https://www.pexels.com/photo/4610204/ (karang asli Papua Barat, bukan Wakatobi; mempelai dek kayu generik)
+- Derawan Penyu: Taha Samet Arslan https://www.pexels.com/photo/15530630/ + OMerchMedia https://www.pexels.com/photo/4423599/ (penyu asli tanpa lokasi, Derawan tidak terkonfirmasi; mempelai tepi laut generik)
+- Danau Toba Samosir: Arief Hendriawan https://www.pexels.com/photo/37801991/ + Man Fong Wong https://www.pexels.com/photo/33562756/ (ilustrasi Danau Toba asli; mempelai adat Batak ulos, Samosir tidak terverifikasi)
+- Pekalongan Batik Pesisir: Nobleseed Nobleseed https://www.pexels.com/photo/32524753/ + John Bastian https://www.pexels.com/photo/10682942/ (bukan Pekalongan terverifikasi; batik bunga cerah gaya pesisir + canting batik tulis)
+- Kudus Menara Bata: Ruly Nurul Ihsan https://www.pexels.com/photo/32649158/ + el jusuf https://www.pexels.com/photo/38277984/ (ilustrasi Menara Kudus asli backlit sunrise; mempelai islami generik sepalet)
+- Timor Tenun Lopo: Sony Feo https://www.pexels.com/photo/34343878/ + Merili M https://www.pexels.com/photo/29594598/ (berlabel NTT, Timor tidak terverifikasi persis; rumah atap jerami mirip lopo + savana kering)
+- Art Deco Emas Zamrud: Talha Kuğu https://www.pexels.com/photo/40044134/ + Wolfgang Weiser https://www.pexels.com/photo/35184307/ (tangga art deco zamrud-hitam Hamburg, emas minim; gaun zamrud, jas abu gelap bukan hitam)
+Musik 10 tema batch 8 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+(Canon in D, Gymnopedie No 1, Wholesome, Sincerely, Eternal Hope,
+Heartwarming, Bathed in the Light), diatur bergilir per tema; atribusi
+tampil di kredit penutup undangan.
+
+## Batch 9: 10 tema premium baru, total 92 (2026-12-21)
+Foto contoh stok asli Pexels (lisensi Pexels bebas komersial, atribusi
+dicatat), unduh lebar 1920, versi web WebP retina maks 1200px; ilustrasi
+pembuka foto Pexels kedua; ornamen SVG original digambar sendiri per tema
+(danau susu Kawah Putih + pohon mati, matahari + ombak Pantai Pink,
+pinus-pinus Mangunan, undak sawah Tegalalang, tiga danau Kelimutu,
+Karang Sphinx Klayar, menara Candi Prambanan, tirai Tumpak Sewu,
+jukung Lok Baintan, pita aurora borealis). Foto hanya contoh demo;
+pesanan asli diganti foto pembeli. Detail sumber + catatan kejujuran:
+aset-src/batch9/SUMBER-A.md + SUMBER-B.md.
+- Kawah Putih Ciwidey: willy WFT https://www.pexels.com/photo/9717107/ + Dina Dina https://www.pexels.com/photo/30028410/ (ilustrasi Kawah Putih persis menurut halaman Pexels; mempelai hijab putih di padang berkabut Indonesia, bukan di Kawah Putih)
+- Pantai Pink Lombok: Alexander Mass https://www.pexels.com/photo/32113384/ + Joyston Judah https://www.pexels.com/photo/27682192/ (ilustrasi pantai pasir pink Pulau Padar TN Komodo NTT, bukan Lombok; mempelai di pasir peach + laut tosca tanpa lokasi)
+- Hutan Pinus Mangunan: Alexander Mass https://www.pexels.com/photo/37930075/ + Carla Schizzi https://www.pexels.com/photo/16714913/ (pinus tinggi generik tanpa lokasi, Mangunan tidak terkonfirmasi; mempelai di hutan batang gelap)
+- Sawah Terasering Tegalalang: Ricky S https://www.pexels.com/photo/34905651/ + Maria Marghareta Wibisono https://www.pexels.com/photo/5151206/ (ilustrasi Tegalalang Bali persis, lokasi Ubud; mempelai adat Bali berlokasi NTB, bukan di sawah)
+- Danau Kelimutu Tiga Warna: Đình Luật https://www.pexels.com/photo/4175878/ + Julia Volk https://www.pexels.com/photo/5769315/ (danau kawah hijau generik tanpa lokasi, tag terkait Kawah Ijen — bukan Kelimutu tiga warna terkonfirmasi, hanya satu danau; gaun merah di tepi danau)
+- Pantai Klayar Karang Sphinx: Asad Photo Maldives https://www.pexels.com/photo/2548566/ + Mikhail Nilov https://www.pexels.com/photo/6965001/ (karang laut tinggi sejenis sphinx, Klayar tidak terverifikasi dan tanpa pasir putih; mempelai di Maldives)
+- Candi Prambanan Senja: IN STORY https://www.pexels.com/photo/12273141/ + Irwan Susanto https://www.pexels.com/photo/32807885/ (ilustrasi Prambanan asli Yogyakarta tapi siang biru bukan senja, menara kiri berkerangka restorasi; mempelai adat merah marun-emas di pelaminan, bukan di candi)
+- Air Terjun Tumpak Sewu: Trung Nguyen https://www.pexels.com/photo/9517346/ + chiến bá https://www.pexels.com/photo/13228479/ (tirai air terjun lebar sejenis, Tumpak Sewu tidak terverifikasi, tag mengarah Vietnam/Ban Gioc; mempelai di air terjun hutan generik)
+- Pasar Terapung Lok Baintan: JURIADI PADDO https://www.pexels.com/photo/35378594/ + Jeffry Surianto https://www.pexels.com/photo/11552038/ (pasar terapung Indonesia asli jukung+caping, lokasi hanya "Indonesia", Lok Baintan tidak terverifikasi, ada tulisan kecil YAMAHA di lambung; mempelai di Kendari, bukan Kalimantan)
+- Aurora Borealis Malam: Yakup Polat https://www.pexels.com/photo/19191871/ + Michael Swigunski https://www.pexels.com/photo/7079774/ (ilustrasi aurora asli di atas gunung bersalju Islandia; mempelai gaun+hijab hijau zamrud siang di taman, tanpa salju/malam/aurora)
+Musik 10 tema batch 9 diambil dari pustaka 7 lagu Kevin MacLeod CC BY 4.0
+(Canon in D, Gymnopedie No 1, Wholesome, Sincerely, Eternal Hope,
+Heartwarming, Bathed in the Light), diatur bergilir per tema; atribusi
+tampil di kredit penutup undangan.
